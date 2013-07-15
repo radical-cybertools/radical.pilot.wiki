@@ -1,4 +1,3 @@
-
 * API
   * TROY is considered a primary API consumer, obviously
   * it should be easy to support a PilotAPI wrapper for backward compatibility
@@ -31,6 +30,8 @@
     * support of development
     * support of experiments
     * support of SAGA-Pilot level and higher level schedulers
+* security
+  * multi-user pilots should be supported, in particular for AIMES and gateway use cases
 
 
 **NOT** considered to be design constraints are:  
