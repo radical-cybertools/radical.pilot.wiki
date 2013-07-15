@@ -22,7 +22,7 @@
 * performance
   * saga pilot should scale up (number of CUs, number of agents per backend)
   * saga pilot should scale out (number agents across backends)
-  * notifications should work thro0ughout the whole stack
+  * notifications should work throughout the whole stack
   * development should be driven by benchmarks (see [[Performance Tests]])
 * inspection
   * logging, inspection and/or auditing are required on all levels, for
