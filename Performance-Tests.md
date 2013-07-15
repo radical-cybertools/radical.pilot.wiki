@@ -14,6 +14,14 @@ Tests shall be defined as soon as the user-facing REST API has been defined and 
 
 ### Scenario 1
 
+Scale up the number of cores owned by one agent:
+
+* largest HPC we have access to: stampede 
+   * _normal_ queue: 256 nodes / 4K processors 
+   * _large_ queue: 1024 nodes / 10k processors 
+
+Performance metrics are
+
 ### Scenario 2
 
 ### Scenario 3
