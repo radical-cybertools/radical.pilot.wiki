@@ -16,11 +16,13 @@ Tests shall be defined as soon as the user-facing REST API has been defined and 
 
 Scale up the number of cores owned by one agent:
 
-* largest HPC we have access to: stampede 
-   * _normal_ queue: 256 nodes / 4K processors 
-   * _large_ queue: 1024 nodes / 10k processors 
+* largest HPC cluster we have access to: stampede 
+   * _normal_ queue: 256 nodes / 4K cores 
+   * _large_ queue: 1024 nodes / 10k cores (by request)
 
-Performance metrics are
+Performance metrics are:
+
+* Overhead: time the agent spends doing things other than job execution
 
 ### Scenario 2
 
