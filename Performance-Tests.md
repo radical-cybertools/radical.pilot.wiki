@@ -2,11 +2,11 @@ Architecture and implementation needs to be performance test driven so that the 
 
 We define three test categories:
 
-* Large number of cores owned by one agent, represented by one task queue (single HPC scenarios)  
-* Large number of cores owned by small number of agents (multiple HPC scenarios)
+1. Large number of cores owned by one agent, represented by one task queue (single HPC scenarios)  
+2. Large number of cores owned by small number of agents (multiple HPC scenarios)
   * through one aggregate task queue (saga-pilot only scenario)
   * through one task queue per agent (saga-pilot + TROY)
-* Small number of cores owned by large number of agents (OSG / Cloud scenarios)
+3. Small number of cores owned by large number of agents (OSG / Cloud scenarios)
   * through one aggregate task queue (saga-pilot only scenario)
   * through one task queue per agent (saga-pilot + TROY)
 
