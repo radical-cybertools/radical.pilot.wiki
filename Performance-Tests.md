@@ -17,8 +17,8 @@ Tests shall be defined as soon as the user-facing REST API has been defined and 
 Scale up the number of cores owned by a single agent:
 
 * The largest HPC cluster we have access to is [STAMPEDE](http://www.tacc.utexas.edu/user-services/user-guides/stampede-user-guide): 
-   * _normal_ queue: 256 nodes / *4K cores* 
-   * _large_ queue: 1024 nodes / *10k cores* (by request)
+   * _normal_ queue: 256 nodes / **4K cores** 
+   * _large_ queue: 1024 nodes / **10k cores** (by request)
 
 Performance metrics are:
 
