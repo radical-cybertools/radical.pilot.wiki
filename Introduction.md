@@ -7,9 +7,23 @@ The goal of saga-pilot is to develop a new Pilot-Job implementation that can be 
 
 ### Functional Requirements 
 
+* 
 
 ### Non-Functional Requirements 
 
 * Compatibility with Pilot-API
 * Implement P* semantics
 
+### Constraints
+
+* No direct support for workflows, i.e., dependencies between tasks
+* No support for mulit-user pilots (agents)
+* No security delegation 
+
+### Performance Goals
+
+
+### Architecture
+
+
+### 
