@@ -1,5 +1,4 @@
 ## Requirements
-**
 
 ### Mission Statement
 
@@ -29,9 +28,11 @@ The goal of saga-pilot is to develop a new Pilot-Job implementation that can be 
 * No support for mulit-user pilots (agents)
 * No security delegation 
 
-
 ***
+
 ## Architecture
 
 
-### 
+### Modular Component Architecture
+
+### Remote REST API + API Clients
