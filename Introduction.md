@@ -1,2 +1,15 @@
-### Mission
+### Mission Statement
+
+The goal of saga-pilot is to develop a new Pilot-Job implementation that can be used:
+
+1. by the RADICAL group to design and execute distributed computing experiments
+2. by production users to run large-scale workload across national and international cyberinfrastructure 
+
+### Functional Requirements 
+
+
+### Non-Functional Requirements 
+
+* Compatibility with Pilot-API
+* Implement P* semantics
 
