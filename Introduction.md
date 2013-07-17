@@ -20,7 +20,7 @@ The goal of saga-pilot is to develop a new Pilot-Job implementation that can be 
 * No support for mulit-user pilots (agents)
 * No security delegation 
 
-### Performance Goals
+### Scalability Goals
 
 * Scale Up: Use maximum number of cores available on largest XSEDE machine (stampede - 10k - by request) concurrently (i.e., 10k tasks) without significant overhead.
 * Scale Out: 10k concurrent tasks on ~ 1000 _small_ agents (target use case OSG & Cloud: 4-12 cores / agent) without significant overhead.
