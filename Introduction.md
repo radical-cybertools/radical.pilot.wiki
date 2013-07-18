@@ -62,5 +62,3 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 * Queue as central concept for CU management (*)
 
 (*) 'Queue' in the sense as queuing systems use the term, not in the programming abstraction sense
-
-### Remote REST API + API Clients
