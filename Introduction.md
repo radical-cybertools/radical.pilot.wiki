@@ -1,11 +1,12 @@
-## Requirements
-
-### Mission Statement
+## Mission Statement
 
 The goal of saga-pilot is to develop a new Pilot-Framework implementation that can be used:
 
 1. by the RADICAL group to design and execute distributed computing experiments
 2. by production users to run large-scale workload across national and international cyber-infrastructures
+
+
+## Requirements
 
 
 ### Functional Requirements 
@@ -30,9 +31,11 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 
 ### Excluded Requirements:
 
-* multi-user pilots (useless if you cannot to accounting and sandboxing, but that would require system layer functionality)
-* credential delegation (this seems just too hard for us to attempt at the moment.  However, we will need other means to solve the data transfer problems)
-* pilot placement intelligence (saga-pilot schedulers are limited to CU placement decisions)
+* no multi-user pilots (they are mostly useless if you cannot map to system accounting, and cannot do sandboxing, which would also require system layer functionality)
+* no credential delegation (this seems just too hard for us to attempt at the moment.  However, we will need other means to solve the data transfer problems.  Also we will use session handles.)
+* no pilot placement intelligence (saga-pilot schedulers are limited to CU placement decisions)
+* no direct support for workflows (some schedulers might interpret task dependencies though)
+
 
 ### Scalability Requirements 
 
@@ -41,14 +44,6 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 * **Scale Across:** 20k concurrent tasks in a hybrid up/out configuration.
 * **Framework Scalability:** multiuser mode: 10 different backends, 10 concurrent users, with 10 concurrent applications each.
 
-
-### Constraints
-
-* No direct support for workflows (some schedulers might interpret task dependencies though)
-* No support for multiuser pilots (agents)
-* No security delegation (don't attempt to implement X509 delegation)
-
-***
 
 
 ## Architecture
