@@ -32,6 +32,11 @@
     * support of SAGA-Pilot level and higher level schedulers
 * security
   * multi-user pilots should be supported, in particular for AIMES and gateway use cases
+* data
+  * classic stage-in/stage-out directives on CUs will be needed, as they allow automated file movement for large numbers of jobs
+  * stdout/stderr streaming would be good for interactivity, and debugging -- possibly via the planned notification mechanism (notification may not be the right term anymore)
+  * list of CU working directory, returns list of data access URLs?  This would be in line with general CU inspection capabilities
+ 
 
 
 **NOT** considered to be design constraints are:  
