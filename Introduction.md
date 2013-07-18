@@ -53,7 +53,7 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 
 ## Architecture
 
-![arch](https://raw.github.com/saga-project/saga-pilot/master/doc/architecture.png?login=andre-merzky&token=0f3f53c024a6cc6b88f765696b1ca5f6)
+[Link](https://raw.github.com/saga-project/saga-pilot/master/doc/architecture.png) to architecture diagram.
 
 * modular component architecture: 
   * separate pilot manager and queue manager into separate modules/services
