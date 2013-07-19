@@ -18,7 +18,7 @@
 ## Why a queuing service?
 
 * central, well defined place to perform saga-pilot level scheduling
-* expose a queue like concept to 'above' ('big queue', 'application queues' (there is one per application instance))
+* saga-pilot users always see a 'Queue' to submit jobs to ('big queue', 'application queues' (there is one per application instance))
 * use dedicated queues toward the pilot layer, to easily support early and late binding ('small queues' / 'pilot queues')
 * task of a scheduler (pluggable) is to map CUs from application queues to pilot queues.
 * easy to define sensible default schedulers
