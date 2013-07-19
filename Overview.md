@@ -14,6 +14,7 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 * provide the known pilot job semantics (P*, BigJob)
 * suitable as underpinning pilot layer for AIMES (and thus TROY)
 * suitable as pilot framework for production infrastructures, while operating fully in user space
+* MUST USE SAGA-python
 
 
 ### Non-Functional Requirements 
