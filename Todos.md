@@ -9,6 +9,6 @@
 
 ## Andre
 
-* communication backbone
-* credential / session handling
-* key management
+* invesitgate communication backbone
+* investigate credential / session handling
+* investigate key management
