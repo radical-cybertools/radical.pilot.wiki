@@ -24,7 +24,7 @@ Performance metrics are:
    * time to stage output files for  100k CUs
 
 
-For these metrics, 
+For these metrics:
    * measure averages and variation
    * understand minimum / maximum / variation 
    * determine overhead (time saga-pilot spends doing things other than CU execution etc)
@@ -35,12 +35,14 @@ For these metrics,
 Scale up the number of cores owned by a single agent:
 
 * The largest HPC cluster we have access to is [STAMPEDE](http://www.tacc.utexas.edu/user-services/user-guides/stampede-user-guide): 
-   * _normal_ queue: 256 nodes / **4K cores** 
-   * _large_ queue: 1024 nodes / **10k cores** (by request)
+   * _normal_ queue:  256 nodes ( 4K cores) 
+   * _large_  queue: 1024 nodes (10k cores) (on request)
+
 
 ### Scenario 2
 
 Similar to Scenario 1, but distribute the number of total cores over 4 distinct HPC resources (XSEDE + Futuregrid).
+
 
 ### Scenario 3
 
