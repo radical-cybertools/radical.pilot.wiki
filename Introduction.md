@@ -48,12 +48,18 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 
 ## Architecture
 
-[Link](https://raw.github.com/saga-project/saga-pilot/master/doc/architecture.png) to architecture diagram.
-
 * modular component architecture: 
   * separate pilot manager and queue manager into separate modules/services
   * separate notification/callback system for state updates etc.
     (supports flexible information flow to/from pilots, service, applications)
-* Queue as central concept for CU management (*)
+* Queue as central concept for CU management
+  ('Queue' in the sense as queuing systems use the term, not in the programming abstraction sense)
 
-(*) 'Queue' in the sense as queuing systems use the term, not in the programming abstraction sense
+
+### Diagrams
+
+* [architecture diagram](https://docs.google.com/file/d/0BxhScNTfghRIOW5KVzR3cV9MVXc)
+* [sequence diagram: pilot creation](https://docs.google.com/file/d/0BxhScNTfghRIODVRMjg4cktpZzg)
+* [sequence diagram: pilot destruction](https://docs.google.com/file/d/0BxhScNTfghRIa1MwZ0pFRDV6aT)
+* [sequence diagram: CU submission (push)](https://docs.google.com/file/d/0BxhScNTfghRINE94SjZsTF9VV3M)
+* [sequence diagram: CU submission (pull)](https://docs.google.com/file/d/0BxhScNTfghRIQ2ZwSWVIamFnWGs)
