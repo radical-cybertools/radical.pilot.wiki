@@ -2,5 +2,5 @@
 * [[Discussion]]
 * [[Performance Tests]]
 * [[TODOs]]
-* [[Design Considerations -- Notes]]
+* [[Design Considerations - Notes]]
 
