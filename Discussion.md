@@ -5,16 +5,6 @@
 * communication bridges: scalability across communication islands
 
 
-## Why a notification service?
-
-* the name is probably misleading, but we need an information and notification hub which can serve a varying number of producers / consumers
-* connectivity issues (NAT, Firewall) make N:N communication difficult / impossible, thus the need for a communication hub
-* information flow needs to be configurable: too much will limit scalability, too little will limit ability to reason
-* logging  configurable per component (what / how often / how fine grained)
-* example: ability to tag a single CU to get a full trace of activities related to that CU, w/o flooding the whole system
-* example: determine global congestion points
-
-
 ## Why a queuing service?
 
 * central, well defined place to perform saga-pilot level scheduling
@@ -26,6 +16,19 @@
 * well defined information flow
 * persistency beyond application lifetime
 * map one application queue to one pilot queue with default scheduler to disable saga-pilot level scheduling, with near zero perf penalty (e.g. for Troy, which does pilot level scheduling on its own)
+
+
+## Why a notification service?
+
+* the name is probably misleading, but we need an information and notification hub which can serve a varying number of producers / consumers
+* connectivity issues (NAT, Firewall) make N:N communication difficult / impossible, thus the need for a communication hub
+* information flow needs to be configurable: too much will limit scalability, too little will limit ability to reason
+* logging  configurable per component (what / how often / how fine grained)
+* example: ability to tag a single CU to get a full trace of activities related to that CU, w/o flooding the whole system
+* example: determine global congestion points
+
+
+**BTW:** The combined semantics of the pilot-service and the queuing-service are equivalent to the P* 'pilot manager' entity.
 
 ## What about security?
 
