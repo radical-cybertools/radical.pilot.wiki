@@ -15,7 +15,7 @@
 * example: determine global congestion points
 
 
-## why a queuing service?
+## Why a queuing service?
 
 * central, well defined place to perform saga-pilot level scheduling
 * expose a queue like concept to 'above' ('big queue', 'application queues' (there is one per application instance))
