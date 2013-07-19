@@ -35,6 +35,7 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 * no credential delegation (this seems just too hard for us to attempt at the moment.  However, we will need other means to solve the data transfer problems.  Also we will use session handles.)
 * no pilot placement intelligence (saga-pilot schedulers are limited to CU placement decisions)
 * no direct support for workflows (some schedulers might interpret task dependencies though)
+* no dynamically resizable pilots (considered to be a corner use case which introduces significant agent complexity)
 
 
 ### Scalability Requirements 
