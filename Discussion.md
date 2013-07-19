@@ -17,6 +17,8 @@
 * persistency beyond application lifetime
 * map one application queue to one pilot queue with default scheduler to disable saga-pilot level scheduling, with near zero perf penalty (e.g. for Troy, which does pilot level scheduling on its own)
 
+**BTW:** The combined semantics of the pilot-service and the queuing-service are equivalent to the P* 'pilot manager' entity.
+
 
 ## Why a notification service?
 
@@ -27,8 +29,6 @@
 * example: ability to tag a single CU to get a full trace of activities related to that CU, w/o flooding the whole system
 * example: determine global congestion points
 
-
-**BTW:** The combined semantics of the pilot-service and the queuing-service are equivalent to the P* 'pilot manager' entity.
 
 ## What about security?
 
