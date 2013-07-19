@@ -1,5 +1,6 @@
 * [[Overview]]
 * [[Discussion]]
-* [[Design Considerations -- Overview]]
 * [[Performance Tests]]
 * [[TODOs]]
+* [[Design Considerations -- Notes]]
+
