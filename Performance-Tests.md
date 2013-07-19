@@ -23,8 +23,11 @@ Performance metrics are:
    * time to execute (NEW->DONE) all 100k CUs
    * time to stage output files for  100k CUs
 
-   * for all metrics, understand minimum / maximum / variation, and measure averages and variation
-   * determinig **overhead**: time saga-pilot spends doing things other than CU execution etc.
+
+For these metrics, 
+   * measure averages and variation
+   * understand minimum / maximum / variation 
+   * determine overhead (time saga-pilot spends doing things other than CU execution etc)
 
 
 ### Scenario 1
