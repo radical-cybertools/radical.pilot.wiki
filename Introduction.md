@@ -55,6 +55,10 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
     (supports flexible information flow to/from pilots, service, applications)
 * Queue as central concept for CU management
   ('Queue' in the sense as queuing systems use the term, not in the programming abstraction sense)
+* separate communication / protocol layer:
+  * persistent/resilient connectivity backbone (needed due to NAT and FW infested environments)
+  * lightweight protocol layer, open for bulk, async ops, notifications -- at scale (REST most likely)
+  * locality transparency (service locality, agent locality, etc)
 
 
 ### Diagrams
