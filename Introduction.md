@@ -60,6 +60,6 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 
 * [architecture diagram](https://docs.google.com/file/d/0BxhScNTfghRIOW5KVzR3cV9MVXc)
 * [sequence diagram: pilot creation](https://docs.google.com/file/d/0BxhScNTfghRIODVRMjg4cktpZzg)
-* [sequence diagram: pilot destruction](https://docs.google.com/file/d/0BxhScNTfghRIa1MwZ0pFRDV6aT)
-* [sequence diagram: CU submission (push)](https://docs.google.com/file/d/0BxhScNTfghRIa1MwZ0pFRDV6aTA)
+* [sequence diagram: pilot destruction](https://docs.google.com/file/d/0BxhScNTfghRIa1MwZ0pFRDV6aTA)
+* [sequence diagram: CU submission (push)](https://docs.google.com/file/d/0BxhScNTfghRINE94SjZsTF9VV3M)
 * [sequence diagram: CU submission (pull)](https://docs.google.com/file/d/0BxhScNTfghRIQ2ZwSWVIamFnWGs)
