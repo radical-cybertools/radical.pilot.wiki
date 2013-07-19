@@ -1,3 +1,6 @@
+The loose collection of notes below represents a number of considerations and requirements for the saga-pilot design.  That list is not ordered.
+
+
 * API
   * TROY is considered a primary API consumer, obviously
   * it should be easy to support a PilotAPI wrapper for backward compatibility
@@ -31,10 +34,11 @@
     * support of experiments
     * support of SAGA-Pilot level and higher level schedulers
 * security
-  * multi-user pilots should be supported, in particular for AIMES and gateway use cases
+  * are multi-user pilots needed for AIMES and gateway use cases?  What does multi-user exactly mean in those contexts?
+  * credential delegation needed for pilot initiated data transfer operations.
 * data
   * classic stage-in/stage-out directives on CUs will be needed, as they allow automated file movement for large numbers of jobs
-  * stdout/stderr streaming would be good for interactivity, and debugging -- possibly via the planned notification mechanism (notification may not be the right term anymore)
+  * stdout/stderr streaming would be good for interactivity, and debugging -- possibly via a pub-sub mechanism
   * list of CU working directory, returns list of data access URLs?  This would be in line with general CU inspection capabilities
  
 
