@@ -21,10 +21,10 @@ Saga-pilot will be used by a workload manager both within AIMES and TROY. The wo
 * https://bitbucket.org/shantenujha/aimes/wiki/scenarios
 * https://github.com/saga-project/troy/wiki/Design  
 
-* which features of saga-pilot will be most critical for your research?
-* which type of jobs are you planning to run with saga-pilot?
-* what are the performance expectations you have?
-* how critical is support for data handling capabilities? 
+###  which features of saga-pilot will be most critical for your research? ###
+###  which type of jobs are you planning to run with saga-pilot? ###
+###  what are the performance expectations you have? ###
+###  how critical is support for data handling capabilities? ### 
 
 ## Antons
 
