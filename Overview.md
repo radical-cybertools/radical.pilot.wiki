@@ -64,6 +64,7 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
         * network of tornado based services
         * registry based bootstrapping for network setup/configuration
         * network can change (expand / shrink) dynamically
+        * each service can forward messages (to circumvent firewall/connectivity restrictions)
     * **coordination layer**
         * lightweight protocol layer, open for bulk, async ops, notifications -- at scale (REST most likely)
         * push/pull/store based communication configurable
