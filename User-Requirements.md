@@ -10,6 +10,30 @@ Please answer the following questions as detailed as possible:
 
 ## Mark
 
+
+* how saga-pilot will be used in your research?
+
+Primary vehicle to put application workload on infrastructure.
+
+* which features of saga-pilot will be most critical for your research?
+
+Semantically equivalent to P*.
+Support for all current CI, although that will come through saga-python hopefully.
+Support for stderr/stdout on CU level.
+
+* which type of jobs are you planning to run with saga-pilot?
+
+All kinds of, given that I'm not an application owner, application workloads come and go.
+
+* what are the performance expectations you have?
+
+In general the pilot-abstraction should not be the bottleneck for the dimension of the infrastructure we work with and the typical application workload we support.
+
+* how critical is support for data handling capabilities?
+
+Essential.
+
+
 ## Melissa
 
 ## Matteo
