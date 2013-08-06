@@ -5,7 +5,7 @@ Please answer the following questions as detailed as possible:
 * which type of jobs are you planning to run with saga-pilot?
 * what are the performance expectations you have?
 * how critical is support for data handling capabilities? 
-* **(NEW)** if you had to design and implement saga-pilot by yourself, guided only by your specific requirements, how would you do it
+* **(NEW)** if you had to design and implement saga-pilot by yourself, guided only by your specific requirements, how would you do it?
 
 ## Ashley
 
