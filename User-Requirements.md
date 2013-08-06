@@ -16,15 +16,55 @@ Please answer the following questions as detailed as possible:
 
 ### how saga-pilot will be used in your research? ###
 
-Saga-pilot will be used by a workload manager both within AIMES and TROY. The workload manager will offer capabilities to automatically define a pilot framework to run a given set of tasks. The requirements for the pilot framework will be derived mainly by inspecting the characteristics of the tasks. Tasks will be grouped in 'stages' and will be related temporally and spatially. More information about the workload manager can be found in the AIMES and TROY wikis:
+Saga-pilot will be used by a workload manager within AIMES and TROY, and as the pilot layer for F*. The workload manager will offer capabilities to define (automatically) a pilot framework. The framework will be tailored to run the tasks of a given workload. The requirements for the pilot framework will be derived mainly by inspecting the characteristics of the tasks. Tasks will be grouped in 'stages' and, in case, will be related temporally and spatially. More information about the workload manager can be found in the AIMES and TROY wikis:
 
 * https://bitbucket.org/shantenujha/aimes/wiki/scenarios
 * https://github.com/saga-project/troy/wiki/Design  
 
 ###  which features of saga-pilot will be most critical for your research? ###
+
+Clean separation and free composition of the following functionalities:
+
+* Framework:
+  * Describe pilot;
+  * describe \*unit;
+  * bind \*unit;
+  * instantiate pilot;
+  * submit \*unit;
+  * execute \*unit.
+* \*Unit control:
+  * suspend *unit execution;
+  * restart *unit execution.
+* \*Unit inspection:
+  * retrieve *unit status;
+  * retrieve partial *unit output;
+  * retrieve *unit output.
+
+Possibly relevant even if, as discussed, we might want to implement a queue system as a 'service' separated from saga-pilot:
+* Describe a queue;
+* bind a queue to a pilot;
+* 'typical' queue operations (add, delete, list, suspend, etc).
+
+Multiple types of interface:
+* REST;
+* python API;
+* command line.
+
 ###  which type of jobs are you planning to run with saga-pilot? ###
+
+Both synthetic and real-life workloads of the following type:
+* Bag of tasks;
+* replicas;
+* chained/coupled ensemble;
+* workflows.
+
 ###  what are the performance expectations you have? ###
-###  how critical is support for data handling capabilities? ### 
+
+Too soon to say from a AIMES/TROY/F* point of view? We know already that scalability will be a big deal - 100K tasks?
+
+###  how critical is support for data handling capabilities? ###
+
+Not critical at the moment but basic data transfer capabilities. 
 
 ## Antons
 
