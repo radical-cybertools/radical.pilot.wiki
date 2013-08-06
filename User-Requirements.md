@@ -9,18 +9,23 @@ Please answer the following questions as detailed as possible:
 ## Ashley
 
 * how saga-pilot will be used in your research?
+
 For now, mostly with regards to figuring out scheduling algorithms -- may be application-level for SCIHM/rock physics/etc later on.
 
 * which features of saga-pilot will be most critical for your research?
+
 Anything relating to the scheduling -- the ability to refine scheduling decisions iteratively with response to external information service + internal state changes would be nice.
 
 * which type of jobs are you planning to run with saga-pilot?
+
 Mostly interested in theoretical scheduling at this point in time; may end up doing SCIHM/rock physics/etc applications, but for the most part fairly short-running "heterogeneous" jobs of varying length w/ data dependencies to start.
 
 * what are the performance expectations you have?
+
 Whatever is needed in order to schedule a "reasonable" application workload in terms of CUs -- still coming up with target applications for this
 
 * how critical is support for data handling capabilities? 
+
 Extremely, at least with regards to scheduling data
 
 ## Mark
