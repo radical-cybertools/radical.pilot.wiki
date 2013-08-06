@@ -40,6 +40,8 @@ The loose collection of notes below represents a number of considerations and re
   * classic stage-in/stage-out directives on CUs will be needed, as they allow automated file movement for large numbers of jobs
   * stdout/stderr streaming would be good for interactivity, and debugging -- possibly via a pub-sub mechanism
   * list of CU working directory, returns list of data access URLs?  This would be in line with general CU inspection capabilities
+* provenance
+  * Structured recording of what happened, where and who, etc. (Also related to performance metrics)
  
 
 
