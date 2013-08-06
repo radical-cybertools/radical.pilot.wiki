@@ -50,16 +50,27 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 
 ## Architecture
 
-* modular component architecture: 
+* component architecture: 
   * separate pilot manager and queue manager into separate modules/services
   * separate notification/callback system for state updates etc.
     (supports flexible information flow to/from pilots, service, applications)
-* Queue as central concept for CU management
-  ('Queue' in the sense as queuing systems use the term, not in the programming abstraction sense)
-* separate communication / protocol layer:
-  * persistent/resilient connectivity backbone (needed due to NAT and FW infested environments)
-  * lightweight protocol layer, open for bulk, async ops, notifications -- at scale (REST most likely)
-  * locality transparency (service locality, agent locality, etc)
+  * Queue as central concept for CU management
+    ('Queue' in the sense as queuing systems use the term, not in the programming abstraction sense)
+
+* layer architecture
+  * separate communication / protocol / semantic layers
+  * communication layer
+    * persistent/resilient connectivity backbone (needed due to NAT and FW infested environments)
+    * network of tornado based services
+    * registry based bootstrapping for network setup/configuration
+    * network can change (expand / shrink) dynamically
+  * coordination layer
+    * lightweight protocol layer, open for bulk, async ops, notifications -- at scale (REST most likely)
+    * push/pull/store based communication configurable
+  * semantic layer
+    * locality transparency (service locality, agent locality, etc)
+    * each network service can be configured as pilot service / queue service / info service / agent
+    * multiple services are either independent (serve different apps / session), or cooperating (scalability)
 
 
 ### Diagrams
