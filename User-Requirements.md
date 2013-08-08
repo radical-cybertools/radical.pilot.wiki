@@ -42,52 +42,52 @@ Large amounts of debugging output would be appreciated for the entire process, e
 ## Mark
 
 
-* how saga-pilot will be used in your research?
+### how saga-pilot will be used in your research?
 
 Primary vehicle to put application workload on infrastructure.
 
-* which features of saga-pilot will be most critical for your research?
+### which features of saga-pilot will be most critical for your research?
 
 Semantically equivalent to P*.
 Support for all current CI, although that will come through saga-python hopefully.
 Support for stderr/stdout on CU level.
 
-* which type of jobs are you planning to run with saga-pilot?
+### which type of jobs are you planning to run with saga-pilot?
 
 All kinds of, given that I'm not an application owner, application workloads come and go.
 
-* what are the performance expectations you have?
+### what are the performance expectations you have?
 
 In general the pilot-abstraction should not be the bottleneck for the dimension of the infrastructure we work with and the typical application workload we support.
 
-* how critical is support for data handling capabilities?
+### how critical is support for data handling capabilities?
 
 Essential.
 
-* **(NEW)** if you had to design and implement saga-pilot by yourself, guided only by your specific requirements, how would you do it?
+### **(NEW)** if you had to design and implement saga-pilot by yourself, guided only by your specific requirements, how would you do it?
 
-Would definitely start from scratch.
+* Would definitely start from scratch.
 
-On very high level I would say that saga-pilot is a very narrow scoped piece of functionality.
-Being able to get an agent onto a resource (obviously using SAGA) and being able to phone home.
+* On very high level I would say that saga-pilot is a very narrow scoped piece of functionality.
+  Being able to get an agent onto a resource (obviously using SAGA) and being able to phone home.
 
-We would have a central, but not necessarily centralized "master".
+* We would have a central, but not necessarily centralized "master".
 
-Agents would be DCI specific, of course making use of a common set of agent functionality.
-If the communucation libraries would allow it, this would in principle allow us to write agents in different languages.
+* Agents would be DCI specific, of course making use of a common set of agent functionality.
+  If the communucation libraries would allow it, this would in principle allow us to write agents in   different languages.
 
-The communucation between agent(s) and master(s) would happen through an well defined communication protocol, but implementation should be abstracted away.
-Main reason for this is that different DCI's will have different cummunication limitations, and there will not be one-size-that-fits-all.
+* The communucation between agent(s) and master(s) would happen through an well defined communication  protocol, but implementation should be abstracted away.
+  Main reason for this is that different DCI's will have different cummunication limitations, and there will not be one-size-that-fits-all.
 
-There would be no notion of push/pull per se, we would have hooks where workers and agents would come together, and possibly pluggable "schedulers" to do the placement of CUs.
-So a queue would not be a fundamental pattern, per se.
+* There would be no notion of push/pull per se, we would have hooks where workers and agents would come together, and possibly pluggable "schedulers" to do the placement of CUs.
+  So a queue would not be a fundamental pattern, per se.
 
-I would take provenance as a principle design principle, as it would be critical for real production usage.
+* I would take provenance as a principle design principle, as it would be critical for real production usage.
 
-The core package would be a simply python library that exposes the Pilot-API. Additional "richer" functionality would be build on top, as either services, or software like TROY.
+* The core package would be a simply python library that exposes the Pilot-API. Additional "richer"  functionality would be build on top, as either services, or software like TROY.
 
-Agents can represent either a slice or a resource or a whole resource.
-Every "physical" resource would at least have one agent associated with it, to have a real hook into every system.
+* Agents can represent either a slice or a resource or a whole resource.
+  Every "physical" resource would at least have one agent associated with it, to have a real hook into every system.
 
 
 ## Melissa
