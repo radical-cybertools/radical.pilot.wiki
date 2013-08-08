@@ -12,3 +12,9 @@
 * invesitgate communication backbone
 * investigate credential / session handling
 * investigate key management
+
+
+## Mark
+
+* add reference and documentation for pilot API
+
