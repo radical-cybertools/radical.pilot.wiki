@@ -64,6 +64,8 @@ In general the pilot-abstraction should not be the bottleneck for the dimension 
 
 Essential.
 
+* **(NEW)** if you had to design and implement saga-pilot by yourself, guided only by your specific requirements, how would you do it?
+
 
 ## Melissa
 
