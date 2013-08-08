@@ -39,7 +39,7 @@ If I were to make it entirely from scratch, while keeping the above consideratio
 
 Large amounts of debugging output would be appreciated for the entire process, especially where control is given to SAGA-Pilot for extended periods of time e.g. pilot.wait().
 
-What I would *not* want to do would be to use our own adaptors, introducing confusion along the lines of BJ's EC2 adaptor causing problems because it doesn't use SAGA-Python's, same for SLURM, etc...
+What I would *not* want to do would be to use our SAGA-Pilot specific adaptors, introducing confusion along the lines of BJ's EC2 adaptor causing problems because it doesn't use SAGA-Python's, same for SLURM, etc...
 
 ## Mark
 
