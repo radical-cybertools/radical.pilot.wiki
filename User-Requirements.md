@@ -66,6 +66,27 @@ Essential.
 
 * **(NEW)** if you had to design and implement saga-pilot by yourself, guided only by your specific requirements, how would you do it?
 
+On very high level I would say that saga-pilot is a very narrow scoped piece of functionality.
+Being able to get an agent onto a resource (obviously using SAGA) and being able to phone home.
+
+We would have a central, but not necessarily centralized "master".
+
+Agents would be DCI specific, of course making use of a common set of agent functionality.
+If the communucation libraries would allow it, this would in principle allow us to write agents in different languages.
+
+The communucation between agent(s) and master(s) would happen through an well defined communication protocol, but implementation should be abstracted away.
+Main reason for this is that different DCI's will have different cummunication limitations, and there will not be one-size-that-fits-all.
+
+There would be no notion of push/pull per se, we would have hooks where workers and agents would come together, and possibly pluggable "schedulers" to do the placement of CUs.
+So a queue would not be a fundamental pattern, per se.
+
+I would take provenance as a principle design principle, as it would be critical for real production usage.
+
+The core package would be a simply python library that exposes the Pilot-API. Additional "richer" functionality would be build on top, as either services, or software like TROY.
+
+Agents can represent either a slice or a resource or a whole resource.
+Every "physical" resource would at least have one agent associated with it, to have a real hook into every system.
+
 
 ## Melissa
 
