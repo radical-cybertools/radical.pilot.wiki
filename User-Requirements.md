@@ -31,13 +31,15 @@ Extremely, at least with regards to scheduling data
 
 * **(NEW)** if you had to design and implement saga-pilot by yourself, guided only by your specific requirements, how would you do it?
 
-1. Start from BigJob, clean code, add programatically-accessible variables to control internal wait times/# of threads/etc
+1. Start from BigJob (because I am just one person! :D), clean code, add programatically-accessible variables to control internal wait times/# of threads/etc
 2. Add bulk operations for submitting/executing CUs on pilots, removing the need for (several) roundtrips per CU execution
 3. Add more timing code to BigJob
 
 If I were to make it entirely from scratch, while keeping the above considerations in mind I would develop the coordination layer first, possibly with distributed coordination and with support for bulk operations.  This seems to be the major constraining factor on CU submission/throughput, so it sounds like the best place to start.  I would next develop the pilot manager + agent components in tandem, with limited/small amounts of functionality (support to grab jobs, execute, add to local simple queue), but with all states/functions accessible via TROY (e.g. grab full queue from TROY, change CU execution order/remove CUs/add CUs -- is this fully covered under P* semantics?)  After that, it would depend on what TROY would need with regards to scheduling/etc.  
 
 Large amounts of debugging output would be appreciated for the entire process, especially where control is given to SAGA-Pilot for extended periods of time e.g. pilot.wait().
+
+What I would *not* want to do would be to use our own adaptors, introducing confusion along the lines of BJ's EC2 adaptor causing problems because it doesn't use SAGA-Python's, same for SLURM, etc...
 
 ## Mark
 
