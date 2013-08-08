@@ -66,6 +66,8 @@ Essential.
 
 * **(NEW)** if you had to design and implement saga-pilot by yourself, guided only by your specific requirements, how would you do it?
 
+Would definitely start from scratch.
+
 On very high level I would say that saga-pilot is a very narrow scoped piece of functionality.
 Being able to get an agent onto a resource (obviously using SAGA) and being able to phone home.
 
