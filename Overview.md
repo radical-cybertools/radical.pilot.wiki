@@ -8,14 +8,26 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 
 ## Requirements
 
-
 ### Functional Requirements 
 
-* provide the known pilot job semantics (P*, BigJob)
 * suitable as underpinning pilot layer for AIMES (and thus TROY)
 * suitable as pilot framework for production infrastructures, while operating fully in user space
 * MUST USE SAGA-python
 
+* pilots:
+    * create
+    * manage
+    * list/...
+    * assign to queues
+* work units:
+    * submit to queue
+    * ordering dependencies: `CU_1 -> DU_2 -> [CU_3,CU_4]` (no other dependencies)
+* inspection:
+    * on pilots
+    * on units
+    * on queues
+    * on actions
+    
 
 ### Non-Functional Requirements 
 
@@ -32,9 +44,12 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 
 ### Excluded Requirements:
 
+* no pilot placement intelligence (the pilot creation request fully constraints placement)
+* no unit placement intelligence (once submitted to a queue, the unit can transparently run on any pilot on that queue)
+* no unit co-location -- units within the same queue are considered fully co-located!
+* scheduler on queue is not exposed
 * no multi-user pilots (they are mostly useless if you cannot map to system accounting, and cannot do sandboxing, which would also require system layer functionality)
 * no credential delegation (this seems just too hard for us to attempt at the moment.  However, we will need other means to solve the data transfer problems.  Also we will use session handles.)
-* no pilot placement intelligence (saga-pilot schedulers are limited to CU placement decisions)
 * no direct support for workflows (some schedulers might interpret task dependencies though)
 * no dynamically resizable pilots (considered to be a corner use case which introduces significant agent complexity)
 
