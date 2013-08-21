@@ -13,7 +13,6 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
 * suitable as underpinning pilot layer for AIMES (and thus TROY)
 * suitable as pilot framework for production infrastructures, while operating fully in user space
 * MUST USE SAGA-python
-
 * pilots:
     * create
     * manage
@@ -102,7 +101,7 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
         * submit CU/DU to queue
         * manage state of those entities
 
-One can consider to routes to support use cases where the application layer wants to change application configuration during run time (e.g. add more replicas on a RE use case, based on resource availability):
+(*) One can consider to routes to support use cases where the application layer wants to change application configuration during run time (e.g. add more replicas on a RE use case, based on resource availability):
     * (a) leave those decisions completely to Troy
     * (b) allow the application to change a submitted DAG
 
