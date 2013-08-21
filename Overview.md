@@ -89,6 +89,27 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
         * multiple services are either independent (serve different apps / session), or cooperating (scalability)
 
 
+* interfaces:
+    * input
+        * abstract parametrized DAG of fine grained application patterns
+        * manipulation of DAG (*)
+        * information about resources
+        * information about pilots (queues, pilots, units)
+    * output
+        * create pilot
+        * create queue
+        * assign pilot to queue
+        * submit CU/DU to queue
+        * manage state of those entities
+
+One can consider to routes to support use cases where the application layer wants to change application configuration during run time (e.g. add more replicas on a RE use case, based on resource availability):
+    * (a) leave those decisions completely to Troy
+    * (b) allow the application to change a submitted DAG
+
+(a) requires deep application knowledge within Troy (what is a replica in RE?  Can I add it if resources are available?  Why would I?) -- so that is not favorable, IMHO.
+(b) requires that the submitted DAG is kept as interface representation, and the application can inspect it (how was a node expanded?  What is the state / performance of it?), and to allow to change it (expand node further etc). 
+   
+
 ### Diagrams
 
 * [architecture diagram](https://docs.google.com/file/d/0BxhScNTfghRIOW5KVzR3cV9MVXc)
