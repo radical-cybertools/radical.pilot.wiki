@@ -20,7 +20,11 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
     * assign to queues
 * work units:
     * submit to queue
-    * ordering dependencies: `CU_1 -> DU_2 -> [CU_3,CU_4]` (no other dependencies)
+    * ordering dependencies: 
+        * `[CU_1 || CU_2]` (unordered)
+        * `[CU_1 && CU_2]` (concurrency)
+        * `[CU_1] -> [DU_2]` (logical dependency)
+        * `[CU_1] -> [CU_2 && CU_3] -> [CU_4 || CU_5]` (combinations)
 * inspection:
     * on pilots
     * on units
