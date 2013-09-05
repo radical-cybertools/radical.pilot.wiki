@@ -1,6 +1,5 @@
 
-
-### Major Requirements
+# Major Requirements
 
 A number of requirements are dominating the actual scoping and fundamental
 design of saga-pilot.  Those requirements are taken from (a) Radical input 
@@ -44,7 +43,7 @@ design of saga-pilot.  Those requirements are taken from (a) Radical input
   * **R-20:** simple fail-safety measures
 
 
-### Scoping of SAGA-Pilot
+# Scoping of SAGA-Pilot
 
 SAGA-Pilot aims to be a pilot framework which
 
@@ -63,11 +62,11 @@ SAGA-Pilot aims to be a pilot framework which
 
 
 
-### Design of SAGA-Pilot
+# Design of SAGA-Pilot
 
 ## Motivation of service oriented architecture
 
-# State Management
+### State Management
 
 Several requirements imply persistent state management, and continuous action
 thereupon:
@@ -118,7 +117,7 @@ provide this functionality.
 
 
 
-# Communication
+### Communication
 
 SAGA-Pilot will need to connect resource components which do not always support
 direct communication links (R-7, R-17)  -- for example, agents will not be able
@@ -129,7 +128,7 @@ A service based approach will support such use cases.  It will need to include
 bridging services (which bridge communication between NAT islands, for example).
 
 
-# Notifications on Backend Inspection, Auditing and Provenance Events
+### Notifications on Backend Inspection, Auditing and Provenance Events
 
 (This is very similar to the state management discussion above, but relevant to
 a slightly different set of use cases.)
@@ -246,7 +245,7 @@ Manager.
 
 
 
-### Performance
+# Performance
 
 There are different metrics to SAGA-Pilot scalability.  We consider the most
 important ones (in decreasing order of importance):
@@ -277,7 +276,7 @@ implementations of these (pluggable) components.
 
 
 
-### Other Points
+# Other Points
 
 Due keep this document short (ha!), we did not discuss several other issues we
 feel are supportive of the presented SOA architecture.  In particular:
