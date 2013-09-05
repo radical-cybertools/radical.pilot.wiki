@@ -37,9 +37,9 @@ design of saga-pilot.  Those requirements are taken from (a) Radical input
 
 ## Personal Preferences:
 
-  * **R-18:** pilot framework now bound to application lifetime
+  * **R-18:** pilot framework not bound to application lifetime
   * **R-19:** errors percolate through the whole stack, up to the application
-  * **R-20:** simple fail-safety measures
+  * **R-20:** provide simple fail-safety measures (pilot dies - assign CUs to other pilot)
 
 
 # Scoping of SAGA-Pilot
