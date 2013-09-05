@@ -1,3 +1,4 @@
+
 ## Why SOA?
 
 * services better suited to support communities
