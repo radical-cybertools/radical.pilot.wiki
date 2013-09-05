@@ -1,4 +1,3 @@
-
 # Major Requirements
 
 A number of requirements are dominating the actual scoping and fundamental
@@ -50,15 +49,14 @@ SAGA-Pilot aims to be a pilot framework which
   * **S-1:** implements the semantics of the pilot API (R-5, R-10..13), 
   * **S-2:** scales over multiple resources, many pilots and many many CUs/DUs
              (R-7, R-9, R-10, R-12, R-13, R-16, R-17), 
-  * **S-3:** can be used in heterogeneous and discontinuous environments [1]
+  * **S-3:** can be used in heterogeneous and discontinuous environments `[1]`
              (R-7, R-10, R-12, R-17), 
   * **S-4:** can handle multiple concurrent application instances (R-11, R-12),
   * **S-6:** transparently handles data (R-2, R-10, R-14),
   * **S-7:** is fully inspectable (R-1, R-4, R-6, R-12).
 
 
-[1]: discontinuous environment: It can not be assumed that an application can
-     always directly communicate with a pilot, and/or vice-versa.
+`[1]`: discontinuous environment: It can not be assumed that an application can always directly communicate with a pilot, and/or vice-versa.
 
 
 
@@ -285,4 +283,5 @@ feel are supportive of the presented SOA architecture.  In particular:
   * the support of long running application sessions
   * the support of security mechanisms (key registries; reconnecting to sessions)
   * the support of CU dependencies, also for CUs which have already finished
+  * several of the requirements listed above...
 
