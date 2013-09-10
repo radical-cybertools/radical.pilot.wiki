@@ -149,6 +149,8 @@ seems advisable for scalability.
 
 ## Proposal for a SOA architecture of SAGA-Pilot
 
+[[/pics/architecture.png]]
+
 We distinguish 5 different types of services. Multiple instances may well be
 living within a single service container (i.e. within a single executable), so
 this separation is initially on a functional level:
