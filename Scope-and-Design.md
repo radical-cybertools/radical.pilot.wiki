@@ -18,6 +18,9 @@ design of saga-pilot.  Those requirements are taken from (a) Radical input
   * **R-8:** pluggable schedulers
   * **R-9:** perf: 100k concurrent CUs with 16 cores each, over 10 resources, in a single application (RepEx)
 
+  * **R-10:** secure communication and service endpoints
+  * **R-11:** support for 3rd party transfer (Pilot API / DataPilot ...)
+
 
 ## Target Use Cases
 
