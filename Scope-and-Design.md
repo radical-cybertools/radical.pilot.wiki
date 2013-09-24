@@ -8,40 +8,47 @@ design of saga-pilot.  Those requirements are taken from (a) Radical input
 
 ## Radical Input 
 
-  * **R-1:** scheduling in response to state changes, inspection (notifications, subscriptions)
-  * **R-2:** handle jobs and data dependencies (mostly on TROY, but...)
-  * **R-3:** bulk operations for performance 
-  * **R-4:** simple debugging / auditing / provenance (data streaming, online filter of streams)
-  * **R-5:** implement P* semantics (PilotData, replication on demand)
-  * **R-6:** stream stdout/stderr on CU level; retrieve partial output (callbacks)
-  * **R-7:** handle communication / networking conditions in various DCIs (NATs, FWs, data push/pull, Laptop users)
-  * **R-8:** pluggable schedulers (research)
-  * **R-9:** perf: 10k concurrent CUs with 16 cores each, over 10 resources, in a single application (RepEx)
+  * **R-1:** **(x)** scheduling in response to state changes, inspection (notifications, subscriptions)
+  * **R-2:** **(x)** handle jobs and data dependencies (mostly on TROY, but...)
+  * **R-3:** **(-)** bulk operations for performance 
+  * **R-4:** **(-)** simple debugging / auditing / provenance (data streaming, online filter of streams)
+  * **R-5:** **(x)** implement P* semantics (PilotData, replication on demand)
+  * **R-6:** **(-)** stream stdout/stderr on CU level; retrieve partial output (callbacks)
+  * **R-7:** **(-)** handle communication / networking conditions in various DCIs (NATs, FWs, data push/pull, Laptop users)
+  * **R-8:** **(x)** pluggable schedulers (research)
+  * **R-9:** **(-)** perf: 10k concurrent CUs with 16 cores each, over 10 resources, in a single application (RepEx)
 
 
 ## Target Use Cases
 
-  * **R-10:** current BigJob use cases 
-  * **R-11:** backend for TROY (bundles...)
-  * **R-12:** backend for gateways (multiple apps per overlay)
-  * **R-13:** Replica Exchange (perf, scale (10k concurrent CUs a 16 cores))
+  * **R-10:** **(-)** current BigJob use cases 
+  * **R-11:** **(x)** backend for TROY (bundles...)
+  * **R-12:** **(-)** backend for gateways (multiple apps per overlay)
+  * **R-13:** **(-)** Replica Exchange (perf, scale (10k concurrent CUs a 16 cores))
 
 
 ## From previous Experiences:
 
-  * **R-14:** data management is 1st order concern 
-  * **R-15:** focus on fail safety, reconnectability, inspection
-  * **R-16:** support multiple agents (well defined agent interface)
-  * **R-17:** handle NATs / Firewalls
-  * **R-18:** secure communication and service endpoints
-  * **R-19:** support for 3rd party transfer (Pilot API / DataPilot ...)
+  * **R-14:** **(x)** data management is 1st order concern 
+  * **R-15:** **(-)** focus on fail safety, reconnectability, inspection
+  * **R-16:** **(-)** support multiple agents (well defined agent interface)
+  * **R-17:** **(-)** handle NATs / Firewalls
+  * **R-18:** **(-)** secure communication and service endpoints
+  * **R-19:** **(-)** support for 3rd party transfer (Pilot API / DataPilot ...)
 
 
 ## Personal Preferences:
 
-  * **R-20:** pilot framework not bound to application lifetime
-  * **R-21:** errors percolate through the whole stack, up to the application
-  * **R-22:** provide simple fail-safety measures (pilot dies - assign CUs to other pilot)
+  * **R-20:** **(-)** pilot framework not bound to application lifetime
+  * **R-21:** **(-)** errors percolate through the whole stack, up to the application
+  * **R-22:** **(-)** provide simple fail-safety measures (pilot dies - assign CUs to other pilot)
+
+**(-)** : not strictly required for research
+**(x)** : strictly required for research
+
+In a non SOA impl, we would:
+  * still need a dumb communication bridge (or only submit from head-nodes)
+  * have troubles to get notifications from pilot to app (in reasonable time) 
 
 
 # Scoping of SAGA-Pilot
