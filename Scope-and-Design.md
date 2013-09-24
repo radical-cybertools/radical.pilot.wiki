@@ -43,8 +43,12 @@ design of saga-pilot.  Those requirements are taken from (a) Radical input
   * **R-21:** **(-)** errors percolate through the whole stack, up to the application
   * **R-22:** **(-)** provide simple fail-safety measures (pilot dies - assign CUs to other pilot)
 
-**(-)** : not strictly required for research
-**(x)** : strictly required for research
+
+### Note:
+
+Legend for above entries:
+  * **(-)** : not strictly required for research
+  * **(x)** : strictly required for research
 
 In a non SOA impl, we would:
   * still need a dumb communication bridge (or only submit from head-nodes)
