@@ -2,6 +2,7 @@
 * [[Discussion]]
 * [[Performance Tests]]
 * [[TODOs]]
+* [[Scope-and-Design]]
 * [[Design Considerations - Notes]]
 * [[Roadmap]]
 * [[User Requirements]]
