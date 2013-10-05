@@ -1,6 +1,9 @@
-[[pics/architecture.sp1.png]] 
 
-[pdf](pics/architecture.sp1.pdf)
+This is a high-level overview over the [SINON.sp1](Sp1) architecture.  The Sinon client modules are basically a thin layer which translate API activities into state changes, which are recorded in a remote [Redis](http://www.redis.io/) database.  The pilot agents are pulling state from the same database -- so there is no direct communication between Sinon and the pilot agents, but all communication is routed via Redis.
+
+The picture also includes an (unsorted) set of interactions, which exemplarily show the relation of API calls to Redis state changes.  Not show is the pilot agent startup sequence -- which is a SAGA job submission, where the pilot agent process receives the Redis URL, session ID and pilot ID as command line or environment settings.
+
+[[pics/architecture.sp1.png]] 
 
 === Legend:
 
@@ -25,4 +28,3 @@
   * `13` : Pilot agent is assigned to a registered `Pilot` entry upon startup
   * `14` : Pilot agent pulls for newly assigned `Unit`s (or gets notified via
              Redis pubsub)
-
