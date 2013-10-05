@@ -1,4 +1,4 @@
-SINON.sp1 uses [Redis](http://www.redis.io) as central persistent data storage, accessed via the SAGA
+[SINON.sp1](Sp1) uses [Redis](http://www.redis.io) as central persistent data storage, accessed via the SAGA
 Advert Package.  The data model is as follows: 
 
 State for all entities is kept in a name space hierarchy, which separates
