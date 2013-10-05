@@ -1,4 +1,5 @@
 SP1 of Sinon will be a simple, module based python implementation of a pilot framework.  Its architecture is similar to the [BigJob](https://github.com/saga-project/BigJob/wiki) architecture: a client side python library and a remote pilot agent communicate over a central [REDIS](http://www.redis.io/) instance, which is used as central storage for state information.  All remote interactions of the SP1 implementation will be based on [SAGA-Python](https://github.com/saga-project/saga-python/wiki).
 
  * [[SP1 Architecture]]
- * [[SP2 Data Model]]
+ * [[SP1 Data Model]]
+ * [[SP1 Scheduler Plugins]]
