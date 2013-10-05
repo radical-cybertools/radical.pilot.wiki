@@ -6,12 +6,12 @@ The scheduler plugin interface is rather simple:
  * the scheduler module must include two structures:
     * a description dictionary like this one:
 ```
-    PLUGIN_DESCRIPTION = {
-        'name'        : 'round_robin', 
-        'version'     : '0.1',
-        'type'        : 'unit_scheduler', 
-        'description' : 'simple scheduler, assigns CUs to pilots in round-robin fashion.'
-    }
+PLUGIN_DESCRIPTION = {
+    'name'        : 'round_robin', 
+    'version'     : '0.1',
+    'type'        : 'unit_scheduler', 
+    'description' : 'simple scheduler, assigns CUs to pilots in round-robin fashion.'
+}
 ```
     * the scheduler class, similar to this stub:
 ```
