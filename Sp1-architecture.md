@@ -1,6 +1,6 @@
 [[pics/architecture.sp1.png]] 
 
-[[pics/architecture.sp1.pdf]]
+[pdf](pics/architecture.sp1.pdf)
 
 === Legend:
 
