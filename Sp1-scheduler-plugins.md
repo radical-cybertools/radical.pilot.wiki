@@ -1,4 +1,4 @@
-The  Sinon `UnitManager` classes are responsible for assigning and enacting submitted `Unit`s on the respectively available `Pilot`s.  The specific placement algorithm is encapsulated in scheduler plugins, to support research and experiments on different scheduling strategies.
+The  [Sinon.sp1](Sp1) `UnitManager` classes are responsible for assigning and enacting submitted `Unit`s on the respectively available `Pilot`s.  The specific placement algorithm is encapsulated in scheduler plugins, to support research and experiments on different scheduling strategies.
 
 The scheduler plugin interface is rather simple:
 
