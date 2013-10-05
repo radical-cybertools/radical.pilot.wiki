@@ -1,3 +1,4 @@
+
 # Major Requirements
 
 A number of requirements are dominating the actual scoping and fundamental
@@ -37,7 +38,7 @@ design of saga-pilot.  Those requirements are taken from (a) Radical input
   * **R-19:** **(-)** support for 3rd party transfer (Pilot API / DataPilot ...)
 
 
-## Personal Preferences:
+## 'Personal Preferences': 
 
   * **R-20:** **(-)** pilot framework not bound to application lifetime
   * **R-21:** **(-)** errors percolate through the whole stack, up to the application
@@ -97,8 +98,8 @@ thereupon:
            data).  
 
   * R-4 - auditing/provenance: provenance information are relatively useless
-          when they only exist in log files, at least for the current
-          application.
+          when they only exist in log files, at least for the currently active
+          application instances.
 
   * S-4 - concurrent applications: scheduling of new (concurrent) workloads will 
           need to evaluate previous (still active) workloads.
@@ -111,6 +112,7 @@ thereupon:
           for an entity which can maintain information about that binding, to
           bridge the time between death of submission script and startup of the
           pilot.
+
 
 Persistent state management can be had by dumb means such as centralized data
 file dumps, which are read and evaluated on each agent or user script activity.
@@ -139,7 +141,7 @@ A service based approach will support such use cases.  It will need to include
 bridging services (which bridge communication between NAT islands, for example).
 
 
-### Notifications on Backend Inspection, Auditing and Provenance Events
+### Notifications on Inspection, Auditing and Provenance Events
 
 (This is very similar to the state management discussion above, but relevant to
 a slightly different set of use cases.)
@@ -168,8 +170,8 @@ We distinguish 5 different types of services. Multiple instances may well be
 living within a single service container (i.e. within a single executable), so
 this separation is initially on a functional level:
 
-  * **Pilot Manager:** creates pilots agents, based on submitted requests
-  * **Unit Manager:** (aka Queue Manager, see below), manages submitted CUs and DUs
+  * **Pilot Manager:** (Pilot Provisioner) creates pilots agents, based on submitted requests
+  * **Unit  Manager:** (Workload Manager, aka Queue Manager, see below), manages submitted CUs and DUs
   * **Pilot Agent:** manages a resource slice, executes CUs
   * **Information Service:** manages notification, auditing, provenance; guides
     inspection
@@ -299,3 +301,8 @@ feel are supportive of the presented SOA architecture.  In particular:
   * the support of security mechanisms (key registries; reconnecting to sessions)
   * the support of CU dependencies, also for CUs which have already finished
   * several of the requirements listed above...
+  * several of the requirements listed above...
+
+The discussion above woefully ignored several security considerations -- those
+will be discussed in a different document.
+
