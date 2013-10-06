@@ -10,7 +10,7 @@ We consider (the first implementation of) [TROY](https://github.com/saga-project
 
 * [RADICAL Definitions](https://docs.google.com/document/d/1ZKjLU-ByU9P-13EcYxYAORsz0G5ht4maiSfAOaPNf58/)
 * [Aimes Project](https://bitbucket.org/shantenujha/aimes/wiki/)
-* [Next Generation Middleware](https://github.com/saga-project/ngmw/wiki/) (including ** modeling 
+* [Next Generation Middleware](https://github.com/saga-project/ngmw/wiki/) (including ** modeling)
 * [Troy](https://github.com/saga-project/troy/wiki) : Tiered Resource OverlaY
 * [Sinon](https://github.com/saga-project/saga-pilot/wiki/) : aka. SAGA-Pilot
 * [Bigjob](http://saga-project.github.com/BigJob/) : Pilot Job Framework
