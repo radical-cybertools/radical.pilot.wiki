@@ -1,5 +1,4 @@
-
-### [[Sinon.SP1]](SP1) Mission Statement
+### [Sinon.SP1](SP1) Mission Statement
 
 The first implementation of SAGA-Pilot (aka. Sinon) will focus **solely** on the research purposes of the RADICAL group, and aims to specifically support:
 
