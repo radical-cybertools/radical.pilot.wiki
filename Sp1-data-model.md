@@ -75,3 +75,6 @@ and `Unit`s, too, so that they get notified of state changes etc.
 The Scheduler lives in its own thread, within the `UnitManager` instance, and gets
 information about new `Unit` submissions via a queue.  It is then tasked to move
 the `Unit`s around in the `UnitManager` subtree, according to some clever scheme.
+
+Move operations are considered atomic.  Unit Entries are owned by the parent entity (UM or Pilot), and only that entity is allowed to update state, and to move the unit.
+ 
