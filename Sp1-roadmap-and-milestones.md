@@ -63,6 +63,8 @@
     * packaging / pypi
     * examples
     * performance of components is measured and **understood**
+    * performs as well as BigJob
     * multiple UnitManagers, multiple Pilots, Pilots on several UMs
     * can replace BigJob as Troy backend
+    * can run bag of tasks O(100) tasks
 
