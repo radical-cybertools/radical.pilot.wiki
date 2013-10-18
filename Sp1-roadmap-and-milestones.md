@@ -43,9 +43,26 @@
   * dumb unit scheduler
 * **MS2: November 15**
   * API layer pushes to DB
-  * agent pulls from DB
+  * agent works on on one machine on FutureGrid
+  * **one** agent pulls from DB
   * agent enacts
   * agent pushes state to DB
   * API pulls from DB
-  * perf measurements of aboce
+  * perf measurements of above
+* **MS3: November 30**
+  * multiple agents get notifications from DB
+  * API layer gets notification from DB
+  * non-dumb scheduling over multiple agents
+  * reconnect to agents
+  * integration with Troy
+  * agent works on FG/XSEDE (incl. Cray)
+  * perf measurements of bag-of-tasks use case
+  * API documentation 
+* **MS4: December 15**
+  * full documentation
+  * packaging / pypi
+  * examples
+  * performance of components is measured and **understood**
+  * multiple UnitManagers, multiple Pilots, Pilots on several UMs
+  * can replace BigJob as Troy backend
 
