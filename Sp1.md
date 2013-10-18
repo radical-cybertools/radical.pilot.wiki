@@ -3,6 +3,7 @@ SP1 of Sinon will be a simple, module based python implementation of a pilot fra
  * [[SP1 Mission Statement]]
  * [[SP1 Architecture]]
  * [[SP1 Data Model]]
+ * [[SP1 Roadmap and Milestones]]
  * [[SP1 Scheduler Plugins]]
 
 ### Meeting Notes
