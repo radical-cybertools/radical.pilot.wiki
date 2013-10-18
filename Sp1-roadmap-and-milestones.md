@@ -8,61 +8,61 @@
 ### Responsibilities
 
 * **Ole**
-  * data model
-  * interaction / abstraction of DB backend
-  * pilot agent
-    * pull from DB
-    * notifications from DB
-  * documentation
-  * packaging / pypi
+    * data model
+    * interaction / abstraction of DB backend
+    * pilot agent
+        * pull from DB
+        * notifications from DB
+    * documentation
+    * packaging / pypi
 * **Andre**
-  * API layer
-  * API - to - DB interactions
-    * push to DB
-    * notifications from DB
-  * documentation
-  * demos, examples
+    * API layer
+    * API - to - DB interactions
+        * push to DB
+        * notifications from DB
+    * documentation
+    * demos, examples
 * **Antons** 
-  * adapt pilot agent for Cray
-  * support for unit tests
-  * performance testing (micro benchmarks, full stack testing, compare to BigJob)
-* Ashley**
-  * unit manager scheduling plugins
+    * adapt pilot agent for Cray
+    * support for unit tests
+    * performance testing (micro benchmarks, full stack testing, compare to BigJob)
+* **Ashley**
+    * unit manager scheduling plugins
 
 
 ### Milestones:
 
 * **MS1: October 30**
-  * API agreed upon
-  * DB backend agreed upon
-  * first version of data model
-  * coding framework in place
-    * api layer
-    * plugin scheduler / structure
-    * interface to DB backend (rudimentary)
-  * dumb unit scheduler
+    * API agreed upon
+    * DB backend agreed upon
+    * first version of data model
+    * coding framework in place
+        * api layer
+        * plugin scheduler / structure
+        * interface to DB backend (rudimentary)
+    * dumb unit scheduler
 * **MS2: November 15**
-  * API layer pushes to DB
-  * agent works on on one machine on FutureGrid
-  * **one** agent pulls from DB
-  * agent enacts
-  * agent pushes state to DB
-  * API pulls from DB
-  * perf measurements of above
+    * API layer pushes to DB
+    * agent works on on one machine on FutureGrid
+    * **one** agent pulls from DB
+    * agent enacts
+    * agent pushes state to DB
+    * API pulls from DB
+    * perf measurements of above
 * **MS3: November 30**
-  * multiple agents get notifications from DB
-  * API layer gets notification from DB
-  * non-dumb scheduling over multiple agents
-  * reconnect to agents
-  * integration with Troy
-  * agent works on FG/XSEDE (incl. Cray)
-  * perf measurements of bag-of-tasks use case
-  * API documentation 
+    * multiple agents get notifications from DB
+    * API layer gets notification from DB
+    * non-dumb scheduling over multiple agents
+    * reconnect to agents
+    * integration with Troy
+    * agent works on FG/XSEDE (incl. Cray)
+    * perf measurements of bag-of-tasks use case
+    * API documentation 
 * **MS4: December 15**
-  * full documentation
-  * packaging / pypi
-  * examples
-  * performance of components is measured and **understood**
-  * multiple UnitManagers, multiple Pilots, Pilots on several UMs
-  * can replace BigJob as Troy backend
+    * full documentation
+    * packaging / pypi
+    * examples
+    * performance of components is measured and **understood**
+    * multiple UnitManagers, multiple Pilots, Pilots on several UMs
+    * can replace BigJob as Troy backend
 
