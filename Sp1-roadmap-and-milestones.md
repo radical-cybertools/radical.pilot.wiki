@@ -1,4 +1,4 @@
-### Outline
+### [Sinon.SP1](SP1) Development
 
 * **Development team:** Ole, AndreM, Ashley, Antons.
 * **Dev meeting:** Tuesday, 3pm - 4pm EST.
@@ -70,4 +70,3 @@
     * multiple UnitManagers, multiple Pilots, Pilots on several UMs
     * can replace BigJob as Troy backend
     * can run bag of tasks O(100) tasks
-
