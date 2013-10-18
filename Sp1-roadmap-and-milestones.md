@@ -9,7 +9,7 @@
 
 * **Ole**
     * data model
-    * interaction / abstraction of DB backend
+    * interaction / abstraction of DB backend (business logic)
     * pilot agent
         * pull from DB
         * notifications from DB
@@ -21,6 +21,7 @@
         * push to DB
         * notifications from DB
     * documentation
+    * provisioning
     * demos, examples
 * **Antons** 
     * adapt pilot agent for Cray
@@ -34,6 +35,7 @@
 
 * **MS1: October 30**
     * API agreed upon
+      * incl. packaging und pypi
     * DB backend agreed upon
     * first version of data model
     * coding framework in place
@@ -41,6 +43,7 @@
         * plugin scheduler / structure
         * interface to DB backend (rudimentary)
     * dumb unit scheduler
+    * config file support
 * **MS2: November 15**
     * API layer pushes to DB
     * agent works on on one machine on FutureGrid
