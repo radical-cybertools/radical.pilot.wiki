@@ -3,10 +3,10 @@
 The first implementation of SAGA-Pilot (aka. Sinon) will focus **solely** on the research purposes of the RADICAL group, and aims to specifically support:
 
 * **The implementation and evaluation of scheduling algorithms.**
-    * a plugin mechanism allows to exchange unit scheduler algorithms.
-    * scheduler algorithms can act upon pilots in `PENDING` and `ACTIVE` states, and upon units in `NEW` and `PENDING` states.
-    * scheduling decisions are enacted by Sinon.
-* the investigation and refinement of P* semantics,
+    * A plugin mechanism allows to exchange unit scheduler algorithms.
+    * Scheduler algorithms can act upon pilots in `PENDING` and `ACTIVE` states, and upon units in `NEW` and `PENDING` states.
+    * Scheduling decisions are enacted by Sinon.
+* **The investigation and refinement of P* semantics.**
     * The differences between the BigJob pilot API and the Sinon Pilot API are motivated and documented.
     * The mapping of Sinon components to P* components is motivated and documented.
     * Sinon supports research on PilotData (see below).
