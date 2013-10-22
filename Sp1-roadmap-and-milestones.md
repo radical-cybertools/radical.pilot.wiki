@@ -62,7 +62,7 @@
     * perf measurements of bag-of-tasks use case
     * API documentation 
 * **MS4: December 15**
-    * full documentation
+    * documentation for API and Data Model
     * packaging / pypi
     * examples
     * performance of components is measured and **understood**
