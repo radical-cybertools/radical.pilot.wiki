@@ -34,19 +34,19 @@
 ### Milestones:
 
 * **MS1: October 30**
-    * API agreed upon
-      * incl. packaging und pypi
-    * DB backend agreed upon
-    * first version of data model
-    * coding framework in place
-        * api layer
-        * plugin scheduler / structure
-        * interface to DB backend (rudimentary)
-    * dumb unit scheduler
-    * config file support
-    * **demo:** 
-        * a local `easy_install` results in a 'functional' unstallation (see below)
-        * UM, Pilot and CU representations can be created in the DB, from API calls.
+    * OK - API agreed upon
+      * OK - incl. packaging und pypi
+    * OK - DB backend agreed upon
+    * ?? - first version of data model
+    * ?? - coding framework in place
+        * OK - api layer
+        * OK - plugin scheduler / structure
+        * ?? - interface to DB backend (rudimentary)
+    * OK - dumb unit scheduler
+    * OK - config file support
+    * ?? - **demo:** 
+        * OK - a local `easy_install` results in a 'functional' installation (see below)
+        * ?? - UM, Pilot and CU representations can be created in the DB, from API calls.
 * **MS2: November 15**
     * API layer pushes to DB
     * agent works on on one machine on FutureGrid
