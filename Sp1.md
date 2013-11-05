@@ -12,3 +12,4 @@ SP1 of Sinon will be a simple, module based python implementation of a pilot fra
  * [[2013-10-15]]
  * [[2013-10-22]]
  * [[2013-10-29]]
+ * [[2013-11-05]]
