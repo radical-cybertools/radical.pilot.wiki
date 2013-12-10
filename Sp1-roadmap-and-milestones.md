@@ -37,7 +37,7 @@
     * OK - API agreed upon
       * OK - incl. packaging und pypi
     * OK - DB backend agreed upon
-    * ?? - first version of data model
+    * OK - first version of data model
     * OK - coding framework in place
         * OK - api layer
         * OK - plugin scheduler / structure
