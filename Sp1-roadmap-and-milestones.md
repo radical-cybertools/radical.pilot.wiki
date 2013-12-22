@@ -91,6 +91,7 @@
         * OK - after 10 bulks: disconnect / reconnect
         * ?? - state changes for pilots and CUs are delivered via notifications
         * ?? - performance for above is measured and reported routinely 
+    * **Addendum**: This milestone is delayed until Sinon can support Troy demos 1 and 2, on Futuregrid.  That will define Sinon's readiness for a RC1.
 * **MS5: February 1**
     * ?? - Sinon can replace BigJob-as-is, within the Radical, i.e. it provides the same functionality as bigjob, as used by:
         * ?? - Ashley's benchmark scripts
