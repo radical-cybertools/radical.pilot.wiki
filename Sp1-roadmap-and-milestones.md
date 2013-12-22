@@ -91,3 +91,19 @@
         * OK - after 10 bulks: disconnect / reconnect
         * ?? - state changes for pilots and CUs are delivered via notifications
         * ?? - performance for above is measured and reported routinely 
+* **MS5: February 1**
+    * ?? - Sinon can replace BigJob-as-is, within the Radical, i.e. it provides the same functionality as bigjob, as used by:
+            * ?? - Ashley's benchmark scripts
+            * ?? - Anjani's experiments
+            * ?? - Troy 
+            * ?? - Aimes
+    * the respective stakeholders decide when this milestone is met
+* **MS6: ??**
+    * ?? - Sinon can replace BigJob as research vehicle, within the Radical, i.e. it is deemed fit for current **and upcoming** research projects, such as
+            * ?? - Mark's work on workflows and pilot data
+            * ?? - Ashley's work on Scheduling
+            * ?? - Melissa's work on Affinities
+            * ?? - Matteo's work on Federation
+            * ?? - Andre's work on Application Modeling
+    * the respective stakeholders decide when this milestone is met
+
