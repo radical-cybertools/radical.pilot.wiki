@@ -99,14 +99,13 @@
         * ?? - Anjani's experiments
         * ?? - Troy 
         * ?? - Aimes
-        * ?? - Affinity implementation
+        * ?? - Affinity Implementation
         * ?? - "Workflow" scripts that use BJS [needs discussing]
     * the respective stakeholders decide when this milestone is met, and collaborate on the respective demos
 * **MS6: ??**
     * ?? - Sinon can replace BigJob as research vehicle, within the Radical, i.e. it is deemed fit for current **and upcoming** research projects, such as
         * ?? - Mark's work on workflows and pilot data
         * ?? - Ashley's work on Scheduling
-        * ?? - Melissa's work on Affinities
         * ?? - Matteo's work on Federation
         * ?? - Andre's work on Application Modeling
     * the respective stakeholders decide when this milestone is met, and collaborate on the respective demos
