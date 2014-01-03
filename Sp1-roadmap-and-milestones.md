@@ -102,6 +102,7 @@
         * ?? - Affinity Implementation
         * ?? - "Workflow" scripts that use BJS [needs discussing]
     * the respective stakeholders decide when this milestone is met, and collaborate on the respective demos
+    * ability to replace BJ means that it is usable by the respective user
 * **MS6: ??**
     * ?? - Sinon can replace BigJob as research vehicle, within the Radical, i.e. it is deemed fit for current **and upcoming** research projects, such as
         * ?? - Mark's work on workflows and pilot data
