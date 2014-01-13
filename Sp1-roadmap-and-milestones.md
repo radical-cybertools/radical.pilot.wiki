@@ -92,7 +92,6 @@
         * ?? - state changes for pilots and CUs are delivered via notifications
         * ?? - performance for above is measured and reported routinely 
     * **Addendum**: This milestone is delayed until Sinon can support Troy demos 1 and 2, on Futuregrid.  That will define Sinon's readiness for a RC1.
-
 * **MS5: February 1**
     * ?? - Sinon can replace BigJob-as-is, within the Radical, i.e. it provides the same functionality as bigjob, as used by:
         * ?? - Ashley's benchmark scripts
@@ -103,6 +102,13 @@
         * ?? - "Workflow" scripts that use BJS [needs discussing]
     * the respective stakeholders decide when this milestone is met, and collaborate on the respective demos
     * ability to replace BJ means that it is usable by the respective user
+    * required features: 
+        * reliable and simple deployment on local machines and on FutureGrid / XSEDE
+        * performance comparable to BigJob (or faster, obviously)
+        * no major tickets for 2 weeks after Tutorial / hand-over to Radical users
+        * Vishal's use case can be run with BJS, where Sinon replaces BJ
+        * data staging is considered to be performed out-of-band, e.g. via SAGA-Python / BJS
+        * Troy can reliably use multiple pilots, many CUs, for its demo-3 (https://github.com/saga-project/troy/wiki/Roadmap#final-demo-demo-3)
 * **MS6: ??**
     * ?? - Sinon can replace BigJob as research vehicle, within the Radical, i.e. it is deemed fit for current **and upcoming** research projects, such as
         * ?? - Mark's work on workflows and pilot data
