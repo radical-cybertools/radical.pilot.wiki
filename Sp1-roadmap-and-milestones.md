@@ -103,12 +103,13 @@
     * the respective stakeholders decide when this milestone is met, and collaborate on the respective demos
     * ability to replace BJ means that it is usable by the respective user
     * required features: 
-        * reliable and simple deployment on local machines and on FutureGrid / XSEDE
+        * reliable and simple deployment on local machines and on FutureGrid / XSEDE (alamo, sierra, india, hotel; possibly stampede, lonestar)
         * performance comparable to BigJob (or faster, obviously)
-        * no major tickets for 2 weeks after Tutorial / hand-over to Radical users
+        * no major (show-stopping) tickets by 2 weeks after Tutorial / hand-over to Radical users
         * Vishal's use case can be run with BJS, where Sinon replaces BJ
-        * data staging is considered to be performed out-of-band, e.g. via SAGA-Python / BJS
         * Troy can reliably use multiple pilots, many CUs, for its demo-3 (https://github.com/saga-project/troy/wiki/Roadmap#final-demo-demo-3)
+        * data staging is considered to be performed out-of-band, e.g. via SAGA-Python / BJS
+        * supported functionality (as per above) is documented, and covered by unit tests.
 * **MS6: ??**
     * ?? - Sinon can replace BigJob as research vehicle, within the Radical, i.e. it is deemed fit for current **and upcoming** research projects, such as
         * ?? - Mark's work on workflows and pilot data
