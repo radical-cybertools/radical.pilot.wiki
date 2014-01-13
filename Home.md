@@ -15,6 +15,3 @@ We consider (the first implementation of) [TROY](https://github.com/saga-project
 * [SAGA-Pilot](https://github.com/saga-project/saga-pilot/wiki/)
 * [Bigjob](http://saga-project.github.com/BigJob/) : Pilot Job Framework
 
-### SP1 Design Documents:
-
-* [[X]]
