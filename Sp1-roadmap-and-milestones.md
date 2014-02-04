@@ -96,8 +96,8 @@
     * ?? - Sinon can replace BigJob-as-is, within the Radical, i.e. it provides the same functionality as bigjob, as used by:
         * ?? - Ashley's benchmark scripts
         * ?? - Anjani's experiments
-        * ?? - Troy 
-        * ?? - Aimes
+        * OK - Troy 
+        * NA - Aimes
         * ?? - Affinity Implementation
         * ?? - "Workflow" scripts that use BJS [needs discussing]
     * the respective stakeholders decide when this milestone is met, and collaborate on the respective demos
@@ -110,7 +110,12 @@
         * Troy can reliably use multiple pilots, many CUs, for its demo-3 (https://github.com/saga-project/troy/wiki/Roadmap#final-demo-demo-3)
         * data staging is considered to be performed out-of-band, e.g. via SAGA-Python / BJS
         * supported functionality (as per above) is documented, and covered by unit tests.
-* **MS6: ??**
+* **MS6: March 15**
+    * Focus on Data Capabilities
+    * ?? - Sinon has basic data management capabilities, short of PilotData
+        * CU level data staging
+        * support for $HOME or equivalent
+* **MS7: ??**
     * ?? - Sinon can replace BigJob as research vehicle, within the Radical, i.e. it is deemed fit for current **and upcoming** research projects, such as
         * ?? - Mark's work on workflows and pilot data
         * ?? - Ashley's work on Scheduling
