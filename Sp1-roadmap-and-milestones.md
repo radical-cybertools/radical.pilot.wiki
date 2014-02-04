@@ -58,17 +58,17 @@
     * **demo:** 
         * OK - submit 1 Pilot to india
         * OK - run 1 bulk of 10 CUs on that pilot (CUs have constant runtime)
-        * ?? - state pulling from application reports CU and Pilot states truthfully
+        * OK - state pulling from application reports CU and Pilot states truthfully
         * ?? performance for above is measured and reported routinely 
 * **MS3: November 30**
-    * ?? - multiple agents get notifications from DB
+    * OK - multiple agents get notifications from DB
     * ?? - API layer gets notification from DB
     * ?? - non-dumb scheduling over multiple agents
     * OK - reconnect to agents
-    * ?? - integration with Troy
+    * OK - integration with Troy
     * OK - agent works on FG
     * ?? - perf measurements of bag-of-tasks use case
-    * ?? - API documentation 
+    * OK - API documentation 
     * **demo:** 
         * OK - submit 2 Pilot to india and 2 to sierra
         * OK - run 10 bulks of 10 CUs (CUs vary in runtime)
@@ -76,14 +76,14 @@
         * ?? - state changes for pilots and CUs are delivered via notifications
         * ?? - performance for above is measured and reported routinely 
 * **MS4: December 15**
-    * ?? - documentation for API and Data Model
+    * OK - documentation for API and Data Model
     * OK - packaging / pypi
-    * ?? - examples
+    * OK - examples
     * ?? - performance of components is measured and **understood**
     * OK - performs as well as BigJob
     * OK - multiple UnitManagers, multiple Pilots, Pilots on several UMs
     * ?? - can replace BigJob as Troy backend
-    * ?? - can run bag of tasks O(100) tasks
+    * OK - can run bag of tasks O(100) tasks
     * **demo:** 
         * OK - submit 4 Pilot to india and 4 to sierra
         * OK - create 2 UnitManagers with 4 pilots each
@@ -103,18 +103,19 @@
     * the respective stakeholders decide when this milestone is met, and collaborate on the respective demos
     * ability to replace BJ means that it is usable by the respective user
     * required features: 
-        * reliable and simple deployment on local machines and on FutureGrid / XSEDE (alamo, sierra, india, hotel; possibly stampede, lonestar)
-        * performance comparable to BigJob (or faster, obviously)
-        * no major (show-stopping) tickets by 2 weeks after Tutorial / hand-over to Radical users
-        * Vishal's use case can be run with BJS, where Sinon replaces BJ
-        * Troy can reliably use multiple pilots, many CUs, for its demo-3 (https://github.com/saga-project/troy/wiki/Roadmap#final-demo-demo-3)
-        * data staging is considered to be performed out-of-band, e.g. via SAGA-Python / BJS
-        * supported functionality (as per above) is documented, and covered by unit tests.
+        * ?? - reliable and simple deployment on local machines and on FutureGrid / XSEDE (alamo, sierra, india, hotel; possibly stampede, lonestar)
+        * OK - performance comparable to BigJob (or faster, obviously)
+        * ?? - no major (show-stopping) tickets by 2 weeks after Tutorial / hand-over to Radical users
+        * OK - Vishal's use case can be run with BJS, where Sinon replaces BJ
+        * OK - Troy can reliably use multiple pilots, many CUs, for its demo-3 (https://github.com/saga-project/troy/wiki/Roadmap#final-demo-demo-3)
+        * OK - data staging is considered to be performed out-of-band, e.g. via SAGA-Python / BJS
+        * OK - supported functionality (as per above) is documented, and covered by unit tests.
 * **MS6: March 15**
-    * Focus on Data Capabilities
+    * Focus on Data Capabilities, stability
     * ?? - Sinon has basic data management capabilities, short of PilotData
         * CU level data staging
         * support for $HOME or equivalent
+    * ?? - ticket queue is under control
 * **MS7: ??**
     * ?? - Sinon can replace BigJob as research vehicle, within the Radical, i.e. it is deemed fit for current **and upcoming** research projects, such as
         * ?? - Mark's work on workflows and pilot data
