@@ -2,7 +2,7 @@
 
 * **Agenda:**
   * Anton's perf test plan
-  * expectations on data staging performance
+  * expectations on data staging performance (compared to BJS)
 
 * **Notes:**
   * 
