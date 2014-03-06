@@ -6,9 +6,9 @@ SP1 of Sinon will be a simple, module based python implementation of a pilot fra
  * [[SP1 Data Model]]
  * [[SP1 Scheduler Plugins]]
 
-### Meeting Notes
+## Meeting Notes
 
-#### Weekly Calls
+### Weekly Calls
 
  * [[2013-10-08]]
  * [[2013-10-15]]
@@ -29,5 +29,5 @@ SP1 of Sinon will be a simple, module based python implementation of a pilot fra
  * [[2014-02-25]]
  * [[2014-03-03]]
 
-#### Performance Calls
+### Performance Calls
  * [[2014-03-06]]
