@@ -8,6 +8,8 @@ SP1 of Sinon will be a simple, module based python implementation of a pilot fra
 
 ### Meeting Notes
 
+#### Weekly Calls
+
  * [[2013-10-08]]
  * [[2013-10-15]]
  * [[2013-10-22]]
@@ -26,3 +28,6 @@ SP1 of Sinon will be a simple, module based python implementation of a pilot fra
  * [[2014-02-18]]
  * [[2014-02-25]]
  * [[2014-03-03]]
+
+#### Performance Calls
+ * [[2014-03-06]]
