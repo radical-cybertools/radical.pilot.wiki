@@ -117,6 +117,7 @@
         * support for $HOME or equivalent
     * ?? - ticket queue is under control
 * **MS7: ??**
+    * [[MS-7]]
     * ?? - Sinon can replace BigJob as research vehicle, within the Radical, i.e. it is deemed fit for current **and upcoming** research projects, such as
         * ?? - Mark's work on workflows and pilot data
         * ?? - Ashley's work on Scheduling
