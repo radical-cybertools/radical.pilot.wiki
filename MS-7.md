@@ -1,0 +1,57 @@
+# Radical-Pilot MS-7
+
+## Driving Use Cases
+* EnsembleMD-TK
+* Troy v2.0
+
+## Main Features
+* (1) MPI support (multi-node) 				MAY
+* (2) Cray support						JUNE
+* (3) scalability/performance toward use cases		JULY
+* (4) to be discussed: data staging / sharing (Mark's input) 	???
+
+## Responsibilities
+* detailed requirements for EnMDTK: OW (April)
+* detailed requirements for Troy: AM (April)
+* MPI: OW (April / May)
+* Cray: AT (April / May), OW (May/June)
+* performance, delivering towards EnMDTK, Troy: AM (April-July), Ole (June, July)
+* target release date: end of July (Ole is away parts of May/June)
+
+## Checkpoints
+* May 1:	
+  * OW, AM: requirements complete
+  * OW: implementation plan for MPI support
+  * AT, OW: draft implementation plan for Cray agent
+* May 8: 
+  * ALL: agree on implementation plan for Cray agent
+* May 15:
+  * OW: MPI support complete 
+  * AM: MPI integration tests set up
+* May 22:
+  * AM, OW: integration tests for MPI stable for multiple use cases / machines
+  * AM: MPI support integrated in Troy
+* May 29:
+  * OW/AT: prototype for Cray agent -- reconfirm implementation plan
+  * ALL: documentation of performance bottleneck
+* June 5:
+  * ALL: agreement on optimization targets
+* June 12:
+  * AM: benchmarks set up, benchmark targets are documented
+* June 19:
+  * ALL: slacking
+* June 26:
+  * OW: testable prototype of Cray agent
+  * AM: first results on optimization 
+  * AM: document/plan for use case integration
+* July 3:
+  * OW: release Cray agent support
+* July 10:
+  * AM: benchmark targets reached
+  * OW: release candidate
+* July 17:
+  * ALL: iteration / testing
+* July 24:
+  * ALL: iteration / testing
+* July 31:
+  * ALL: release, party
