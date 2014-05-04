@@ -27,10 +27,11 @@ exclude the use case of inter-node MPI on Cray.
   * OW, AM: requirements complete
 * May 8: 
   * OW: simple MPI support for Stampede complete (prototype)
-  * AT, OW: draft implementation plan for Cray agent
+  * AT, OW: draft architecture for Cray agent
 * May 15:
   * MS: implementation proposal for MPI support beyond stampede
   * AM: MPI integration tests set up
+  * OW: first prototype of non-MPI agent for cray
   * ALL: agree on implementation plan for Cray agent
 * May 22:
   * AM: MPI support integrated in Troy
@@ -43,14 +44,13 @@ exclude the use case of inter-node MPI on Cray.
   * ALL: agreement on optimization targets
 * June 12:
   * AM: benchmarks set up, benchmark targets are documented
-* June 19:
-  * ALL: slacking
-* June 26:
   * OW: testable prototype of Cray agent
+* June 19:
+  * OW: release Cray agent support
+* June 26:
   * AM: first results on optimization 
   * AM: document/plan for use case integration
 * July 3:
-  * OW: release Cray agent support
 * July 10:
   * AM: benchmark targets reached
   * OW: release candidate
