@@ -30,7 +30,7 @@ exclude the use case of inter-node MPI on Cray.
   * AT, OW: draft architecture for Cray agent
 * May 15:
   * MS: implementation proposal for MPI support beyond stampede
-  * AM: MPI integration tests set up
+  * AT: MPI integration tests set up
   * OW: first prototype of non-MPI agent for cray
   * ALL: agree on implementation plan for Cray agent
 * May 22:
