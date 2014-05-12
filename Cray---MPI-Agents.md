@@ -1,0 +1,23 @@
+# Cray Agent Test Bed 
+
+Available in the 'devel' branch.
+
+Status: 
+
+Consists of:
+
+* Resource configuration file for archer: [configs/archer.json](https://github.com/radical-cybertools/radical.pilot/blob/devel/configs/archer.json)
+* The Cray agent (that's where development takes place): [src/radical/pilot/agent/radical-pilot-test-agent-archer.py](https://github.com/radical-cybertools/radical.pilot/blob/devel/src/radical/pilot/agent/radical-pilot-test-agent-archer.py)
+* A simple example script tying the two together [tests/archer_test.py](https://github.com/radical-cybertools/radical.pilot/blob/devel/tests/archer_test.py)
+
+# MPI Agent Test Bed
+
+Available in the 'devel' branch.
+
+Status:
+
+Consists of:
+
+* The MPI agent (that's where development takes place): [src/radical/pilot/agent/radical-pilot-test-agent-mpi.py](https://github.com/radical-cybertools/radical.pilot/blob/devel/src/radical/pilot/agent/radical-pilot-test-agent-mpi.py)
+* A simple example script tying the two together [tests/archer_test.py](https://github.com/radical-cybertools/radical.pilot/blob/devel/tests/mpi_ibrun_test.py)
+
