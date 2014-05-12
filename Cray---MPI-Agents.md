@@ -4,6 +4,7 @@ Available in the 'devel' branch.
 
 ### Status 
 
+Launches the Pilot job on Archer (with latest SAGA-Python devel). 
 
 ### Consists of
 
@@ -14,6 +15,9 @@ Available in the 'devel' branch.
 ### Running the Tests
 
 **ATTENTION:** Running the archer stuff requires the latest SAGA-Python development branch installed as it contains some archer-specific fixes / additions to the PBS adaptor.
+
+    cd tests
+    easy_install .. && SAGA_VERBOSE=info RADICAL_PILOT_VERBOSE=info python archer_test.py
 
 # MPI Agent Test Bed
 
