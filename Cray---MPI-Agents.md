@@ -2,9 +2,9 @@
 
 Available in the 'devel' branch.
 
-Status: 
+### Status: 
 
-Consists of:
+### Consists of:
 
 * Resource configuration file for archer: [configs/archer.json](https://github.com/radical-cybertools/radical.pilot/blob/devel/configs/archer.json)
 * The Cray agent (that's where development takes place): [src/radical/pilot/agent/radical-pilot-test-agent-archer.py](https://github.com/radical-cybertools/radical.pilot/blob/devel/src/radical/pilot/agent/radical-pilot-test-agent-archer.py)
@@ -14,10 +14,23 @@ Consists of:
 
 Available in the 'devel' branch.
 
-Status:
+### Status:
 
-Consists of:
+### Consists of:
 
 * The MPI agent (that's where development takes place): [src/radical/pilot/agent/radical-pilot-test-agent-mpi.py](https://github.com/radical-cybertools/radical.pilot/blob/devel/src/radical/pilot/agent/radical-pilot-test-agent-mpi.py)
 * A simple example script tying the two together [tests/mpi_ibrun_test.py](https://github.com/radical-cybertools/radical.pilot/blob/devel/tests/mpi_ibrun_test.py)
 
+### Run the test:
+
+Get the namd input files:
+
+    cd tests
+    wget http://testing.saga-project.org/cybertools/sampledata/BAC-SIM/complex.pdb
+    wget http://testing.saga-project.org/cybertools/sampledata/BAC-SIM/complex.top
+    wget http://testing.saga-project.org/cybertools/sampledata/BAC-SIM/cons.pdb
+    wget http://testing.saga-project.org/cybertools/sampledata/BAC-SIM/eq0.inp
+
+Run the whole thing:
+    
+    easy_install .. && RADICAL_PILOT_VERBOSE=info python mpi_ibrun_test.py
