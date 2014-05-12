@@ -2,9 +2,11 @@
 
 Available in the 'devel' branch.
 
-### Status: 
+### Status 
+Runs MPI jobs **sequentially** (one after another) via `ibrun` on stampede. The `unit.cores` property is observed, e.g. `unit.cores = 32` translates to a 32-core MPI job executed via `ibrun -n 32 ...`.
 
-### Consists of:
+
+### Consists of
 
 * Resource configuration file for archer: [configs/archer.json](https://github.com/radical-cybertools/radical.pilot/blob/devel/configs/archer.json)
 * The Cray agent (that's where development takes place): [src/radical/pilot/agent/radical-pilot-test-agent-archer.py](https://github.com/radical-cybertools/radical.pilot/blob/devel/src/radical/pilot/agent/radical-pilot-test-agent-archer.py)
