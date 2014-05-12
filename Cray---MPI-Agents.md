@@ -13,6 +13,8 @@ Available in the 'devel' branch.
 
 ### Running the Tests
 
+**ATTENTION:** Running the archer stuff requires the latest SAGA-Python development branch installed as it contains some archer-specific fixes / additions to the PBS adaptor.
+
 # MPI Agent Test Bed
 
 Available in the 'devel' branch.
