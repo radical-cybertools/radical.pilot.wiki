@@ -124,3 +124,10 @@
         * ?? - Matteo's work on Federation
         * ?? - Andre's work on Application Modeling
     * the respective stakeholders decide when this milestone is met, and collaborate on the respective demos
+* **MS8: August 31**
+    * [[MS-8]]
+    * ?? - Focus on
+        * ?? - documentation
+        * ?? - tutorials
+        * ?? - examples
+        * ?? - paxkaging
