@@ -24,17 +24,18 @@ exclude the use case of inter-node MPI on Cray.
 
 ## Checkpoints
 * May 1:    
-  * OW, AM: requirements complete
+  * OW: ?? requirements complete
+  * AM: ?? requirements complete
 * May 8: 
-  * OW: simple MPI support for Stampede complete (prototype)
-  * AT, OW: draft architecture for Cray agent
+  * OW: OK simple MPI support for Stampede complete (prototype)
+  * AT, OW: ?? draft architecture for Cray agent
 * May 15:
-  * MS: implementation proposal for MPI support beyond stampede
-  * AT: MPI integration tests set up
-  * OW: first prototype of non-MPI agent for cray
-  * ALL: agree on implementation plan for Cray agent
+  * MS: ?? implementation proposal for MPI support beyond stampede
+  * AT: ?? MPI integration tests set up (moved to AM)
+  * OW: OK first prototype of non-MPI agent for cray
+  * ALL: ?? agree on implementation plan for Cray agent
 * May 22:
-  * AM: MPI support integrated in Troy
+  * AM: ?? MPI support integrated in Troy
 * May 29:
   * MS: MPI support complete 
   * OW/AT: prototype for Cray agent -- reconfirm implementation plan
