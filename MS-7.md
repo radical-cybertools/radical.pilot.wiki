@@ -37,9 +37,9 @@ exclude the use case of inter-node MPI on Cray.
 * May 22:
   * AM: ?? MPI support integrated in Troy
 * May 29:
-  * MS: MPI support complete 
-  * OW/AT: prototype for Cray agent -- reconfirm implementation plan
-  * ALL: documentation of performance bottleneck
+  * MS: ?? MPI support complete 
+  * OW/AT: ?? prototype for Cray agent -- reconfirm implementation plan
+  * ALL: ?? documentation of performance bottleneck
 * June 5:
   * AM, OW: integration tests for MPI stable for multiple use cases / machines
   * ALL: agreement on optimization targets
