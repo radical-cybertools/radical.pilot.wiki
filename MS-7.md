@@ -52,13 +52,10 @@ exclude the use case of inter-node MPI on Cray.
   * AM: first results on optimization 
   * AM: document/plan for use case integration
 * July 3:
-* July 10:
   * AM: benchmark targets reached
   * OW: release candidate
+* July 10:
+  * ALL: iteration / testing
 * July 17:
-  * ALL: iteration / testing
-* July 24:
-  * ALL: iteration / testing
-* July 31:
   * ALL: release, party
 
