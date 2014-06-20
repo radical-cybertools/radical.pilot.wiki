@@ -7,7 +7,7 @@
   2. update version in `VERSION`
   3. tag that version in git
   4. push `master` and tag to github
-  5. push to pypi: `python python setup.py sdist upload`
+  5. push to pypi: `python setup.py sdist upload`
   6. switch Jenkins to test from pypi
   7. if Jenkins tests fail: 
      * fix in `devel`
