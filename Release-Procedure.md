@@ -1,4 +1,4 @@
-* **Release Manager:** Andre Merzky
+* **Release Manager:** AM
 * **Preconditions:** 
   * if release is a milestone release: no open tickets for milestone
   * all Jenkins tests on `devel` pass (http://testing.saga-project.org:8080/)
