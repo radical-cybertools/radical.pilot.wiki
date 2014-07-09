@@ -116,7 +116,7 @@
         * CU level data staging
         * support for $HOME or equivalent
     * ?? - ticket queue is under control
-* **MS7: ??**
+* **MS7: July 17, 2014**
     * [[MS-7]]
     * ?? - Sinon can replace BigJob as research vehicle, within the Radical, i.e. it is deemed fit for current **and upcoming** research projects, such as
         * ?? - Mark's work on workflows and pilot data
@@ -124,10 +124,10 @@
         * ?? - Matteo's work on Federation
         * ?? - Andre's work on Application Modeling
     * the respective stakeholders decide when this milestone is met, and collaborate on the respective demos
-* **MS8: August 31**
+* **MS8: August 15**
     * [[MS-8]]
     * ?? - Focus on
         * ?? - documentation
         * ?? - tutorials
         * ?? - examples
-        * ?? - paxkaging
+        * ?? - packaging
