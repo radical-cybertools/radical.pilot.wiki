@@ -11,6 +11,7 @@ SP1 of Sinon will be a simple, module based python implementation of a pilot fra
 
 ### Weekly Calls
 
+ * [[2014-08-14]]
  * [[2014-08-07]]
  * [[2014-07-31]]
  * [[2014-07-17]]
