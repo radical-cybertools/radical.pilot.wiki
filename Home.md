@@ -8,6 +8,7 @@ We consider (the first implementation of) [TROY](https://github.com/saga-project
 
 ### Related Links:
 
+* [Radical Pilot Testing](http://testing.saga-project.org:8080) via Jenkins
 * [RADICAL Definitions](https://docs.google.com/document/d/1ZKjLU-ByU9P-13EcYxYAORsz0G5ht4maiSfAOaPNf58/)
 * [Aimes Project](https://bitbucket.org/shantenujha/aimes/wiki/)
 * [Next Generation Middleware](https://github.com/saga-project/ngmw/wiki/) (including ** modeling)
