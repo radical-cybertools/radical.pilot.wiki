@@ -7,7 +7,7 @@
   * all Jenkins tests on `devel` pass (http://testing.saga-project.org:8080/)
 * **Procedure:**
   1. merge `devel` into `master`
-  2. merge `readthedocs` into master
+  2. merge `readthedocs` into `master`
   3. update version in `VERSION`
   4. tag that version in git
   5. push `master` and tag to github
