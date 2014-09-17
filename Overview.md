@@ -18,7 +18,7 @@ The goal of saga-pilot is to develop a new Pilot-Framework implementation that c
     * manage
     * list/...
     * assign to queues
-* work units:
+* compute units:
     * submit to queue
     * ordering dependencies: 
         * `[CU_1 || CU_2]` (unordered)
