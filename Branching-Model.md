@@ -1,0 +1,29 @@
+
+RADICAL-Pilot uses **git-flow** as branching model (see [[1](http://nvie.com/posts/a-successful-git-branching-model/)]), with some simplifications.
+
+* release candidates and releases are tagged in the `master` branch (we do not use dedicated release branches at this point).
+* a release is prepared by 
+  * merging `devel` to `master`, and creating a release candidate tag (e.g. `v1.23RC4`)
+  * testing that RC
+  * problems are fixed in `devel` and merged again, toward a new release candidate
+  * once the RC is found stable, a release is tagged on master (e.g. `v1.23`) and shipped to pypi.
+* if a bugfix release is required:
+  * branch to `hotfix/problem_name`
+  * fix the problem in that branch
+  * test that branch
+  * merge back to master and prepare release candidate for bugfix release
+* `devel` serves as default branch for development and bug fixes between releases.
+  * all activities which require just one (or very few) commits can be committed directly to devel
+  * larger activities go into feature branches 
+    * branch `devel` into `feature/feature_name`
+    * work on that feature branch
+    * on completion, merge `devel` into the feature branch (that should be done frequently if possible, to avoid large deviation (==pain) of the branches)
+    * test the feature branch
+    * merge feature branch into `devel` (that should be a fast-forward now)
+    * merging of feature branches into `devel` should be discussed with the group *before* they are performed 
+
+Some additional rules:
+* commits, in particular for bug fixes, should be self contained so make it easy to use `git cherry-pick`, so that bug fixes can quickly be transferred to other branches (such as hotfixes).
+* do not use `git rebase`, unless you *really* know what you are doing.
+* you may not want to use the tools available for `git-flow` -- those have given us inconsistent results in the past, partially because they used rebase...
+
