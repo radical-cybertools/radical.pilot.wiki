@@ -2,7 +2,7 @@ Amongst the original RP requirements is this one:
 
 * R-9:  perf: 10k concurrent CUs with 16 cores each, over 10 resources, in a single application (RepEx)
 
-Another interesting target for RP performance would be to compare it to [Cram][cram](https://docs.google.com/file/d/0BxhScNTfghRIS2NRWk1nbnlxWGZ6ZEZYRmNNUzFhZEx5aV9J/edit)
+Another interesting target for RP performance would be to compare it to [Cram](https://docs.google.com/file/d/0BxhScNTfghRIS2NRWk1nbnlxWGZ6ZEZYRmNNUzFhZEx5aV9J/edit)
 
 * 1,572,864 jobs on 96k nodes (Sequoia)
 * process spawning etc: 104.5 s 
