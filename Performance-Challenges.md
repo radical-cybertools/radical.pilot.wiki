@@ -64,6 +64,7 @@ At the moment, we see a number of challenges to reach the advertised goals:
 
  * the number of CUs per pilot agent is limited by the max number of processes
     per host.  We require multiple processes per CU.
+    * this limits [4.i]
     * large scale pilots probably use multiple agent instances spread over 
       nodes to avoid that limitation.
   * the startup time of CUs is approx. 1/sec; startup time grows exponentially 
