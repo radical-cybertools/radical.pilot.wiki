@@ -18,51 +18,51 @@ Another interesting target for RP performance would be to compare it to
 Performance Scalability Metrics
 -------------------------------
 
-  * Assumptions:
-    * 'roundtrip' can refer to 
+  1. Assumptions:
+    1.1. 'roundtrip' can refer to 
       * app <-> pilot
       * app <-> db
       * db  <-> pilot
       * app <-> (db+pilot)
       which are considered all to be in the same O().
-    * pilot operations are considered independent, and not bulkable
-    * unit operations *on different pilots* are considered independent and not
+    1.1. pilot operations are considered independent, and not bulkable
+    1.1. unit operations *on different pilots* are considered independent and not
       bulkable
 
-  * Pilot Manager
-    * dispatching pilots should not take longer than O(start SAGA job)
-    * time to dispatch a pilot should stay constant over number of pilots, for
+  1. Pilot Manager
+    1.1. dispatching pilots should not take longer than O(start SAGA job)
+    1.1. time to dispatch a pilot should stay constant over number of pilots, for
       O(100) pilots
-    * time to cancel a pilot should not take longer than:
+    1.1. time to cancel a pilot should not take longer than:
       (time to cancel a unit) * (number of active units) + (time to cancel a job)
       (but see unit cancellation below)
-    * time to inspect a pilot state should not take longer than O(roundtrip)
-    * the time needed to stage-out complete and/or partial data can delay pilot
+    1.1. time to inspect a pilot state should not take longer than O(roundtrip)
+    1.1. the time needed to stage-out complete and/or partial data can delay pilot
       shutdown.
     
-  * Unit Manager
-    * dispatching units should not take longer than a roundtrip
-    * dispatching multiple units to the same pilot should scale super-linear,
+  1. Unit Manager
+    1.1. dispatching units should not take longer than a roundtrip
+    1.1. dispatching multiple units to the same pilot should scale super-linear,
       and scaling should remain constant to O(10.000) units.
-    * cancelling units should perform similar to dispatching units.
-    * inspecting units should perform similar to dispatching units.
-    * the UM scheduler should not significantly decrease unit dispatch time
+    1.1. cancelling units should perform similar to dispatching units.
+    1.1. inspecting units should perform similar to dispatching units.
+    1.1. the UM scheduler should not significantly decrease unit dispatch time
       (neither individually nor at scale)
 
-  * Pilot Agents
-    * main objective is high resource utilization, with scaling to O(10.000)
+  1. Pilot Agents
+    1.1. main objective is high resource utilization, with scaling to O(10.000)
       cores and O(1.000) units.  This implies:
-      * quick unit startup time: O(1.000) units < 1 min
-      * linear scaling of unit startup times
-      * small memory / I/O overhead per unit startup
+      1.1.1. quick unit startup time: O(1.000) units < 1 min
+      1.1.1. linear scaling of unit startup times
+      1.1.1. small memory / I/O overhead per unit startup
 
-  * Data Management
-    * the usual things :-P
+  1. Data Management
+    1.1. the usual things :-P
 
 
 At the moment, we see a number of challenges to reach the advertised goals:
 
-  * the number of CUs per pilot agent is limited by the max number of processes
+ * the number of CUs per pilot agent is limited by the max number of processes
     per host.  We require multiple processes per CU.
     * large scale pilots probably use multiple agent instances spread over 
       nodes to avoid that limitation.
