@@ -98,7 +98,7 @@ At the moment, we see a number of challenges to reach the advertised goals:
       can result in transfers of data which are ultimately not used).
   * The agent process(es) uses some resources on core 0, and for large scale 
     pilots, that may a become significant portion, slowing down the CUs 
-    assigned to core 0.  
+    assigned to that core.  
     * impact uncertain / unclear
     * We should probably use dedicated resources for the agent process(es) 
       at larger scale.
