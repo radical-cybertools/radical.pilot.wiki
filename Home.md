@@ -1,11 +1,11 @@
 
 Version 1 of RADICAL-Pilot will be a simple, module based python implementation of a pilot framework.  Its architecture is similar to the [BigJob](https://github.com/saga-project/BigJob/wiki) architecture: a client side python library and a remote pilot agent communicate over a central database instance, which is used as storage for state information.  All resource interactions of the implementation will be based on [SAGA-Python](https://github.com/saga-project/saga-python/wiki).
 
- * [[SP1 Mission Statement]]
- * [[SP1 Roadmap and Milestones]]
- * [[SP1 Architecture]]
- * [[SP1 Data Model]]
- * [[SP1 Scheduler Plugins]]
+ * [[Mission Statement]]
+ * [[Roadmap and Milestones]]
+ * [[Architecture]]
+ * [[Data Model]]
+ * [[Scheduler Plugins]]
  * [[Release Procedure]]
  * [[Branching Model]]
  * [[Performance Challenges]]
