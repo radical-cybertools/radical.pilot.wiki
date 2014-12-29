@@ -1,9 +1,69 @@
-SAGA-Pilot will be implemented in two stages:
 
- * [[SP1]]: a module based prototype with a subset of features, focusing on immediate research requirements, like scheduling experiments, P* semantics, pilot data experiments, etc.; and
- * [[SP2]]: a service based implementation targeting production use, and this focusing on orthogonal features such as scalability, portability, performance and security.
+Version 1 of RADICAL-Pilot will be a simple, module based python implementation of a pilot framework.  Its architecture is similar to the [BigJob](https://github.com/saga-project/BigJob/wiki) architecture: a client side python library and a remote pilot agent communicate over a central database instance, which is used as storage for state information.  All resource interactions of the implementation will be based on [SAGA-Python](https://github.com/saga-project/saga-python/wiki).
 
-We consider (the first implementation of) [TROY](https://github.com/saga-project/troy/wiki) to be the primary consumer of [[SP1]].
+ * [[SP1 Mission Statement]]
+ * [[SP1 Roadmap and Milestones]]
+ * [[SP1 Architecture]]
+ * [[SP1 Data Model]]
+ * [[SP1 Scheduler Plugins]]
+ * [[Release Procedure]]
+ * [[Branching Model]]
+ * [[Performance Challenges]]
+
+## Meeting Notes
+
+### Weekly Calls
+
+ * [[2014-12-18]]
+ * [[2014-12-03]]
+ * [[2014-11-26]]
+ * [[2014-10-16]]
+ * [[2014-10-02]]
+ * [[2014-09-18]]
+ * [[2014-09-10]]
+ * [[2014-09-04]]
+ * [[2014-08-28]]
+ * [[2014-08-21]]
+ * [[2014-08-14]]
+ * [[2014-08-07]]
+ * [[2014-07-31]]
+ * [[2014-07-17]]
+ * [[2014-07-10]]
+ * [[2014-07-03]]
+ * [[2014-06-26]]
+ * [[2014-06-19]]
+ * [[2014-06-12]]
+ * [[2014-06-05]]
+ * [[2014-05-29]]
+ * [[2014-05-22]]
+ * [[2014-05-15]]
+ * [[2014-05-08]]
+ * [[2014-05-01]]
+ * [[2014-04-24]]
+ * [[2014-04-03]]
+ * [[2014-03-26]]
+ * [[2014-03-12]]
+ * [[2014-03-03]]
+ * [[2014-02-25]]
+ * [[2014-02-18]]
+ * [[2014-02-11]]
+ * [[2014-02-04]]
+ * [[2014-01-28]]
+ * [[2014-01-21]]
+ * [[2014-01-07]]
+ * [[2013-12-18]]
+ * [[2013-12-03]]
+ * [[2013-11-27]]
+ * [[2013-11-19]]
+ * [[2013-11-12]]
+ * [[2013-11-05]]
+ * [[2013-10-29]]
+ * [[2013-10-22]]
+ * [[2013-10-15]]
+ * [[2013-10-08]]
+
+### Performance Calls
+ * [[2014-03-06]]
 
 
 ### Related Links:
