@@ -9,7 +9,8 @@ Version 1 of RADICAL-Pilot will be a simple, module based python implementation 
  * [[Release Procedure]]
  * [[Branching Model]]
  * [[Performance Challenges]]
-
+ * [[State Management in Distributed Systems]]
+ 
 ## Meeting Notes
 
 ### Weekly Calls
