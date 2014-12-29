@@ -1,8 +1,7 @@
-### [Sinon.SP1](SP1) Development
+### Development
 
-* **Development team:** Ole, AndreM, Ashley, Antons.
-* **Dev meeting:** Tuesday, 3pm - 4pm EST.
-* **Release date:** Dec 15, 2013.
+* **Development team:** AndreM, Mark.
+* **Dev meeting:** Thursday, 3pm - 4pm EST.
 
 
 ### Responsibilities
