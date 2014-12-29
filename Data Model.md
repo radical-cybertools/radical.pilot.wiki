@@ -1,5 +1,4 @@
-[SINON.sp1](Sp1) could use [Redis](http://www.redis.io) as central persistent data storage, accessed via the SAGA
-Advert Package.  The data model is as follows: 
+RADICAL-Pilot could use [Redis](http://www.redis.io) as central persistent data storage, accessed via the SAGA Advert Package.  The data model is as follows: 
 
 State for all entities is kept in a name space hierarchy, which separates
 entities for individual users and application sessions:
