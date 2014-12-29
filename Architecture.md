@@ -1,4 +1,4 @@
-This is a high-level overview over the [SINON.sp1](Sp1) architecture ([PDF Version](https://github.com/saga-project/saga-pilot/wiki/pics/saga-pilot-arch.pdf))
+This is a high-level overview over the RADICAL-Pilot architecture ([PDF Version](https://github.com/saga-project/saga-pilot/wiki/pics/saga-pilot-arch.pdf))
 
 [[pics/saga-pilot-arch.png]] 
 
