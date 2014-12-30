@@ -15,7 +15,6 @@
     * see [[Performance Challenges]]
     * see [[State Management in Distributed Systems]]
 * **MS9: January 31, 2015**
-    * [[MS-9]]
     * ?? - Focus on
         * ?? - performance (~SAGA prformance for spawning pilots, 1 roundtrip
                             for CU submission)
