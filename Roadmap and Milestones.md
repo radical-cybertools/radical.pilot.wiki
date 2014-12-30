@@ -1,9 +1,5 @@
-### Development
 
-* **Development team:** AndreM, Mark.
-* **Dev meeting:** Thursday, 3pm - 4pm EST.
-
-# Timeline on Past and Planned Milestones
+### Timeline on Past and Planned Milestones
 
 * **MS10: March 31, 2015**
     * ?? - Focus on
