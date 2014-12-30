@@ -50,3 +50,10 @@ How exactly the pilot components listed above are implemented is, very much, an 
 
 Given that schema, there is still a wide variety of possible distribution schemes: the complete agent can be replicated; the scheduler can be split up (to manage partitions of the resource allocation); the scheduler can feed into one or more, local or remote execution workers; the staging worker can live on different nodes altogether (or not), etc.  The exact scheme chosen is mostly defined by the resource architecture and OS constraints: how many concurrent APRUN processes can exist; can processes be spawned on compute nodes; can compute nodes communicated to the internet (for file staging for example).
 
+
+# Implications for the RP Application Module
+
+The RP application module also consists of different implementation components, ie. worker and manager threads.  At this point, however, there is no clear definition of state ownership, specifically for the pilot states.  That is one of the reasons that pilot cancelation is not cleanly implemented: pilot state `Active` is owned by one thread, cancelation is performed by another thread.  The other reason for unclean shutdown is that no direct communication path exists between these two threads (communication is performed indirectly via MongoDB, which is sometimes broken during shutdown).
+
+The intent is to restructure the module in a similar fashion as done for the pilot, that specific states are owned by specific threads (or components), and that DB interaction is decoupled from the state progression.
+
