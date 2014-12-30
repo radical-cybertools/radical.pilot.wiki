@@ -1,0 +1,52 @@
+This page contains notes related to the architecture of RADICAL-Pilot.  Specifically, they include the motivation for the recent (as of Q4/2014) re-architecturing of the pilot agent.
+
+# Stateful Entities and State Model Progression
+
+RP, as many other distributed system, can be considered as a system of stateful entities, and a set of components which advance those entities through their state model.  The stateful entities of RP are at this point:
+
+  * `ComputePilot`s
+  * `ComputeUnit`s
+
+The RP components are, in a first level of abstraction, 
+
+  * `PilotManager`s (which manages the state progression of pilots)
+  * `UnitManager`s (which manages the state progression of units)
+
+Implementation-wise, the Manager instances are split over a number of threads and processes.  Specifically, the responsibility for the unit state progression is initiated by different threads in the application side RP module (`NEW, SCHEDULED, PENDING_INPUT_STAGING, STAGING_INPUT, PENDING_EXECUTING`), is then passed to the (also multithreaded) pilot agent on the target resource (`STAGING_INPUT, ALLOCATING, EXECUTING, PENDING_OUTPUT_STAGING, DONE, FAILED, CANCELED`), and (for non-final units) is then passed back to the RP application module (`STAGING_OUTPUT, DONE, FAILED, CANCELED`).
+
+Compared to the unit state progression, the responsibility for the pilot state progression remains with a single entity, the `PilotManager`, although that is again implemented in multiple threads which share responsibility for individual state transitions (more later).
+
+One important point has to be noted on the unit state progressions:
+
+  * some states (the staging related states and the final states) are owned by different components, which need to coordinate the respective progressions.
+    * the staging state progression is done by separating out substates, ie. by identifying partial staging states which are owned by the application module *or* the agent, not both.
+    * the final states are owned by the agent **IFF** the unit requires no output staging, and are owned by the application module otherwise.
+
+The general rule is that **each implementation component has responsibility of a very specific (set of) state transition(s) -- that component should never perform any other state transitions, but also it can rely that no other component will ever interfere with its own implementation of that state transition.**
+
+When side effect of that rule is that the component which currently owns an entity (ie. a pilot or unit) is the authority which defines that entity's state.  The information recorded in the database, or contained in caches elsewhere, is a reflection of that authoritative decision, but is not authoritative itself.
+
+
+# Managing Unit States in the Pilot Agent
+
+From an implementation perspective, the system's state models define (or at least strongly suggest) the implementation granularity: no functional component should be smaller than the management of an individual state.  The reason is that if smaller components immediately imply shared responsibility for a state transition.  As state transitions are defined to be atomic and ordered, this in turn implies the need for synchronization and coordination of those smaller components, and thus requires (relatively) tight coupling, thus negating the usual objectives of finer implementation granularity.  (This is what we exactly see emerging by the shared responsibility for the staging states, which led to the introduction of substates which need to be communicated between the staging workers for coordination of the top level state transition.)
+
+The pilot agent is currently designed around that principle: it is split into components which manage exactly one state (and associated state transitions):
+
+  * the `Agent` class ingests units into the agent (by pulling agents of appropriate state from MongoDB)
+  * the `StageinWorker` class performs agent level staging for those units which require it (it partially owns the INPUT_STAGING stage)
+  * the `Scheduler` class allocates a suitable set of compute cores for the units (it owns the `ALLOCATING` state)
+  * the `ExecutionWorker` class enrols the unit processes on the resource, and watches for process completion (it owns the `EXECUTING` state)
+  * the `StageoutWorker` again performs agent level staging for those units which require it (it partially owns the OUTPUT_STAGING stage)
+
+Additionally, there is a `UpdateWorker` class which communicates state progression information to MongoDB.  That class **does not own any unit state**, but *only* exists to decouple database interaction from the actual state progression, for performance reasons.
+ 
+The different `PENDING_XYZ` states are present when unit ownership is in limbo, ie. when a unit is being passed on from one component to the other (usually the unit is stored in a queue somewhere at that point).
+
+
+# Architecting a Distributed Pilot Agent
+
+How exactly the pilot components listed above are implemented is, very much, an implementation detail: for example, the `ExecutionWorker` class can be a normal class, a thread, a process on the same node, a process on a different node, a service, or whatever (as long as unit ownership can be communicated back and forth); multiple instances of it can co-exist, (as long as it is clear which instance owns which unit at any point in time).  Thus the granularity of the state model indirectly defines the granularity of the distributed pilot architecture.
+
+Given that schema, there is still a wide variety of possible distribution schemes: the complete agent can be replicated; the scheduler can be split up (to manage partitions of the resource allocation); the scheduler can feed into one or more, local or remote execution workers; the staging worker can live on different nodes altogether (or not), etc.  The exact scheme chosen is mostly defined by the resource architecture and OS constraints: how many concurrent APRUN processes can exist; can processes be spawned on compute nodes; can compute nodes communicated to the internet (for file staging for example).
+
