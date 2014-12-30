@@ -4,8 +4,7 @@
 * **Dev meeting:** Thursday, 3pm - 4pm EST.
 
 
-* **MS9: March 31, 2015**
-    * [[MS-10]]
+* **MS10: March 31, 2015**
     * ?? - Focus on
         * ?? - cleanup of state management, entity ownership, state transitions
                on RP application side
@@ -13,6 +12,8 @@
         * ?? - code sharing between agent and RP module
         * ?? - agent ported to relevant (ie. accessile) architectures, while
                maintaining scalability
+    * see [[Performance Challenges]]
+    * see [[State Management in Distributed Systems]]
 * **MS9: January 31, 2015**
     * [[MS-9]]
     * ?? - Focus on
@@ -22,6 +23,9 @@
         * ?? - scaling limits (O(100) pilots, O(10.000) units)
         * ?? - agent performance (20 unit ops/second), 
         * ?? - agent adapable to resource architecture / OS constraints
+        * ?? - clean up of state management and entity ownership on agent level
+    * see [[Performance Challenges]]
+    * see [[State Management in Distributed Systems]]
 * **MS8: August 15, 2014**
     * [[MS-8]]
     * OK - Focus on
