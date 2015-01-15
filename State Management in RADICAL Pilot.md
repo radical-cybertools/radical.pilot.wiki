@@ -15,7 +15,7 @@ The RP components are, in a first level of abstraction,
 Implementation-wise, the Manager instances are split over a number of threads and processes (which implement the individual components or parts thereof).  Specifically, the responsibility for the `ComputeUnit` state progression is initiated by different threads in the application side RP module (`NEW, SCHEDULED, PENDING_INPUT_STAGING, STAGING_INPUT, PENDING_EXECUTING`), is then passed to the (also multi-threaded) Pilot Agent on the target resource (`STAGING_INPUT, ALLOCATING, EXECUTING, PENDING_OUTPUT_STAGING, DONE, FAILED, CANCELED`), and (for non-final units) is then passed back to the RP application module (`STAGING_OUTPUT, DONE, FAILED, CANCELED`).
 
 The RADICAL-Pilot state models are:
-  * [Pilot State Model](https://docs.google.com/drawings/d/1kQOoRGV1zzoq15K1_CDcle656B73rjCW-MXXD6L4qTs/edit)
+  * [`CompitePilot` State Model](https://docs.google.com/drawings/d/1kQOoRGV1zzoq15K1_CDcle656B73rjCW-MXXD6L4qTs/edit)
   * [`ComputeUnit` State Model](https://docs.google.com/drawings/d/1JykjVYGMz2KPdBphyFO2kmL79Y9qX-wSIIh7l_VS_kU/edit)
   * [`ComputeUnit` State Model (simplified)](https://docs.google.com/drawings/d/10m4R4cKEHfim5e3ePMx8RqFuUhJVBYwMiNmYdaJXYUY/edit)
 
