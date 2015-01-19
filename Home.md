@@ -11,7 +11,6 @@ Version 1 of RADICAL-Pilot will be a simple, module based python implementation 
  * [[Performance Metrics]]
  * [[Performance Challenges]]
  * [[State Management in RADICAL-Pilot]]
- * [[Resource Specifica]]
  
 ## Meeting Notes
 
