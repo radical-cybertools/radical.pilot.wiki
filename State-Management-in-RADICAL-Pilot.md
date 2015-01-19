@@ -62,3 +62,19 @@ The RP application module also consists of different implementation components, 
 
 The intent is to restructure the module in a similar fashion as done for the pilot, that specific states are managed by specific threads (or components), and that DB interaction is decoupled from the state progression.
 
+
+# Ordering of States
+
+The discussion above motivates that multiple concurrent instances for each RADICAL-Pilot component can co-exist, while still guaranteeing that the `ComputeUnit` state transitions are always valid transitions, according to the state model.
+
+There is one caveat to that observation: if multiple UpdateWorker instances exist, then the information about the state transition can be communicated out of order.  To repeat: the state transitions are *in order*, the information about the transitions can be *out of order*.
+
+As an example, assume the following simplified chain of state transitions: `STAGING_INPUT, EXECUTING, STAGING_OUTPUT, DONE`.  Each state transition is put onto the Updater-Queue, and UpdateWorker instances compete for those events to push them out to the application.  UpdateWorker 1 could win for `STAGING_INPUT, EXECUTING, DONE`, UpdateWorker 2 for `STAGING_OUTPUT`.  Due to caching and bulk collection, UpdateWorker 2 could push out that event last, so that the information arrive on application side in this order: `STAGING_INPUT, EXECUTING, DONE, STAGING_OUTPUT`.
+
+That is not a problem in itself: remember that all state transitions are in order, and that is what matters.  Depending on the use case, different mechanisms can be used to mitigate the confusion for the application though (which will receive callbacks for those events):
+
+* missing state transitions can be inferred, and be reported (`STAGING_OUTPUT` always comes before `DONE`);
+* reporting `DONE` can be delayed until information about missing state transitions (`STAGING_OUTPUT`) have also arrived;
+* event callbacks can be defined to be potentially out-of-order.
+
+We leave it open at this point which option is needed (if any).  We opt to not enforce ordering of state transition information, as that implies significant code complexity which we fill it not warranted, given the options for mitigation.
