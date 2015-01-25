@@ -1,3 +1,5 @@
+**This is work in progress, under discussion!**
+
 # Communication Types
 
 There are 3 different communication types present in RP:
