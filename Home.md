@@ -70,8 +70,8 @@ Version 1 of RADICAL-Pilot will be a simple, module based python implementation 
 
 ### Performance Calls
 
- * [[2015-02-25]]
- * [[2014-03-06]]
+ * [[2015-02-25.perf]]
+ * [[2014-03-06.perf]]
 
 
 ### Related Links:
