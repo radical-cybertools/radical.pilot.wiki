@@ -74,9 +74,9 @@ class ComputePilotDescription
 
 **added**:
 
-    * Attribute: submission_time -- nice to have + more symmetric 
-    * Attribute: start_time -- nice to have + more symmetric 
-    * Attribute: end_time -- nice to have + more symmetric 
+    * Attribute: submitted -- nice to have + more symmetric 
+    * Attribute: started -- nice to have + more symmetric 
+    * Attribute: finished -- nice to have + more symmetric 
 
 **removed**:
 
@@ -116,7 +116,7 @@ class ComputeUnitDescription
     * Attributes related to 'dependencies' (comment out) -- not support as of now
     * Attributes related to 'i/o' (comment out) -- not support as of now (will start working on this soon)
     * Attribute: CLEANUP (comment out) -- not support as of now
-    * Attribute: START_TIME (comment out) -- not support as of now
+    * Attribute: STARTED (comment out) -- not support as of now
     * Attribute: RUN_TIME (comment out) -- not support as of now
 
 **changed**:
@@ -207,7 +207,7 @@ class ComputeUnit
 
 **changed**:
 
-    * Attribute SUBMIT_TIME -> SUBMISSION_TIME (sound better)
+    * Attribute SUBMIT_TIME -> submitted (sound better)
 
 **changed semantics**:
 
