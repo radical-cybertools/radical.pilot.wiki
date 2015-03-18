@@ -10,7 +10,7 @@
         * ?? - agent ported to relevant (ie. accessile) architectures, while
                maintaining scalability
     * see [[Performance Challenges]]
-    * see [[State Management in Distributed Systems]]
+    * see [[State Management in RADICAL-Pilot]]
 * **MS9: January 31, 2015**
     * ?? - Focus on
         * ?? - performance (~SAGA prformance for spawning pilots, 1 roundtrip
@@ -21,7 +21,7 @@
         * ?? - agent adapable to resource architecture / OS constraints
         * ?? - clean up of state management and entity ownership on agent level
     * see [[Performance Challenges]]
-    * see [[State Management in Distributed Systems]]
+    * see [[State Management in RADICAL-Pilot]]
 * **MS8: August 15, 2014**
     * [[MS-8]]
     * OK - Focus on
