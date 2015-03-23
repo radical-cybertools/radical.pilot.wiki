@@ -13,11 +13,11 @@
         * 'stable': tests work at demo-scale
         * 'production': EnsembleMD folxcan use the resources
         * individual target dates per resource
-    * ?? - ?? - SuperMuc in production
+    * ?? - ?? - SuperMUC in production
     * ?? - ?? - Blacklight in production
-    * ?? - ?? - BlueWaters  stable
+    * ?? - ?? - Blue Waters stable
     * ?? - ?? - Titan stable
-    * ?? - ?? - SuperMike stable
+    * ?? - ?? - SuperMIC stable
     * ?? - ?? - Hopper stable
     * ?? - ?? - conceptual clarity on MPI based agent
     * see [[Performance Challenges]]
