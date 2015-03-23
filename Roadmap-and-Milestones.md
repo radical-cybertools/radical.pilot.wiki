@@ -1,13 +1,13 @@
 
 ### Timeline on Past and Planned Milestones
 
-* **MS-W: ??, 2015**
+* **MS-Data-2: ??, 2015**
     * Topic: Data Management
     * Target: ??
     * ?? - Pilot Data
     * ?? - Agent staging to/from arbitrary locations
     * ?? - capability on par with (production) BigJob
-* **MS-X: ??, 2015**
+* **MS-Resources-2: ??, 2015**
     * Topic: Resource Support
     * Target: April
     * ?? - SuperMuc in production
@@ -18,14 +18,14 @@
     * ?? - Hopper stable
     * ?? - conceptual clarity on MPI based agent
     * see [[Performance Challenges]]
-* **MS-Y: ??, 2015**
+* **MS-Analysis: ??, 2015**
     * Topic: Testing and Analysis
     * Target: ??
     * ?? - move to Pandas Frames (PF)
     * ?? - rebase plotting on PF
     * ?? - integrated profiling over RADICAL stack
     * ?? - backports from aimes-experiments branch
-* **MS-Z: ??, 2015**
+* **MS-Refactor-2: ??, 2015**
     * Topic: Client Refactoring
     * Target: after paper
     * OK - code sharing between agent and RP module
