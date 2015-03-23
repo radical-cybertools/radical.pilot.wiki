@@ -10,13 +10,16 @@
 * **MS-Resources-2: ??, 2015**
     * Topic: Resource Support
     * Target: April
-    * ?? - SuperMuc in production
-    * ?? - Blacklight in production
-    * ?? - BlueWaters  stable
-    * ?? - Titan stable
-    * ?? - SuperMike stable
-    * ?? - Hopper stable
-    * ?? - conceptual clarity on MPI based agent
+        * 'stable': tests work at demo-scale
+        * 'production': EnsembleMD folxcan use the resources
+        * individual target dates per resource
+    * ?? - ?? - SuperMUC in production
+    * ?? - ?? - Blacklight in production
+    * ?? - ?? - Blue Waters stable
+    * ?? - ?? - Titan stable
+    * ?? - ?? - SuperMIC stable
+    * ?? - ?? - Hopper stable
+    * ?? - ?? - conceptual clarity on MPI based agent
     * see [[Performance Challenges]]
 * **MS-Analysis: ??, 2015**
     * Topic: Testing and Analysis
