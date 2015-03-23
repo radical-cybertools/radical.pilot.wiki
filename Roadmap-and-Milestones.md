@@ -1,25 +1,52 @@
 
 ### Timeline on Past and Planned Milestones
 
-* **MS10: May 31, 2015**
-    * ?? - Focus on
-        * ?? - cleanup of state management, entity ownership, state transitions
-               on RP application side
-        * ?? - code refactoring on RP module side
-        * ok - code sharing between agent and RP module
-        * ?? - agent ported to relevant (ie. accessible) architectures, while
-               maintaining scalability
+* **MS-W: ??, 2015**
+    * Topic: Data Management
+    * Target: ??
+    * ?? - Pilot Data
+    * ?? - Agent staging to/from arbitrary locations
+    * ?? - capability on par with (production) BigJob
+* **MS-X: ??, 2015**
+    * Topic: Resource Support
+    * Target: April
+    * ?? - SuperMuc in production
+    * ?? - Blacklight in production
+    * ?? - BlueWaters  stable
+    * ?? - Titan stable
+    * ?? - SuperMike stable
+    * ?? - Hopper stable
+    * ?? - conceptual clarity on MPI based agent
+    * see [[Performance Challenges]]
+* **MS-Y: ??, 2015**
+    * Topic: Testing and Analysis
+    * Target: ??
+    * ?? - move to Pandas Frames (PF)
+    * ?? - rebase plotting on PF
+    * ?? - integrated profiling over RADICAL stack
+    * ?? - backports from aimes-experiments branch
+* **MS-Z: ??, 2015**
+    * Topic: Client Refactoring
+    * Target: after paper
+    * OK - code sharing between agent and RP module
+    * ?? - code refactoring on RP module side
+    * ?? - cleanup of state management, entity ownership, state transitions
+           on RP application side
+    * ?? - performance (~SAGA performance for spawning pilots, 1 roundtrip
+                        for CU submission)
+    * ?? - improve integration of app kernels
+    * ?? - improve performance of late binding scheduler
     * see [[Performance Challenges]]
     * see [[State Management in RADICAL-Pilot]]
 * **MS9: Febuary 31, 2015**
     * ?? - Focus on
-        * ?? - performance (~SAGA performance for spawning pilots, 1 roundtrip
-                            for CU submission)
         * ?? - scalability (linear in #pilots, superlinear in #units)
-        * ok - scaling limits (O(100) pilots, O(10.000) units)
-        * ?? - agent performance (20 unit ops/second)
-        * ok - agent adaptable to resource architecture / OS constraints
-        * ok - clean up of state management and entity ownership on agent level
+        * OK - scaling limits (O(100) pilots, O(10.000) units)
+        * OK - agent performance (20 unit ops/second)
+        * OK - agent adaptable to resource architecture / OS constraints
+        * OK - clean up of state management and entity ownership on agent level
+        * OK - agent ported to relevant (ie. accessible) architectures, while
+               maintaining scalability
     * see [[Performance Challenges]]
     * see [[State Management in RADICAL-Pilot]]
 * **MS8: August 15, 2014**
