@@ -20,6 +20,7 @@
     * ?? - ?? - Titan stable
     * ?? - ?? - Hopper stable
     * ?? - ?? - SuperMIC stable
+    * ?? - ?? - OSG stable
     * ?? - June - conceptual clarity on ORTE based agent
     * see [[Performance Challenges]]
 * **MS-Analysis: ??, 2015**
