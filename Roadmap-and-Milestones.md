@@ -11,20 +11,21 @@
     * Topic: Resource Support
     * Target: April
         * 'stable': tests work at demo-scale
-        * 'production': EnsembleMD folxcan use the resources
+        * 'production': EnsembleMD folx can use the resources
         * individual target dates per resource
-    * ?? - ?? - SuperMUC in production
-    * ?? - ?? - Blacklight in production
-    * ?? - ?? - Blue Waters stable
+    * ?? - April - SuperMUC in production
+    * ?? - April - Blacklight in production
+    * ?? - April - Blue Waters preliminary
+    * ?? - ?? - Blue Waters stable (proposal in June)
     * ?? - ?? - Titan stable
-    * ?? - ?? - SuperMIC stable
     * ?? - ?? - Hopper stable
-    * ?? - ?? - conceptual clarity on ORTE based agent
+    * ?? - ?? - SuperMIC stable
+    * ?? - June - conceptual clarity on ORTE based agent
     * see [[Performance Challenges]]
 * **MS-Analysis: ??, 2015**
     * Topic: Testing and Analysis
     * Target: ??
-    * ?? - move to Pandas Frames (PF)
+    * ?? - April - move to Pandas Frames (PF)
     * ?? - rebase plotting on PF
     * ?? - integrated profiling over RADICAL stack
     * ?? - backports from aimes-experiments branch
@@ -39,6 +40,7 @@
                         for CU submission)
     * ?? - improve integration of app kernels
     * ?? - improve performance of late binding scheduler
+    * ?? - scale of pilot / CUs
     * see [[Performance Challenges]]
     * see [[State Management in RADICAL-Pilot]]
 * **MS9: Febuary 31, 2015**
