@@ -19,7 +19,7 @@
     * ?? - ?? - Titan stable
     * ?? - ?? - SuperMIC stable
     * ?? - ?? - Hopper stable
-    * ?? - ?? - conceptual clarity on MPI based agent
+    * ?? - ?? - conceptual clarity on ORTE based agent
     * see [[Performance Challenges]]
 * **MS-Analysis: ??, 2015**
     * Topic: Testing and Analysis
