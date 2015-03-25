@@ -20,16 +20,18 @@
     * ?? - ?? - Titan stable
     * ?? - ?? - Hopper stable
     * ?? - ?? - SuperMIC stable
-    * ?? - ?? - OSG stable
+    * ?? - Mai - OSG
     * ?? - June - conceptual clarity on ORTE based agent
     * see [[Performance Challenges]]
 * **MS-Analysis: ??, 2015**
     * Topic: Testing and Analysis
     * Target: ??
-    * ?? - April - move to Pandas Frames (PF)
-    * ?? - rebase plotting on PF
-    * ?? - integrated profiling over RADICAL stack
-    * ?? - backports from aimes-experiments branch
+    * ?? - April - move to Pandas Frames (PDF) (documentation)
+    * ?? - April - backports from aimes-experiments branch
+    * ?? - rebase plotting on PDF 
+         * student project
+         * repository of radical scripts
+    * ?? - integrated profiling over RADICAL stack (post-mortem to PDF)
 * **MS-Refactor-2: ??, 2015**
     * Topic: Client Refactoring
     * Target: after paper
@@ -37,11 +39,13 @@
     * ?? - code refactoring on RP module side
     * ?? - cleanup of state management, entity ownership, state transitions
            on RP application side
+    * ?? - shutdown issues (temporary resolution?)
     * ?? - performance (~SAGA performance for spawning pilots, 1 roundtrip
                         for CU submission)
     * ?? - improve integration of app kernels
-    * ?? - improve performance of late binding scheduler
+    * ?? - improve performance of late binding scheduler (at least understand performance)
     * ?? - scale of pilot / CUs
+    * ?? - better error analysis / provenance / tooling
     * see [[Performance Challenges]]
     * see [[State Management in RADICAL-Pilot]]
 * **MS9: Febuary 31, 2015**
