@@ -12,6 +12,7 @@ Version 1 of RADICAL-Pilot will be a simple, module based python implementation 
  * [[Performance Challenges]]
  * [[State Management in RADICAL-Pilot]]
  * [[Communication Protocols in RADICAL-Pilot]]
+ * [[State Model Evolution]]
  
 ## Meeting Notes
 
