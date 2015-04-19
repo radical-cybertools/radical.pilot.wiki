@@ -19,7 +19,7 @@ Unit states in version 0.28:
 
 ```
 NEW                     - created in    umgr
-UNSCHEDULED             - passed  to    umgr scheduler, but not assigned to a pilot
+UNSCHEDULED             - passed  to    umgr scheduler
 SCHEDULING              - picked  up by umgr scheduler, assigning cu to a pilot
 PENDING_INPUT_STAGING   - passed  to    staging-in, assigned to a pilot, waiting for file staging
 STAGING_INPUT           - picked  up by staging-in, transfering files (in umgr and/or agent)
@@ -63,18 +63,18 @@ Explicit mapping:
 ------------------------|------------------------|------------------------------
  NEW                    | NEW                    | NEW                          
  UNSCHEDULED            | UNSCHEDULED            | UMGR_SCHEDULING_PENDING      
-                        | SCHEDULING             | UMGR_SCHEDULING              
+ UNSCHEDULED            | SCHEDULING             | UMGR_SCHEDULING              
  PENDING_INPUT_STAGING  | PENDING_INPUT_STAGING  | UMGR_STAGING_INPUT_PENDING   
  STAGING_INPUT          | STAGING_INPUT          | UMGR_STAGING_INPUT           
-                        |                        | AGENT_STAGING_INPUT_PENDING  
+ STAGING_INPUT          | STAGING_INPUT          | AGENT_STAGING_INPUT_PENDING  
  STAGING_INPUT          | STAGING_INPUT          | AGENT_STAGING_INPUT          
  PENDING_EXECUTION      | PENDING_EXECUTION      | AGENT_SCHEDULING_PENDING     
  SCHEDULING             | ALLOCATING             | AGENT_SCHEDULING             
-                        |                        | EXECUTING_PENDING            
+ SCHEDULING             | ALLOCATING             | EXECUTING_PENDING            
  EXECUTING              | EXECUTING              | EXECUTING                    
  PENDING_OUTPUT_STAGING | PENDING_OUTPUT_STAGING | AGENT_STAGING_OUTPUT_PENDING 
  STAGING_OUTPUT         | STAGING_OUTPUT         | AGENT_STAGING_OUTPUT         
-                        |                        | UMGR_STAGING_OUTPUT_PENDING  
+ STAGING_OUTPUT         | STAGING_OUTPUT         | UMGR_STAGING_OUTPUT_PENDING  
  STAGING_OUTPUT         | STAGING_OUTPUT         | UMGR_STAGING_OUTPUT          
  DONE                   | DONE                   | DONE                         
  CANCELED               | CANCELED               | CANCELED                     
