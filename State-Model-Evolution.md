@@ -56,8 +56,10 @@ CANCELED                     - final
 FAILED                       - final
 ```
 
+Explicit mapping:
 
- `< 0.27`               | `0.28`                 | after module refactoring     
+```
+ < 0.27                 | 0.28                   | after module refactoring     
 ------------------------|------------------------|------------------------------
  NEW                    | NEW                    | NEW                          
  UNSCHEDULED            | UNSCHEDULED            | UMGR_SCHEDULING_PENDING      
@@ -77,4 +79,4 @@ FAILED                       - final
  DONE                   | DONE                   | DONE                         
  CANCELED               | CANCELED               | CANCELED                     
  FAILED                 | FAILED                 | FAILED                       
-
+```
