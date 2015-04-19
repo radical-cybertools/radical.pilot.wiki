@@ -73,7 +73,7 @@ Explicit mapping:
  -- "    --             | -- "    --             | EXECUTING_PENDING            
  EXECUTING              | EXECUTING              | EXECUTING                    
  PENDING_OUTPUT_STAGING | PENDING_OUTPUT_STAGING | AGENT_STAGING_OUTPUT_PENDING 
- STAGING_OUTPUT         | -- "        --         | AGENT_STAGING_OUTPUT         
+ STAGING_OUTPUT         | STAGING_OUTPUT         | AGENT_STAGING_OUTPUT         
  -- "        --         | -- "        --         | UMGR_STAGING_OUTPUT_PENDING  
  -- "        --         | -- "        --         | UMGR_STAGING_OUTPUT          
  DONE                   | DONE                   | DONE                         
