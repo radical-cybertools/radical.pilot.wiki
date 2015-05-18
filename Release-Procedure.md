@@ -43,7 +43,7 @@
   4. Update release notes: `$EDITOR CHANGES.md`
   5. Commit and push: `git commit -a; git push`
   6. Create pull-request of hotfix branch to master: https://github.com/radical-cybertools/radical.pilot/pulls
-  7. Wait and/or nudge other developer
+  7. Wait on and/or nudge other developer to review and test
   8. If not approved, `GOTO 3`
   9. If approved, move to master branch and pull in merged content: `git checkout master; git pull`
   9. Create tag: `git tag -a vX.Y -m "Create message about release, preferably including animals"`
