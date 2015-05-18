@@ -36,8 +36,7 @@
   
 # Preparing a hotfix release
 
-
-  1. Create branch off master: e.g. `git checkout master; git checkout -b hotfix/issueXXX`
+  1. Create branch from master: e.g. `git checkout master; git checkout -b hotfix/issueXXX`
   2. Update version in `VERSION`: `echo "X.Y" > VERSION`
   3. Make modifications to branch: either by `$EDITOR` or `git cherry-pick abcsuperdupercommit890` (The latter is preferred?)
   4. Update release notes: `$EDITOR CHANGES.md`
@@ -46,12 +45,12 @@
   7. Wait on and/or nudge other developer to review and test
   8. If not approved, `GOTO 3`
   9. If approved, move to master branch and pull in merged content: `git checkout master; git pull`
-  9. Create tag: `git tag -a vX.Y -m "Create message about release, preferably including animals"`
-  10. Push tag to github: `git push origin vX.Y`
-  11. Release on pypi: `python setup.py sdist upload`
-  12. Verify pypi version on: https://pypi.python.org/pypi/radical.pilot
-  12. Announce Release to: `radical-cybertools@` and `radical-pilot` and ???
-  13. `GOTO "Post Release"`
+  10. Create tag: `git tag -a vX.Y -m "Create message about release, preferably including animals"`
+  11. Push tag to github: `git push origin vX.Y`
+  12. Release on pypi: `python setup.py sdist upload`
+  13. Verify pypi version on: https://pypi.python.org/pypi/radical.pilot
+  14. Announce Release to: `radical-cybertools@` and `radical-pilot` and ???
+  15. `GOTO "Post Release"`
 
 # Post Release
 
