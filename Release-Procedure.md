@@ -64,6 +64,8 @@
 
     $CHANGELOG_ENTRY
 
+    Installation instructions are at: http://radicalpilot.readthedocs.org/en/latest/installation.html
+
     $CLOSING,
     $NAME
     ``` 
