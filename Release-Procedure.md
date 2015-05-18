@@ -1,11 +1,10 @@
 * **Release Manager:** AM
 
+# Preparing a regular Release
+
 * **Preconditions:** 
   * if release is a milestone release: no open tickets for milestone
   * all Jenkins tests on `devel` pass (http://ci.radical-project.org/job/radical.pilot.devel/branch/devel/)
-
-
-# Preparing a regular Release
 
   1. Create branch from latest master: e.g. `git checkout master; git pull; git checkout -b release/X.Y.Z`
   2. Update version in `VERSION`: `echo "X.Y.Z" > VERSION`
