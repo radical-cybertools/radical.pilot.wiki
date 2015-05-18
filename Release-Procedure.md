@@ -49,7 +49,7 @@
   11. Push tag to github: `git push origin vX.Y`
   12. Release on pypi: `python setup.py sdist upload`
   13. Verify pypi version on: https://pypi.python.org/pypi/radical.pilot
-  14. Announce Release to: `radical-cybertools@` and `radical-pilot` and ???
+  14. Announce Release to: `radical-cybertools@googlegroups.com`, `radical-pilot-users@googlegroups.com` and `radical-pilot-devel@googlegroups.com`
   15. `GOTO "Post Release"`
 
 # Post Release
