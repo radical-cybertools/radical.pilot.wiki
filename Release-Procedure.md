@@ -49,7 +49,24 @@
   11. Push tag to github: `git push origin vX.Y`
   12. Release on pypi: `python setup.py sdist upload`
   13. Verify pypi version on: https://pypi.python.org/pypi/radical.pilot
-  14. Announce Release to: `radical-cybertools@googlegroups.com`, `radical-pilot-users@googlegroups.com` and `radical-pilot-devel@googlegroups.com`
+  14. Announce Release:
+    ```
+    To: radical-cybertools@googlegroups.com,
+        radical-pilot-users@googlegroups.com,
+        radical-pilot-devel@googlegroups.com
+    Subject: Announcing RADICAL-Pilot vX.Y
+    
+    Dear Users,
+
+    We are happy to announce a new release of RADICAL-Pilot.
+
+    This release brings $MAJOR_NEW_FEATURE / $BUGFIX ...
+
+    $CHANGELOG_ENTRY
+
+    $CLOSING,
+    $NAME
+    ``` 
   15. `GOTO "Post Release"`
 
 # Post Release
