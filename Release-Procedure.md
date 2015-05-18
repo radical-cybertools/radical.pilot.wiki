@@ -44,7 +44,7 @@
   6. Create pull-request of hotfix branch to master: https://github.com/radical-cybertools/radical.pilot/pulls
   7. Wait on and/or nudge other developer to review and test
   8. If not approved, `GOTO 3`
-  9. If approved, move to master branch and pull in merged content: `git checkout master; git pull`
+  9. If approved, move to master branch and pull in merged content: `git checkout master; git pull hotfix/issueXXX`
   10. Create tag: `git tag -a vX.Y -m "Creative message about release, preferably including animals"`
   11. Push tag to github: `git push origin vX.Y`
   12. Release on pypi: `python setup.py sdist upload`
