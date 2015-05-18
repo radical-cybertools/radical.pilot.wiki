@@ -49,6 +49,7 @@
   9. Create tag: `git tag -a vX.Y -m "Create message about release, preferably including animals"`
   10. Push tag to github: `git push origin vX.Y`
   11. Release on pypi: `python setup.py sdist upload`
+  12. Verify pypi version on: https://pypi.python.org/pypi/radical.pilot
   12. Announce Release to: `radical-cybertools@` and `radical-pilot` and ???
   13. `GOTO "Post Release"`
 
