@@ -36,7 +36,7 @@
   
 # Preparing a hotfix release
 
-  1. Create branch from master: e.g. `git checkout master; git checkout -b hotfix/issueXXX`
+  1. Create branch from latest master: e.g. `git checkout master; git pull; git checkout -b hotfix/issueXXX`
   2. Update version in `VERSION`: `echo "X.Y" > VERSION`
   3. Make modifications to branch: either by `$EDITOR` or `git cherry-pick abcsuperdupercommit890` (The latter is preferred?)
   4. Update release notes: `$EDITOR CHANGES.md`
