@@ -61,6 +61,6 @@
 
 # Post Release
 
-  1. Merge master into devel branch: `git checkout devel; git merge master`
-  2. Merge master into readthedocs branch: `git checkout readthedocs; git merge master`
+  1. Merge master into devel branch: `git checkout devel; git merge master; git push`
+  2. Merge master into readthedocs branch: `git checkout readthedocs; git merge master; git push`
   3. Take nap
