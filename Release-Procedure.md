@@ -31,7 +31,7 @@
 
 
 # Perform a Release
-  1. If approved, move to master branch and pull in merged content: `git checkout master`, then `git merge release/X.Y.Z` or `hotfix/issueXXX`
+  1. If approved, move to master branch and pull in merged content: `git checkout master`, then `git pull`
   2. Create tag: `git tag -a vX.Y.Z -m "Creative message about release, preferably including animals"`
   3. Push tag to github: `git push origin vX.Y.Z`
   4. Release on pypi: `python setup.py sdist upload`
