@@ -18,6 +18,7 @@ Version 1 of RADICAL-Pilot will be a simple, module based python implementation 
 
 ### Weekly Calls
 
+ * [[2015-09-17]]
  * [[2015-09-10]]
  * [[2015-09-02]]
  * [[2015-08-26]]
