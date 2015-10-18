@@ -51,7 +51,7 @@
 
     $CHANGELOG_ENTRY
 
-    Installation instructions are at: http://radicalpilot.readthedocs.org/en/latest/installation.html
+    Installation instructions are at: http://radicalpilot.readthedocs.org/en/stable/installation.html
 
     $CLOSING,
     $NAME
@@ -62,5 +62,4 @@
 # Post Release
 
   1. Merge master into devel branch: `git checkout devel; git merge master; git push`
-  2. Merge master into readthedocs branch: `git checkout readthedocs; git merge master; git push`
-  3. Take nap
+  2. Take nap
