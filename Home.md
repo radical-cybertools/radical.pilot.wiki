@@ -15,10 +15,9 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
  * [[State Model Evolution]]
  * [[On Naming]]
 
-## Meeting Notes
-
 ### Weekly Calls
 
+ * [[2016-02-11]]
  * [[2016-02-04]]
  * [[2016-01-28]]
  * [[2016-01-21]]
