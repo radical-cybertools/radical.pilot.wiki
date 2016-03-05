@@ -47,3 +47,7 @@ RP has profiler probes throughout its code base, and many of them are subject to
   - all invocations of callbacks
   - all event communications
 
+
+## Profile Analysis
+
+Profiles are written in CSV format.  A number of utility methods exist to retrieve, combine and convert profiles.  The example in https://github.com/radical-cybertools/radical.pilot/blob/devel/examples/misc/profile_analysis.py demonstrates how profiles can be fetched, recombined, transformed into Pandas data frames, and evaluated.
