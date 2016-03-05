@@ -47,6 +47,9 @@ RP has profiler probes throughout its code base, and many of them are subject to
   - all invocations of callbacks
   - all event communications
 
+Of those items, the [pilot](https://docs.google.com/drawings/d/1PByMGJchr_j0M-v27svidE2k7T2gmVQ36JhNvhwHLRc) and [unit](https://docs.google.com/drawings/d/1GRfyhtWsuBexAkOX713-gIhefTcHCQslLLPgqE12B40) state transitions are likely the most important ones.  
+
+For the component and event communication, it is likely worthwhile to reference the [RP architecture](https://docs.google.com/drawings/d/1KZ5wMSNGu2ipvQ5Cv-Z0hA8B3eCWbuj6AS0PK26FmnU), as it shows the components and event communication channels which are profiled.  The relation between the state models and the RP architecture is depicted [here](https://docs.google.com/drawings/d/1YBAYOWcUlWpl0ER_oyCpKBWRnJoy0ceeQZNrRx0m9Ds/).
 
 ## Profile Analysis
 
