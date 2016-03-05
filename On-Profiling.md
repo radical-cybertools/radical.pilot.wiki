@@ -51,7 +51,7 @@ Of those items, the [pilot](https://docs.google.com/drawings/d/1PByMGJchr_j0M-v2
 
 For the component and event communication, it is likely worthwhile to reference the [RP architecture](https://docs.google.com/drawings/d/1KZ5wMSNGu2ipvQ5Cv-Z0hA8B3eCWbuj6AS0PK26FmnU), as it shows the components and event communication channels which are profiled.  The relation between the state models and the RP architecture is depicted [here](https://docs.google.com/drawings/d/1YBAYOWcUlWpl0ER_oyCpKBWRnJoy0ceeQZNrRx0m9Ds/).
 
-The central part of RP is relativ densely instrumented -- about 5% of the code consists of profiling probes.  However, profiling as lightweight enough that it in itself does not significantly impact overall RP performance nor total application runtime.
+The central part of RP is relativ densely instrumented -- about 5% of the code consists of profiling probes.  However, profiling is lightweight enough that it in itself does not significantly impact overall RP performance nor total application runtime.
 
 ## Profile Analysis
 
