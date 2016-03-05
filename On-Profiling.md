@@ -5,7 +5,7 @@ This page describes 2 aspects: profiler instrumentation and profile analysis.
 
 ## Profiler Instrumentation
 
-RP Utils provides a profiler class (https://github.com/radical-cybertools/radical.pilot/blob/devel/src/radical/pilot/utils/prof_utils.py#L16).  The class' main purpose is to take fine grained time events at certain points during the RP execution.  An example usage is below:
+RP Utils provides a [Profile class](https://github.com/radical-cybertools/radical.pilot/blob/devel/src/radical/pilot/utils/prof_utils.py#L16).  The class' main purpose is to take fine grained time events at certain points during the RP execution.  An example usage is below:
 
 ```
 import radical.pilot as rp
@@ -50,5 +50,5 @@ RP has profiler probes throughout its code base, and many of them are subject to
 
 ## Profile Analysis
 
-Profiles are written in CSV format.  A number of utility methods exist to retrieve, combine and convert profiles.  The example in https://github.com/radical-cybertools/radical.pilot/blob/devel/examples/misc/profile_analysis.py demonstrates how profiles can be fetched, recombined, transformed into Pandas data frames, and evaluated.
+Profiles are written in CSV format.  A number of utility methods exist to retrieve, combine and convert profiles.  The [profile_analsysis example](https://github.com/radical-cybertools/radical.pilot/blob/devel/examples/misc/profile_analysis.py) demonstrates how profiles can be fetched, recombined, transformed into Pandas data frames, and evaluated.
 
