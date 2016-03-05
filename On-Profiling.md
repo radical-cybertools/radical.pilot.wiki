@@ -1,7 +1,7 @@
 
 RP is a research tool first, and user tool second.  To support basic CS research and experiments, RP is instrumented and tunable in ways not strictly necessary in  an end user context.
 
-This page describes 3 aspects: profiler instrumentation, profile analysis, and micro-benchmarking.
+This page describes 2 aspects: profiler instrumentation and profile analysis.
 
 ## Profiler Instrumentation
 
@@ -51,3 +51,4 @@ RP has profiler probes throughout its code base, and many of them are subject to
 ## Profile Analysis
 
 Profiles are written in CSV format.  A number of utility methods exist to retrieve, combine and convert profiles.  The example in https://github.com/radical-cybertools/radical.pilot/blob/devel/examples/misc/profile_analysis.py demonstrates how profiles can be fetched, recombined, transformed into Pandas data frames, and evaluated.
+
