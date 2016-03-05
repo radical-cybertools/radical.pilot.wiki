@@ -52,3 +52,5 @@ RP has profiler probes throughout its code base, and many of them are subject to
 
 Profiles are written in CSV format.  A number of utility methods exist to retrieve, combine and convert profiles.  The [profile_analsysis example](https://github.com/radical-cybertools/radical.pilot/blob/devel/examples/misc/profile_analysis.py) demonstrates how profiles can be fetched, recombined, transformed into Pandas data frames, and evaluated.
 
+- [CCGrid experiment repository](https://github.com/radical-experiments/rp-ccgrid-2016)
+- [Micro-Benchmark experiment repository](https://github.com/radical-experiments/rp-paper-2015-micro)
