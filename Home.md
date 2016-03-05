@@ -4,16 +4,7 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
  * [[Mission Statement]]
  * [[Roadmap and Milestones]]
  * [[Architecture]]
- * [[Data Model]]
- * [[Scheduler Plugins]]
- * [[Release Procedure]]
- * [[Branching Model]]
- * [[Performance Metrics]]
- * [[Performance Challenges]]
- * [[State Management in RADICAL-Pilot]]
- * [[Communication Protocols in RADICAL-Pilot]]
- * [[State Model Evolution]]
- * [[On Naming]]
+ * [[Implementation Details]]
 
 ### Weekly Calls
 
