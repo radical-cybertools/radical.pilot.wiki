@@ -1,4 +1,3 @@
-# On Profiling
 
 RP is a research tool first, and user tool second.  To support basic CS research and experiments, RP is instrumented and tunable in ways not strictly necessary in  an end user context.
 
@@ -23,11 +22,11 @@ Running that script results in the following profile `./test.prof`:
 
 ```
 #time,name,uid,state,event,msg
-0.0000,test:,,,sync abs,1457140611.52:1457140611.52:1457140611.52:sys
+0.0000,test:,,,sync abs,1457141272.44:1457141272.44:1457141272.44:sys
 0.0001,test:MainThread,,,event 1,test
 0.0001,test:MainThread,123,,event 2,test
-0.0001,test:MainThread,,,event 3,test
-0.0001,test:MainThread,,,QED,
+0.0002,test:MainThread,123,ACTIVE,event 3,test
+0.0002,test:MainThread,,,QED,
 ```
 
 Times are relative to start of profiling.  The first entry contains a reference point to the global clock (retrieved via an NTP callout to ensure global synchronization).
