@@ -21,6 +21,7 @@ RADICAL-Pilot uses **git-flow** as branching model (see [[1](http://nvie.com/pos
     * test the feature branch
     * merge feature branch into `devel` (that should be a fast-forward now)
     * merging of feature branches into `devel` should be discussed with the group *before* they are performed 
+  * documentation changes are handles like hotfix or feature branches, depending on size and impact, similar to code changes
 
 Some additional rules:
 * commits, in particular for bug fixes, should be self contained so make it easy to use `git cherry-pick`, so that bug fixes can quickly be transferred to other branches (such as hotfixes).
