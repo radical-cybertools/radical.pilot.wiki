@@ -26,13 +26,19 @@ RADICAL-Pilot uses **git-flow** as branching model (see [[1](http://nvie.com/pos
 
 ### Branch Naming
 
- * devel, master: never commit to those
- * feature/abc for features
- * fix/abc_123: referring to ticket 123
- * hotfix/abc_123: referring to ticket 123
- * experiments/sc16: experiments toward a specific publication etc.
- * tmp/abc: temporary branch, will be deleted soon
- * test/abc: test some integration, like a merge of two feature branches
+ * `devel`, `master`: *never* commit directly to those
+ * `feature/abc`: development of new features
+ * `fix/abc_123`: referring to ticket 123
+ * `hotfix/abc_123`: referring to ticket 123
+ * `experiments/sc16`: experiments toward a specific publication etc.
+ * `tmp/abc`: temporary branch, will be deleted soon
+ * `test/abc`: test some integration, like a merge of two feature branches
+
+For the latter: assume you want to test how `feature/a` works in combination with `feature/b`, then:
+ * `git checkout feature/a`
+ * `git checkout -b test/a_b`
+ * `git merge feature/b`
+ * do tests  
 
 ### Some additional rules:
 * commits, in particular for bug fixes, should be self contained so make it easy to use `git cherry-pick`, so that bug fixes can quickly be transferred to other branches (such as hotfixes).
