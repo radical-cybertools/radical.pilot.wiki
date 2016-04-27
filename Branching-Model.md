@@ -3,10 +3,10 @@ RADICAL-Pilot uses **git-flow** as branching model (see [[1](http://nvie.com/pos
 
 * release candidates and releases are tagged in the `master` branch (we do not use dedicated release branches at this point).
 * a release is prepared by 
-  * merging `devel` to `master`, and creating a release candidate tag (e.g. `v1.23RC4`)
+  * tagging a release candidate on `devel` (e.g. `v1.23RC4`)
   * testing that RC
-  * problems are fixed in `devel` and merged again, toward a new release candidate
-  * once the RC is found stable, a release is tagged on master (e.g. `v1.23`) and shipped to pypi.
+  * problems are fixed in `devel`, toward a new release candidate
+  * once the RC is found stable, devel is merged to master, the release is tagged on master (e.g. `v1.23`) and shipped to pypi.
 * if a bugfix release is required:
   * branch to `hotfix/problem_name`
   * fix the problem in that branch
