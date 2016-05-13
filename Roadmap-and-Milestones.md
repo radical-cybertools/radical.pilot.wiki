@@ -1,34 +1,17 @@
 
 ### Timeline on Past and Planned Milestones
 
-* **MS-Data-2: ??, 201x**
-    * Topic: Data Management
-    * Target: ??
-    * ?? - Pilot Data
-    * ?? - Agent staging to/from arbitrary locations
-* **MS-Resources-2: ??, 2015**
-    * Topic: Resource Support
-    * Target: April
-        * 'stable': tests work at demo-scale
-        * 'production': EnsembleMD folx can use the resources
-        * individual target dates per resource
-    * OK - April - Blue Waters preliminary
-    * OK - ?? - Blue Waters stable (proposal in June)
-    * OK - ?? - Titan stable
-    * OK - ?? - Hopper stable
-    * OK - ?? - SuperMIC stable
-    * WIP - Mai - OSG
-    * OK - June - conceptual clarity on ORTE based agent
-    * see [[Performance Challenges]]
-* **MS-Analysis: 2015**
-    * Topic: Testing and Analysis
-    * Target: ??
-    * OK - April - move to Pandas Frames (PDF) (documentation)
-    * OK - April - backports from aimes-experiments branch
-    * WIP - rebase plotting on PDF 
-         * student project  ??
-         * repository of radical scripts  OK
-    * OK - integrated profiling over RADICAL stack (post-mortem to PDF)
+
+* **MS-Scale: 09, 2016**
+    * Topic: scaling
+    * Target: Fall '16
+    * ??  - scheduler algorithm, data structure
+    * ??  - agent partitions
+    * ??  - possibly tailing cursors and/or zmq based client/pilot communication
+    * ??  - stability @ scale for data staging
+    * ??  - disconnect / reconnect
+    * ??  - long running
+    * ??  - ORTE-LIB in production
 * **MS-Refactor-2: 06, 2016**
     * Topic: Client Refactoring
     * Target: after paper
@@ -45,6 +28,32 @@
     * ?? - better error analysis / provenance / tooling
     * see [[Performance Challenges]]
     * see [[State Management in RADICAL-Pilot]]
+* **MS-Data-2: ??, 201x**
+    * Topic: Data Management
+    * Target: ??
+    * ?? - Pilot Data
+    * ?? - Agent staging to/from arbitrary locations
+* **MS-Resources-2: ??, 2015**
+    * Topic: Resource Support
+    * Target: April
+        * 'stable': tests work at demo-scale
+        * 'production': EnsembleMD folx can use the resources
+        * individual target dates per resource
+    * OK  - Blue Waters stable (proposal in June)
+    * OK  - Titan stable
+    * OK  - Hopper stable
+    * OK  - SuperMIC stable
+    * WIP - OSG
+    * OK  - conceptual clarity on ORTE based agent
+    * see [[Performance Challenges]]
+* **MS-Analysis: 2015**
+    * Topic: Testing and Analysis
+    * OK - April - move to Pandas Frames (PDF) (documentation)
+    * OK - April - backports from aimes-experiments branch
+    * WIP - rebase plotting on PDF 
+         * student project  ??
+         * repository of radical scripts  OK
+    * OK - integrated profiling over RADICAL stack (post-mortem to PDF)
 * **MS9: Febuary 31, 2015**
     * ?? - Focus on
         * OK - scalability (linear in #pilots, superlinear in #units)
