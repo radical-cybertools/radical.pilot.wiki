@@ -1,56 +1,53 @@
 
 ### Timeline on Past and Planned Milestones
 
-* **MS-Data-2: ??, 2015**
+* **MS-Data-2: ??, 201x**
     * Topic: Data Management
     * Target: ??
     * ?? - Pilot Data
     * ?? - Agent staging to/from arbitrary locations
-    * ?? - capability on par with (production) BigJob
 * **MS-Resources-2: ??, 2015**
     * Topic: Resource Support
     * Target: April
         * 'stable': tests work at demo-scale
         * 'production': EnsembleMD folx can use the resources
         * individual target dates per resource
-    * ?? - April - SuperMUC in production
-    * ?? - April - Blacklight in production
-    * ?? - April - Blue Waters preliminary
-    * ?? - ?? - Blue Waters stable (proposal in June)
-    * ?? - ?? - Titan stable
-    * ?? - ?? - Hopper stable
-    * ?? - ?? - SuperMIC stable
-    * ?? - Mai - OSG
-    * ?? - June - conceptual clarity on ORTE based agent
+    * OK - April - Blue Waters preliminary
+    * OK - ?? - Blue Waters stable (proposal in June)
+    * OK - ?? - Titan stable
+    * OK - ?? - Hopper stable
+    * OK - ?? - SuperMIC stable
+    * WIP - Mai - OSG
+    * OK - June - conceptual clarity on ORTE based agent
     * see [[Performance Challenges]]
-* **MS-Analysis: ??, 2015**
+* **MS-Analysis: 2015**
     * Topic: Testing and Analysis
     * Target: ??
-    * ?? - April - move to Pandas Frames (PDF) (documentation)
-    * ?? - April - backports from aimes-experiments branch
-    * ?? - rebase plotting on PDF 
-         * student project
-         * repository of radical scripts
-    * ?? - integrated profiling over RADICAL stack (post-mortem to PDF)
-* **MS-Refactor-2: ??, 2015**
+    * OK - April - move to Pandas Frames (PDF) (documentation)
+    * OK - April - backports from aimes-experiments branch
+    * WIP - rebase plotting on PDF 
+         * student project  ??
+         * repository of radical scripts  OK
+    * OK - integrated profiling over RADICAL stack (post-mortem to PDF)
+* **MS-Refactor-2: 06, 2016**
     * Topic: Client Refactoring
     * Target: after paper
     * OK - code sharing between agent and RP module
-    * ?? - code refactoring on RP module side
-    * ?? - cleanup of state management, entity ownership, state transitions
+    * OK - code refactoring on RP module side
+    * OK - cleanup of state management, entity ownership, state transitions
            on RP application side
-    * ?? - shutdown issues (temporary resolution?)
-    * ?? - performance (~SAGA performance for spawning pilots, 1 roundtrip
+    * OK - shutdown issues (temporary resolution?)
+    * OK - performance (~SAGA performance for spawning pilots, 1 roundtrip
                         for CU submission)
     * ?? - improve integration of app kernels
     * ?? - improve performance of late binding scheduler (at least understand performance)
-    * ?? - scale of pilot / CUs
+    * OK - scale of pilot / CUs
     * ?? - better error analysis / provenance / tooling
     * see [[Performance Challenges]]
     * see [[State Management in RADICAL-Pilot]]
 * **MS9: Febuary 31, 2015**
     * ?? - Focus on
-        * ?? - scalability (linear in #pilots, superlinear in #units)
+        * OK - scalability (linear in #pilots, superlinear in #units)
         * OK - scaling limits (O(100) pilots, O(10.000) units)
         * OK - agent performance (20 unit ops/second)
         * OK - agent adaptable to resource architecture / OS constraints
@@ -82,12 +79,9 @@
     * OK - ticket queue is under control
 * **MS5: February 11, 2014**
     * OK - Sinon can replace BigJob-as-is, within the Radical, i.e. it provides the same functionality as bigjob, as used by:
-        * ?? - Ashley's benchmark scripts
-        * ?? - Anjani's experiments
         * OK - Troy 
         * OK - Aimes
         * ?? - Affinity Implementation
-        * ?? - "Workflow" scripts that use BJS [needs discussing]
     * the respective stakeholders decide when this milestone is met, and collaborate on the respective demos
     * ability to replace BJ means that it is usable by the respective user
     * required features: 
@@ -102,7 +96,7 @@
     * OK - documentation for API and Data Model
     * OK - packaging / pypi
     * OK - examples
-    * ?? - performance of components is measured and **understood**
+    * OK - performance of components is measured and **understood**
     * OK - performs as well as BigJob
     * OK - multiple UnitManagers, multiple Pilots, Pilots on several UMs
     * OK - can replace BigJob as Troy backend
