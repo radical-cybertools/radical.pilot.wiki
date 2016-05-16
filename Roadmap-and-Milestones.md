@@ -2,7 +2,17 @@
 ### Timeline on Past and Planned Milestones
 
 
-* **MS-Scale: 09, 2016**
+* **MS-Feature: 10, 2016**
+    * Topic: scaling
+    * Target: Fall '16
+    * ??  - scheduler algorithm, data structure
+    * ??  - agent partitions
+    * ??  - possibly tailing cursors and/or zmq based client/pilot communication
+    * ??  - stability @ scale for data staging
+    * ??  - disconnect / reconnect
+    * ??  - long running
+    * ??  - ORTE-LIB in production
+* **MS-Scale: 08, 2016**
     * Topic: scaling
     * Target: Fall '16
     * ??  - scheduler algorithm, data structure
