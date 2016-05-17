@@ -20,6 +20,7 @@
     * ??  - disconnect / reconnect
     * ??  - long running
     * ??  - ORTE-LIB in production
+    * ??  - routine of benchmarks and micro-benchmarks
 * **MS-Refactor-2: 06, 2016**
     * Topic: Client Refactoring
     * Target: Summer '16
