@@ -5,13 +5,11 @@
 * **MS-Feature: 12, 2016**
     * Topic: feature
     * Target: Winter '16
-    * ??  - scheduler algorithm, data structure
-    * ??  - agent partitions
-    * ??  - possibly tailing cursors and/or zmq based client/pilot communication
-    * ??  - stability @ scale for data staging
+    * ??  - GPUs !
     * ??  - disconnect / reconnect
     * ??  - long running
-    * ??  - ORTE-LIB in production
+    * ??  - all MPI flavors
+    * ??  - easy extension (app schedulers, new clusters)
 * **MS-Scale: 09, 2016**
     * Topic: scaling
     * Target: Fall '16
