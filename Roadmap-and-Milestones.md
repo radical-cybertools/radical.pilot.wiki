@@ -2,9 +2,9 @@
 ### Timeline on Past and Planned Milestones
 
 
-* **MS-Feature: 10, 2016**
-    * Topic: scaling
-    * Target: Fall '16
+* **MS-Feature: 12, 2016**
+    * Topic: feature
+    * Target: Winter '16
     * ??  - scheduler algorithm, data structure
     * ??  - agent partitions
     * ??  - possibly tailing cursors and/or zmq based client/pilot communication
@@ -12,7 +12,7 @@
     * ??  - disconnect / reconnect
     * ??  - long running
     * ??  - ORTE-LIB in production
-* **MS-Scale: 08, 2016**
+* **MS-Scale: 09, 2016**
     * Topic: scaling
     * Target: Fall '16
     * ??  - scheduler algorithm, data structure
@@ -24,7 +24,7 @@
     * ??  - ORTE-LIB in production
 * **MS-Refactor-2: 06, 2016**
     * Topic: Client Refactoring
-    * Target: after paper
+    * Target: Summer '16
     * OK - code sharing between agent and RP module
     * OK - code refactoring on RP module side
     * OK - cleanup of state management, entity ownership, state transitions
