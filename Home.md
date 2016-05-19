@@ -8,6 +8,7 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
 
 ### Weekly Calls
 
+ * [[2016-05-19]]
  * [[2016-05-12]]
  * [[2016-05-05]]
  * [[2016-04-21]]
