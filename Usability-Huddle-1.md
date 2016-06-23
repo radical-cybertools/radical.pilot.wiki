@@ -1,3 +1,6 @@
+
+* RP USABILITY
+
   * huddle on improving RP usability
     * motivation: tutorial, summer school (500 people -> mongodb instances)
     * polar science group: 250k *long running* jobs
@@ -32,4 +35,35 @@
   * suggest improvements for error messages
   * links to `Installation` and `Quickstart` in Introduction
 
+* Quick Start Guide
+  * https://docs.google.com/document/d/17cAhUyd0uV7IPtQ52U1kKOAJSFc10NVKSIfrMbEAOXA/edit
+  * important to get an overview -- not only for end users
+  * interactivity is important
+  * real interactive runs are hard though
 
+* Getting Feedback, judging quality
+  * level i: https://en.wikipedia.org/wiki/System_usability_scale
+    * works mostly in interactive settings, not for websites 
+  * level ii: single ease question (SEQ):
+    * "how easy was task-x?"
+    * can be extented with 'why?' / 'why not?'
+  * level iii: https://en.wikipedia.org/wiki/Technology_acceptance_model
+  * is usually worthwhile to do
+  * limited effort
+  * TODO MT: start with level i
+
+* MongoDB deployment / usage:
+  * binary distributions exist
+  * hard to make foolproof, only works for local examples: but might be useful in this scope
+  * MLab:
+    * create account: well documented
+    * automate account creation: hard
+    * Heroku: can create mlab on the fly, so there must be a possibility
+  * TODO AM: follow up
+    * is local mode worthwhile introducing?
+    * if yes: are there better approaches than local MongoDB install?
+    * 
+
+* Error Handling:
+  * TODO  AM, Antons, Shawn, Vivek, MS: suggestions
+  * Monday, July 1st: 5pm
