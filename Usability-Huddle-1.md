@@ -65,5 +65,5 @@
     * 
 
 * Error Handling:
-  * TODO  AM, Antons, Shawn, Vivek, MS: suggestions
+  * TODO  AM, Antons, Sean, Vivek, MS: suggestions
   * Monday, July 1st: 5pm
