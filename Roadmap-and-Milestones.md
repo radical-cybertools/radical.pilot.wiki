@@ -24,11 +24,12 @@
 * **MS-Refactor-2: 06, 2016**
     * Topic: Client Refactoring
     * Target: Summer '16
+    * Status: delayed for termination issues
     * OK - code sharing between agent and RP module
     * OK - code refactoring on RP module side
     * OK - cleanup of state management, entity ownership, state transitions
            on RP application side
-    * OK - shutdown issues (temporary resolution?)
+    * !! - shutdown issues (temporary resolution?)
     * OK - performance (~SAGA performance for spawning pilots, 1 roundtrip
                         for CU submission)
     * ?? - improve integration of app kernels
