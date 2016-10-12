@@ -13,8 +13,9 @@
 * **MS-Scale: 09, 2016**
     * Topic: scaling
     * Target: Fall '16
+    * Status: waiting for MS-Refactor-2
     * ??  - scheduler algorithm, data structure
-    * ??  - agent partitions
+    * OK  - agent partitions (rendered as partition scheduler in agent)
     * ??  - possibly tailing cursors and/or zmq based client/pilot communication
     * ??  - stability @ scale for data staging
     * ??  - disconnect / reconnect
