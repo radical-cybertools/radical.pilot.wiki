@@ -30,7 +30,7 @@ RADICAL-Pilot uses **git-flow** as branching model (see [[1](http://nvie.com/pos
  * `feature/abc`: development of new features
  * `fix/abc_123`: referring to ticket 123
  * `hotfix/abc_123`: referring to ticket 123
- * `experiments/sc16`: experiments toward a specific publication etc.
+ * `experiment/sc16`: experiments toward a specific publication etc.
  * `tmp/abc`: temporary branch, will be deleted soon
  * `test/abc`: test some integration, like a merge of two feature branches
 
