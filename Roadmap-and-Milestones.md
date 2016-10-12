@@ -5,6 +5,7 @@
 * **MS-Feature: 12, 2016**
     * Topic: feature
     * Target: Winter '16
+    * Status: waiting for MS-Scale
     * ??  - GPUs !
     * ??  - disconnect / reconnect
     * ??  - long running
@@ -54,7 +55,7 @@
     * OK  - Titan stable
     * OK  - Hopper stable
     * OK  - SuperMIC stable
-    * WIP - OSG
+    * OK  - OSG
     * OK  - conceptual clarity on ORTE based agent
     * see [[Performance Challenges]]
 * **MS-Analysis: 2015**
