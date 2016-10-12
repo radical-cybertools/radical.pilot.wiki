@@ -5,12 +5,12 @@ This page describes 2 aspects: profiler instrumentation and profile analysis.
 
 ## Profiler Instrumentation
 
-RP Utils provides a [Profile class](https://github.com/radical-cybertools/radical.pilot/blob/devel/src/radical/pilot/utils/prof_utils.py#L16).  The class' main purpose is to take fine grained time events at certain points during the RP execution.  An example usage is below:
+RADICAL Utils provides a [Profile class](https://github.com/radical-cybertools/radical.utils/blob/devel/src/radical/utils/profile.py).  The class' main purpose is to take fine grained time events at certain points during the RP execution.  An example usage is below:
 
 ```
-import radical.pilot as rp
+import radical.utils as ru
 
-prof = rp.utils.Profiler('test')
+prof = ru.Profiler('test')
 
 prof.prof('event 1', msg='test')
 prof.prof('event 2', msg='test', uid=123)
@@ -22,20 +22,20 @@ Running that script results in the following profile `./test.prof`:
 
 ```
 #time,name,uid,state,event,msg
-0.0000,test:,,,sync abs,1457141272.44:1457141272.44:1457141272.44:sys
-0.0001,test:MainThread,,,event 1,test
-0.0001,test:MainThread,123,,event 2,test
-0.0002,test:MainThread,123,ACTIVE,event 3,test
-0.0002,test:MainThread,,,QED,
+1457141272.44,test:,,,sync abs,1457141272.44:1457141272.44:1457141272.44:sys
+1457141272.46,test:MainThread,,,event 1,test
+1457141272.48,test:MainThread,123,,event 2,test
+1457141272.53,test:MainThread,123,ACTIVE,event 3,test
+1457141272.90,test:MainThread,,,QED,
 ```
 
-Times are relative to start of profiling.  The first entry contains a reference point to the global clock (retrieved via an NTP callout to ensure global synchronization).
+Times are seconds since epoch.  The first entry contains a reference point to the global clock (retrieved via an NTP callout to ensure global synchronization).
 
 Each RP component creates one or more profiles.  Those can be combined into a single profile in post-mortem operations.  In that process, the `sync` timestamps are used to compute the correct time offset between events from different profiles, no matter from what resource they originate (system clock errors are corrected).
 
 ### Profiler Precision
 
-The nominal precision of the timings is `0.0001` seconds.  The global syncing during recombination introduces an additional error,  since NTP has a potential systematic bias for assymetric network routes.  That error should not exceed a couple of milliseconds, at most.  Further uncertainties arise from the nature of the implementation, ie. from python call stack overhead -- which though should be below the nominal precision by orders of magnitude.
+The nominal precision of the timings is `0.0001` seconds.  The global syncing during recombination introduces an additional error,  since NTP has a potential systematic bias for assymetric network routes.  That error should not exceed a couple of milliseconds, at most.  Further uncertainties arise from the nature of the implementation, ie. from python call stack overhead -- which though should be below the nominal precision by some orders of magnitude.
 
 ### Profiler Probes
 
@@ -51,7 +51,7 @@ Of those items, the [pilot](https://docs.google.com/drawings/d/1PByMGJchr_j0M-v2
 
 For the component and event communication, it is likely worthwhile to reference the [RP architecture](https://docs.google.com/drawings/d/1KZ5wMSNGu2ipvQ5Cv-Z0hA8B3eCWbuj6AS0PK26FmnU), as it shows the components and event communication channels which are profiled.  The relation between the state models and the RP architecture is depicted [here](https://docs.google.com/drawings/d/1YBAYOWcUlWpl0ER_oyCpKBWRnJoy0ceeQZNrRx0m9Ds/).
 
-The central part of RP is relativ densely instrumented -- about 5% of the code consists of profiling probes.  However, profiling is lightweight enough that it in itself does not significantly impact overall RP performance nor total application runtime.
+The central part of RP is densely instrumented -- about 5% of the code consists of profiling probes.  However, profiling is lightweight enough that it in itself does not significantly impact overall RP performance nor total application runtime.
 
 ## Profile Analysis
 
@@ -59,3 +59,5 @@ Profiles are written in CSV format.  A number of utility methods exist to retrie
 
 - [CCGrid experiment repository](https://github.com/radical-experiments/rp-ccgrid-2016)
 - [Micro-Benchmark experiment repository](https://github.com/radical-experiments/rp-paper-2015-micro)
+
+We also provide the [`radical.analytics`](https://github.com/radical-cybertools/radical.analytics) module to analyse RP profiles.
