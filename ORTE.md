@@ -23,7 +23,7 @@ export PATH=$TOOLS_PREFIX/bin:$PATH
 Create download directory:
 
 ```
-mkdir $OMPI_DOWNLOAD
+mkdir -p $OMPI_DOWNLOAD
 cd $OMPI_DOWNLOAD
 ```
 Download following files into $OMPI_DOWNLOAD:
