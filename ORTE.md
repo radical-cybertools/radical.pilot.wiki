@@ -45,7 +45,6 @@ cd m4-1.4.16
 ./configure --prefix=$TOOLS_PREFIX
 make
 make install
-cd ..
 ```
 
 Install autoconf:
