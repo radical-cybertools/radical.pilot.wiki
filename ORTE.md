@@ -2,7 +2,10 @@
 
 ## Toolchain installation
 
-Use GNU compiler, i.e. on Cray's some variant of:
+To build OpenMPI, we need the proper versions of automake, autoconf, m4 and libtool.
+This step generally only need to be done once and the versions are pretty static.
+
+Make sure you use the GNU compiler quite, i.e. on Cray's some variant of:
 ```
 module switch PrgEnv-pgi PrgEnv-gnu # e.g. Titan
 # or
