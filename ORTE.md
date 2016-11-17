@@ -4,27 +4,27 @@
 
 Use GNU compiler, i.e. on Cray's some variant of:
 ```
-$ module switch PrgEnv-pgi PrgEnv-gnu # e.g. Titan
-or
-$ module swap PrgEnv-cray PrgEnv-gnu # i.e. Blue Waters
+module switch PrgEnv-pgi PrgEnv-gnu # e.g. Titan
+# or
+module swap PrgEnv-cray PrgEnv-gnu # i.e. Blue Waters
 ```
 
 Setup paths:
 ```
-$ export OMPI_DIR=$HOME/openmpi
-$ export OMPI_BUILD=$OMPI_DIR/build
-$ export OMPI_INSTALLED=$OMPI_DIR/installed
-$ export OMPI_DOWNLOAD=$OMPI_DIR/download
-$ export OMPI_SOURCE=$OMPI_DIR/src
-$ export TOOLS_PREFIX=$OMPI_DIR/tools
-$ export PATH=$TOOLS_PREFIX/bin:$PATH
+export OMPI_DIR=$HOME/openmpi
+export OMPI_BUILD=$OMPI_DIR/build
+export OMPI_INSTALLED=$OMPI_DIR/installed
+export OMPI_DOWNLOAD=$OMPI_DIR/download
+export OMPI_SOURCE=$OMPI_DIR/src
+export TOOLS_PREFIX=$OMPI_DIR/tools
+export PATH=$TOOLS_PREFIX/bin:$PATH
 ```
 
 Create download directory:
 
 ```
-$ mkdir $OMPI_DOWNLOAD
-$ cd $OMPI_DOWNLOAD
+mkdir $OMPI_DOWNLOAD
+cd $OMPI_DOWNLOAD
 ```
 Download following files into $OMPI_DOWNLOAD:
 - autoconf-2.69.tar.gz 
@@ -84,21 +84,21 @@ Last know good git commit: `4c9f7af`.
 
 Prepare OMPI source code:
 ```
-$ cd $OMPI_SOURCE
-$ git clone https://github.com/open-mpi/ompi.git
-$ cd ompi
-$ git checkout 4c9f7af
-$ ./autogen.pl
+cd $OMPI_SOURCE
+git clone https://github.com/open-mpi/ompi.git
+cd ompi
+git checkout 4c9f7af
+./autogen.pl
 ```
 
 Build and install:
 ```
-$ mkdir $OMPI_BUILD
-$ cd $OMPI_BUILD
-$ OMPI_LABEL=nov18
-$ CFLAGS=-O3 CXXFLAGS=-O3 $OMPI_SOURCE/ompi/configure --enable-orterun-prefix-by-default --with-devel-headers --disable-debug --enable-static --prefix=$OMPI_INSTALLED/$OMPI_LABEL
-$ make
-$ make install
+mkdir $OMPI_BUILD
+cd $OMPI_BUILD
+OMPI_LABEL=nov18
+CFLAGS=-O3 CXXFLAGS=-O3 $OMPI_SOURCE/ompi/configure --enable-orterun-prefix-by-default --with-devel-headers --disable-debug --enable-static --prefix=$OMPI_INSTALLED/$OMPI_LABEL
+make
+make install
 ```
 
 
