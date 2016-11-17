@@ -27,10 +27,10 @@ mkdir -p $OMPI_DOWNLOAD
 cd $OMPI_DOWNLOAD
 ```
 Download following files into $OMPI_DOWNLOAD:
-- autoconf-2.69.tar.gz 
-- automake-1.13.3.tar.gz
-- libtool-2.4.2.tar.gz
-- m4-1.4.16.tar.gz
+- autoconf-2.69.tar.gz (`wget http://ftp.nluug.nl/gnu/autoconf/autoconf-2.69.tar.gz`)
+- automake-1.13.3.tar.gz (`wget http://ftp.nluug.nl/gnu/automake/automake-1.13.3.tar.gz`)
+- libtool-2.4.2.tar.gz (`wget http://nl.mirror.babylon.network/gnu/libtool/libtool-2.4.2.tar.gz`)
+- m4-1.4.16.tar.gz (`wget https://ftp.gnu.org/gnu/m4/m4-1.4.16.tar.gz`)
 
 Create source directory:
 ```
