@@ -17,6 +17,7 @@ Setup paths and environments:
 # The environments below are only important during build time and can generally point anywhere on the filesystem.
 # Your homedir is a logical choice.
 export OMPI_DIR=$HOME/openmpi
+export OMPI_MODULES=$OMPI_DIR/modules/openmpi
 export OMPI_BUILD=$OMPI_DIR/build
 export OMPI_DOWNLOAD=$OMPI_DIR/download
 export OMPI_SOURCE=$OMPI_DIR/src
@@ -109,6 +110,37 @@ make install
 
 ## Module files
 
+A module file allows us to capture all the paths with a system module wrapper.
+
+Setup module structure:
+```
+mkdir -p $OMPI_MODULES
+```
+
+
+```
+#%Module########################################################################
+##
+## Open MPI from git
+##
+proc ModulesHelp { } {
+        global version
+
+        puts stderr "	Sets up a dynamic build of Open MPI HEAD from git."
+        puts stderr "
+	Version $version
+"
+}
+
+module-whatis	"Dynamic build of Open MPI from git."
+
+set 		version		nov18
+
+set mpiroot /u/sciteam/marksant/openmpi/installed/$version
+prepend-path	PATH            $mpiroot/bin
+prepend-path	LD_LIBRARY_PATH $mpiroot/lib
+prepend-path	MANPATH 	$mpiroot/share/man
+```
 
 ## Test
 
