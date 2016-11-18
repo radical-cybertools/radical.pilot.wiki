@@ -165,6 +165,8 @@ prepend-path	MANPATH 	$mpiroot/share/man
 
 ## Test
 
+### Find module
+
 Add the created module file to the module search path:
 ```
 module use --append $OMPI_ALL_MODULES
@@ -180,15 +182,65 @@ Should give an output like:
 openmpi/nov18
 ```
 
+### Load module
+
 Load the just created module:
 ```
 module load openmpi/$OMPI_LABEL
 ```
 
-
 Most basic test to see if installation is reachable in the path:
 ```
 orte-info | head
+```
+
+### Interactive job
+
+To launch an interactive session on Blue Waters with two nodes:
+```
+qsub -I -l nodes=2:ppn=32 -A gk4 -q debug
+```
+
+Within that session setup the things as configured above:
+```
+# 
+# Set environment variables as above
+#
+
+#
+# Add our own modules to the modules search path
+#
+module use --append $OMPI_ALL_MODULES
+
+#
+# Load openmpi
+#
+module load openmpi/nov18
+
+#
+# test path
+#
+orte-info | head
+
+#
+# Launch persistent ORTE DVM and write uri to file and move to the background
+#
+orte-dvm --report-uri dvm_uri &
+
+#
+# After the message "DVM ready" appears, one can start to submit tasks to the dvm
+#
+orterun --hnp file:dvm_uri -np 1 /bin/hostname
+
+#
+# Should give the following output
+#
+[ORTE] Task: 0 is launched! (Job ID: [53225,1])
+nid03578
+[ORTE] Task: 0 returned: 0 (Job ID: [53225,1])
+
+Hooray!!
+
 ```
 
 ## RADICAL-Pilot resource configuration
