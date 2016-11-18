@@ -12,15 +12,18 @@ module switch PrgEnv-pgi PrgEnv-gnu # e.g. Titan
 module swap PrgEnv-cray PrgEnv-gnu # i.e. Blue Waters
 ```
 
-Setup paths:
+Setup paths and environments:
 ```
+# The environments below are only important during build time and can generally point anywhere on the filesystem.
+# Your homedir is a logical choice.
 export OMPI_DIR=$HOME/openmpi
 export OMPI_BUILD=$OMPI_DIR/build
-export OMPI_INSTALLED=$OMPI_DIR/installed
 export OMPI_DOWNLOAD=$OMPI_DIR/download
 export OMPI_SOURCE=$OMPI_DIR/src
 export TOOLS_PREFIX=$OMPI_DIR/tools
 export PATH=$TOOLS_PREFIX/bin:$PATH
+# The location of $OMPI_INSTALLED needs a bit more care, as this path needs to be accessible during job run time.
+export OMPI_INSTALLED=$OMPI_DIR/installed
 ```
 
 Create download directory:
@@ -104,9 +107,15 @@ make install
 ```
 
 
-
 ## Module files
 
+
+## Test
+
+Most basic test to see if installation is reachable in the path:
+```
+orte-info |head
+```
 
 ## TODO
 - Compare and contrast static vs dynamic linked builds
