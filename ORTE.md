@@ -24,7 +24,8 @@ module swap PrgEnv-cray PrgEnv-gnu # i.e. Blue Waters
 
 Setup paths and environments:
 ```
-# The environments below are only important during build time and can generally point anywhere on the filesystem.
+# The environments below are only important during build time
+# and can generally point anywhere on the filesystem.
 # Your homedir is a logical choice.
 export OMPI_DIR=$HOME/openmpi
 export OMPI_BUILD=$OMPI_DIR/build
@@ -32,8 +33,11 @@ export OMPI_DOWNLOAD=$OMPI_DIR/download
 export OMPI_SOURCE=$OMPI_DIR/src
 export OMPI_TOOLS_PREFIX=$OMPI_DIR/tools
 export PATH=$OMPI_TOOLS_PREFIX/bin:$PATH
-# The file system locations of the variables below need a bit more care, as this path needs to be accessible during job run time.
-# E.g. on Blue Waters, a good location for OMPI_INSTALLED would be /projects/sciteam/gk4/openmpi/installed, and OMPI_ALL_MODULES would be /projects/sciteam/gk4/openmpi/modules.
+# The file system locations of the variables below need a bit more care,
+# as this path needs to be accessible during job run time.
+# E.g. on Blue Waters, a good location for 
+# OMPI_INSTALLED=/projects/sciteam/gk4/openmpi/installed,
+# and OMPI_ALL_MODULES=/projects/sciteam/gk4/openmpi/modules.
 export OMPI_ALL_MODULES=$OMPI_DIR/modules
 export OMPI_MODULE=$OMPI_ALL_MODULES/openmpi
 export OMPI_INSTALLED=$OMPI_DIR/installed
@@ -153,7 +157,7 @@ module-whatis	"Dynamic build of Open MPI from git."
 
 set 		version		nov18
 
-set mpiroot /u/sciteam/marksant/openmpi/installed/$version
+set mpiroot /projects/sciteam/gki/openmpi/installed/$version
 prepend-path	PATH            $mpiroot/bin
 prepend-path	LD_LIBRARY_PATH $mpiroot/lib
 prepend-path	MANPATH 	$mpiroot/share/man
@@ -172,7 +176,7 @@ module avail openmpi
 ```
 Should give an output like:
 ```
-------------------- /u/sciteam/marksant/openmpi-test/modules -------------------
+------------------- /u/sciteam/marksant/openmpi/modules -------------------
 openmpi/nov18
 ```
 
@@ -195,8 +199,8 @@ Now the right module needs to be added to the resource configuration, e.g. `http
         "pre_bootstrap_1"             : [
             "module switch PrgEnv-cray PrgEnv-gnu",
             "module load bwpy",
-            "module use --append /projects/sciteam/gkd/modules",
-            "module load openmpi/rhc_static"
+            "module use --append /projects/sciteam/gki/openmpi/modules",
+            "module load openmpi/nov18"
         ],
 ```
 
