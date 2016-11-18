@@ -129,10 +129,12 @@ mkdir -p $OMPI_MODULE
 ```
 
 
+For example, to create a module file for the version we have just installed, we can create a file ...
 ```
 cat > $OMPI_MODULE/nov18
 ```
 
+... and add the following content. Make sure that the $mpiroot path matches the with the $OMPI_INSTALLED path used in the environment variables used above and that the `nov18` label matches too.
 ```
 #%Module########################################################################
 
