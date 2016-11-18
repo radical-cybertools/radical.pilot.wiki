@@ -17,7 +17,8 @@ Setup paths and environments:
 # The environments below are only important during build time and can generally point anywhere on the filesystem.
 # Your homedir is a logical choice.
 export OMPI_DIR=$HOME/openmpi
-export OMPI_MODULES=$OMPI_DIR/modules/openmpi
+export OMPI_ALL_MODULES=$OMPI_DIR/modules
+export OMPI_MODULE=$OMPI_ALL_MODULES/openmpi
 export OMPI_BUILD=$OMPI_DIR/build
 export OMPI_DOWNLOAD=$OMPI_DIR/download
 export OMPI_SOURCE=$OMPI_DIR/src
@@ -114,22 +115,25 @@ A module file allows us to capture all the paths with a system module wrapper.
 
 Setup module structure:
 ```
-mkdir -p $OMPI_MODULES
+mkdir -p $OMPI_MODULE
 ```
 
+
+```
+cat > $OMPI_MODULE/nov18
+```
 
 ```
 #%Module########################################################################
+
 ##
 ## Open MPI from git
 ##
 proc ModulesHelp { } {
         global version
 
-        puts stderr "	Sets up a dynamic build of Open MPI HEAD from git."
-        puts stderr "
-	Version $version
-"
+        puts stderr "Sets up a dynamic build of Open MPI HEAD from git."
+        puts stderr "Version $version"
 }
 
 module-whatis	"Dynamic build of Open MPI from git."
@@ -144,9 +148,43 @@ prepend-path	MANPATH 	$mpiroot/share/man
 
 ## Test
 
+Add the created module file to the module search path:
+```
+module use --append $OMPI_ALL_MODULES
+```
+
+Show the just created module file:
+```
+module avail openmpi
+```
+Should give an output like:
+```
+------------------- /u/sciteam/marksant/openmpi-test/modules -------------------
+openmpi/nov18
+```
+
+Load the just created module:
+```
+module load openmpi/$OMPI_LABEL
+```
+
+
 Most basic test to see if installation is reachable in the path:
 ```
 orte-info |head
+```
+
+## RADICAL-Pilot resource configuration
+
+Now the right module needs to be added to the resource configuration, e.g. `https://github.com/radical-cybertools/radical.pilot/blob/devel/src/radical/pilot/configs/resource_ncsa.json`:
+
+```
+        "pre_bootstrap_1"             : [
+            "module switch PrgEnv-cray PrgEnv-gnu",
+            "module load bwpy",
+            "module use --append /projects/sciteam/gkd/modules",
+            "module load openmpi/rhc_static"
+        ],
 ```
 
 ## TODO
