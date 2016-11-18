@@ -183,7 +183,7 @@ module load openmpi/$OMPI_LABEL
 
 Most basic test to see if installation is reachable in the path:
 ```
-orte-info |head
+orte-info | head
 ```
 
 ## RADICAL-Pilot resource configuration
