@@ -1,5 +1,15 @@
 # Open RunTime Environment from OpenMPI
 
+This page documents the installation and configuration of OpenMPI in order to use the ORTE layer as a execution component for RADICAL-Pilot.
+
+## General
+
+- Generally we would like to provide a general installation per system that is used by all users, which will be configured in the main resource config for that resource, and thus the installation needs to be on a place in the filesystem that is readable by all target users.
+- Currently we are working from a git checkout, at some point in time we should be able to move to release tarballs
+- Because of the use of module files, its relatively easy to have multiple installations next to each other and switch the default easily as well
+- There will be differences on a system per system basis, we try to capture that as much as possible.
+
+
 ## Toolchain installation
 
 To build OpenMPI, we need the proper versions of automake, autoconf, m4 and libtool.
