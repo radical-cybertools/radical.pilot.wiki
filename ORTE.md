@@ -33,6 +33,7 @@ export OMPI_SOURCE=$OMPI_DIR/src
 export OMPI_TOOLS_PREFIX=$OMPI_DIR/tools
 export PATH=$OMPI_TOOLS_PREFIX/bin:$PATH
 # The file system locations of the variables below need a bit more care, as this path needs to be accessible during job run time.
+# E.g. on Blue Waters, a good location for OMPI_INSTALLED would be /projects/sciteam/gk4/openmpi/installed, and OMPI_ALL_MODULES would be /projects/sciteam/gk4/openmpi/modules.
 export OMPI_ALL_MODULES=$OMPI_DIR/modules
 export OMPI_MODULE=$OMPI_ALL_MODULES/openmpi
 export OMPI_INSTALLED=$OMPI_DIR/installed
