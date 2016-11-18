@@ -27,14 +27,14 @@ Setup paths and environments:
 # The environments below are only important during build time and can generally point anywhere on the filesystem.
 # Your homedir is a logical choice.
 export OMPI_DIR=$HOME/openmpi
-export OMPI_ALL_MODULES=$OMPI_DIR/modules
-export OMPI_MODULE=$OMPI_ALL_MODULES/openmpi
 export OMPI_BUILD=$OMPI_DIR/build
 export OMPI_DOWNLOAD=$OMPI_DIR/download
 export OMPI_SOURCE=$OMPI_DIR/src
-export TOOLS_PREFIX=$OMPI_DIR/tools
-export PATH=$TOOLS_PREFIX/bin:$PATH
-# The location of $OMPI_INSTALLED needs a bit more care, as this path needs to be accessible during job run time.
+export OMPI_TOOLS_PREFIX=$OMPI_DIR/tools
+export PATH=$OMPI_TOOLS_PREFIX/bin:$PATH
+# The file system locations of the variables below need a bit more care, as this path needs to be accessible during job run time.
+export OMPI_ALL_MODULES=$OMPI_DIR/modules
+export OMPI_MODULE=$OMPI_ALL_MODULES/openmpi
 export OMPI_INSTALLED=$OMPI_DIR/installed
 ```
 
@@ -60,7 +60,7 @@ Install m4:
 cd $OMPI_SOURCE
 tar -xvzf $OMPI_DOWNLOAD/m4-1.4.16.tar.gz
 cd m4-1.4.16
-./configure --prefix=$TOOLS_PREFIX
+./configure --prefix=$OMPI_TOOLS_PREFIX
 make
 make install
 ```
@@ -70,7 +70,7 @@ Install autoconf:
 cd $OMPI_SOURCE
 tar -xvzf $OMPI_DOWNLOAD/autoconf-2.69.tar.gz
 cd autoconf-2.69
-./configure --prefix=$TOOLS_PREFIX
+./configure --prefix=$OMPI_TOOLS_PREFIX
 make
 make install
 ```
@@ -80,7 +80,7 @@ Install automake:
 cd $OMPI_SOURCE
 tar -xvzf $OMPI_DOWNLOAD/automake-1.13.3.tar.gz
 cd automake-1.13.3
-./configure --prefix=$TOOLS_PREFIX
+./configure --prefix=$OMPI_TOOLS_PREFIX
 make
 make install
 ```
@@ -90,7 +90,7 @@ Install libtool:
 cd $OMPI_SOURCE
 tar -xvzf $OMPI_DOWNLOAD/libtool-2.4.2.tar.gz
 cd libtool-2.4.2
-./configure --prefix=$TOOLS_PREFIX
+./configure --prefix=$OMPI_TOOLS_PREFIX
 make
 make install
 ```
