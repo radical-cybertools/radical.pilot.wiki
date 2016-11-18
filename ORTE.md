@@ -5,9 +5,10 @@ This page documents the installation and configuration of OpenMPI in order to us
 ## General
 
 - Generally we would like to provide a general installation per system that is used by all users, which will be configured in the main resource config for that resource, and thus the installation needs to be on a place in the filesystem that is readable by all target users.
-- Currently we are working from a git checkout, at some point in time we should be able to move to release tarballs
-- Because of the use of module files, its relatively easy to have multiple installations next to each other and switch the default easily as well
+- Currently we are working from a git checkout, at some point in time we should be able to move to release tarballs.
+- Because of the use of module files, its relatively easy to have multiple installations next to each other and switch the default easily as well.
 - There will be differences on a system per system basis, we try to capture that as much as possible.
+- One might want to throw some `chmod -R a+rX $OMPI_INSTALLED` into the mix too to make the files from the installation readable for all.
 
 
 ## Toolchain installation
@@ -229,14 +230,16 @@ orte-dvm --report-uri dvm_uri &
 
 #
 # After the message "DVM ready" appears, one can start to submit tasks to the dvm
+# (in this particular case one task per node)
 #
-orterun --hnp file:dvm_uri -np 1 /bin/hostname
+orterun --hnp file:dvm_uri -N 1 /bin/hostname
 
 #
-# Should give the following output
+# Should give the following output if we had requested two nodes from torque
 #
 [ORTE] Task: 0 is launched! (Job ID: [53225,1])
 nid03578
+nid03579
 [ORTE] Task: 0 returned: 0 (Job ID: [53225,1])
 
 Hooray!!
