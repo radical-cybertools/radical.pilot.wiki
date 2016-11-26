@@ -75,4 +75,4 @@ umgr.register_callback(unit_state_cb, cb_data={'lock': lock, 'umgr': umgr})
 
 (Note the use of a `threading.Lock` instance to make sure that the umgr is only used in one thread).
 
-RP can internally use a very similar mechanism for unit resubmission - but can inject the new unit more directly into the workload it manages.  The current release implements resubmission scheme (1) from above (unit returns to a previous state), but applies that only for units which belong to a pilot which is being canceled.  The `experiment/aimes` branch implements schema (2) for all `FAILED` and `CANCELED` units.
+RP can internally use a very similar mechanism for unit resubmission - but can inject the new unit more directly into the workload it manages.  The current release implements resubmission scheme (1) from above (unit returns to a previous state), but applies that only for units which belong to a pilot which is being canceled.  The `experiment/aimes` branch implements schema (2) for all `FAILED` and `CANCELED` units.  For both, unit resubmission is considered experimental and is not yet an officially documented feature.
