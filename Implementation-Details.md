@@ -10,3 +10,4 @@
  * [[Communication Protocols in RADICAL-Pilot]]
  * [[State Model Evolution]]
  * [[On Naming]]
+ * [[Unit Resubmission on Failure and Cancellation]]
