@@ -2,8 +2,8 @@
 
 RP should support applications to utilize CPUs on the target resources.  That support consists of two main components:
 
-  * extent the RP API express GPU requirements for CUs
-  * extent umgr scheduler, agent scheduler and agent exutor to correctly place and execute respective CUs
+  * extend the RP API express GPU requirements for CUs
+  * extend umgr scheduler, agent scheduler and agent exutor to correctly place and execute respective CUs
 
 The first part can initially be as simple as adding a `gpus` requirement in the unit description, which would immediately also support mixed CPU/GPU units:
 
