@@ -11,3 +11,4 @@
  * [[State Model Evolution]]
  * [[On Naming]]
  * [[Unit Resubmission on Failure and Cancellation]]
+ * [[GPU support]]
