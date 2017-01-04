@@ -30,7 +30,6 @@ Setup paths and environments:
 # and can generally point anywhere on the filesystem.
 # Your homedir is a logical choice.
 export OMPI_DIR=$HOME/openmpi
-export OMPI_BUILD=$OMPI_DIR/build
 export OMPI_DOWNLOAD=$OMPI_DIR/download
 export OMPI_SOURCE=$OMPI_DIR/src
 export OMPI_TOOLS_PREFIX=$OMPI_DIR/tools
@@ -117,9 +116,10 @@ git checkout 4c9f7af
 
 Build and install:
 ```
+OMPI_LABEL=nov18
+export OMPI_BUILD=$OMPI_DIR/build/$OMPI_LABEL
 mkdir $OMPI_BUILD
 cd $OMPI_BUILD
-OMPI_LABEL=nov18
 CFLAGS=-O3 CXXFLAGS=-O3 $OMPI_SOURCE/ompi/configure --enable-orterun-prefix-by-default --with-devel-headers --disable-debug --enable-static --prefix=$OMPI_INSTALLED/$OMPI_LABEL
 make
 make install
