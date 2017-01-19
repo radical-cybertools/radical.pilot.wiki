@@ -260,6 +260,18 @@ Now the right module needs to be added to the resource configuration, e.g. `http
         ],
 ```
 
+# HOWTO update orte-cffi in the agent VE on   Titan:
+
+```
+  source ~/sandbox/ve_titan
+  module swap PrgEnv-pgi PrgEnv-gnu
+  module use --append /lustre/atlas/world-shared/bip103/modules
+  module load openmpi/DEVEL-STATIC
+  export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/lustre/atlas/world-shared/bip103/ffi/pkgconfig
+  export OMPI_MCA_timer_require_monotonic=false
+  pip install --upgrade orte-cffi
+```
+
 ## TODO
 - Compare and contrast static vs dynamic linked builds
 - Construct list/table with proper install locations for the various systems
