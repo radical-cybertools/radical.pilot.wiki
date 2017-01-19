@@ -265,6 +265,8 @@ Now the right module needs to be added to the resource configuration, e.g. `http
 ```
   source ~/sandbox/ve_titan
   module swap PrgEnv-pgi PrgEnv-gnu
+  module load python
+  module load python-pip
   module use --append /lustre/atlas/world-shared/bip103/modules
   module load openmpi/DEVEL-STATIC
   export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/lustre/atlas/world-shared/bip103/ffi/pkgconfig
