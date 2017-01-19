@@ -6,6 +6,7 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
  * [[Architecture]]
  * [[Implementation Details]]
  * [[ORTE]]
+ * [[PilotData]]
 
 ### Weekly Calls
 
