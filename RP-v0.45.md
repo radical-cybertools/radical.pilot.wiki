@@ -18,18 +18,9 @@ Already merged: Analytics backporting, ORTElib (for Cray)
 
 **Scope**:
 
-RP issues: https://github.com/radical-cybertools/radical.pilot/issues?q=is%3Aissue%20milestone%3A0.45
+Issues: https://github.com/issues?&q=is%3Aissue+user%3Aradical-cybertools+milestone%3A0.45
 
-RP PRs: https://github.com/radical-cybertools/radical.pilot/pulls?&q=is%3Apr%20milestone%3A0.45
-
-RU issues: https://github.com/radical-cybertools/radical.utils/issues?q=is%3Aissue%20milestone%3A0.45
-
-RU PRs: https://github.com/radical-cybertools/radical.utils/pulls?&q=is%3Apr%20milestone%3A0.45
-
-SAGA issues: https://github.com/radical-cybertools/saga-python/issues?q=is%3Aissue%20milestone%3A0.45
-
-SAGA PRs: https://github.com/radical-cybertools/saga-python/pulls?&q=is%3Apr%20milestone%3A0.45
-
+PRs: https://github.com/pulls?&q=is%3Apr+user%3Aradical-cybertools+milestone%3A0.45
 
 **Actions**:
 
