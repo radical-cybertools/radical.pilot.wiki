@@ -1,6 +1,6 @@
 **Author:** IB
 
-This process can be applied to releases of any of the RADICAL projects, although initially it is envisaged for the core 'products' i.e. radical-pilot, radical-utils and saga-python
+This process can be applied to releases of any of the RADICAL projects, although initially it is envisaged for the core 'products' i.e. radical.pilot, radical.utils and saga-python
 
 **Initiating a new release cycle**
 
