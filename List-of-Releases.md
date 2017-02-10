@@ -1,4 +1,4 @@
 **Author**: IB
 
-* Release Plan Template
-* RP v0.45
+* [Release Plan Template](Release-Plan-Template)
+* [RP v0.45](RP v0.45)
