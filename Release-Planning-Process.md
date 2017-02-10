@@ -6,6 +6,7 @@ This process can be applied to releases of any of the RADICAL projects, although
 
 * Hold a planning meeting - IB, SJ, and relevant stakeholder developers should attend
 * The meeting will agree a scope (tickets and PRs) and timescale for the release
+* Review the tickets targetted for "Future Release" and decide if any should be included in the current release
 * A Release Plan (see template) will be created and added to the [List of Releases](List-of-Releases)
 * Date(s) agreed for follow-up release monitoring meeting
 
