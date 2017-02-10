@@ -6,7 +6,7 @@ This process can be applied to releases of any of the RADICAL projects, although
 
 * Hold a planning meeting - IB, SJ, and relevant stakeholder developers should attend
 * The meeting will agree a scope (tickets and PRs) and timescale for the release
-* A Release Plan (see template) will be created and added to the List of Releases page
+* A Release Plan (see template) will be created and added to the [List of Releases](List-of-Releases)
 * Date(s) agreed for follow-up release monitoring meeting
 
 **Release Monitoring**
@@ -20,5 +20,5 @@ This process can be applied to releases of any of the RADICAL projects, although
 
 * A release candidate (tag on devel) is defined
 * The test matrix (see [example](https://docs.google.com/spreadsheets/d/1lchfwzFsWGmTUmvvfGS0McEECFRdTdIuZ647VBZL4fw)) is circulated to the group, expected to be completed within the week leading up to the target
-* On release date IB, SJ and developers hold a meeting to review the Release Plan and agree to go ahead with the [Release-procedure], or modify the scope / release date and iterate
+* On release date IB, SJ and developers hold a meeting to review the Release Plan and agree to go ahead with the [release](Release-procedure), or modify the scope / release date and iterate
 * Keep the Release Plan document up to date
