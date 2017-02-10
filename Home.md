@@ -9,6 +9,11 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
  * [[PilotData]]
  * [[Infrastructure Notes]]
 
+### Development Meeting Minutes
+
+ * [Template](Development-Meeting-Template)
+ * [[2017-02-13]]
+
 ### Weekly Calls
 
  * [[2016-10-20]]
@@ -151,4 +156,3 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
 * [Troy](https://github.com/saga-project/troy/wiki) : Tiered Resource OverlaY
 * [SAGA-Pilot](https://github.com/saga-project/saga-pilot/wiki/)
 * [Bigjob](http://saga-project.github.com/BigJob/) : Pilot Job Framework
-
