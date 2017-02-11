@@ -118,7 +118,7 @@ Build and install:
 ```
 OMPI_LABEL=$(date '+%Y_%m_%d')
 export OMPI_BUILD=$OMPI_DIR/build/$OMPI_LABEL
-mkdir $OMPI_BUILD
+mkdir -p $OMPI_BUILD
 cd $OMPI_BUILD
 CFLAGS=-O3 CXXFLAGS=-O3 $OMPI_SOURCE/ompi/configure --enable-orterun-prefix-by-default --with-devel-headers --disable-debug --enable-static --prefix=$OMPI_INSTALLED/$OMPI_LABEL
 make
