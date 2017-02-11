@@ -116,7 +116,7 @@ git checkout 4c9f7af
 
 Build and install:
 ```
-OMPI_LABEL=nov18
+OMPI_LABEL=$(date '+%Y_%m_%d')
 export OMPI_BUILD=$OMPI_DIR/build/$OMPI_LABEL
 mkdir $OMPI_BUILD
 cd $OMPI_BUILD
