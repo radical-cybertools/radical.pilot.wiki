@@ -26,4 +26,4 @@ Please adhere to the following principles, which will make all of our lives easi
   * Review of actions from previous weekly meeting / release monitoring meeting
   * Review active issues
   * Any other business
-* Minutes are linked from the [main page of the wiki](wiki)
+* Minutes are linked from the [main page of the wiki]()
