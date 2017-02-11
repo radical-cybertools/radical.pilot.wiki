@@ -54,7 +54,7 @@ Download following files into $OMPI_DOWNLOAD:
 - autoconf-2.69.tar.gz (`wget http://ftp.nluug.nl/gnu/autoconf/autoconf-2.69.tar.gz`)
 - automake-1.13.3.tar.gz (`wget http://ftp.nluug.nl/gnu/automake/automake-1.13.3.tar.gz`)
 - libtool-2.4.2.tar.gz (`wget http://nl.mirror.babylon.network/gnu/libtool/libtool-2.4.2.tar.gz`)
-- m4-1.4.16.tar.gz (`wget https://ftp.gnu.org/gnu/m4/m4-1.4.16.tar.gz`)
+- m4-1.4.17.tar.gz (`wget https://ftp.gnu.org/gnu/m4/m4-1.4.17.tar.gz`)
 
 Create source directory:
 ```
@@ -64,8 +64,8 @@ mkdir -p $OMPI_SOURCE
 Install m4:
 ```
 cd $OMPI_SOURCE
-tar -xvzf $OMPI_DOWNLOAD/m4-1.4.16.tar.gz
-cd m4-1.4.16
+tar -xvzf $OMPI_DOWNLOAD/m4-1.4.17.tar.gz
+cd m4-1.4.17
 ./configure --prefix=$OMPI_TOOLS_PREFIX
 make
 make install
