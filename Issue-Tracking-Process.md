@@ -20,7 +20,7 @@ Please adhere to the following principles, which will make all of our lives easi
 
 **Development Meeting**
 
-* Meeting held at 10am EST / 3pm UK / 4pm CET on Mondays
+* Meeting held at 10am EST / 3pm UK / 4pm CET on Mondays in [Hangouts](http://persistenthangout.tk)
 * Meeting chaired by IB, all to attend
 * Standing agenda:
   * Review of actions from previous weekly meeting / release monitoring meeting
