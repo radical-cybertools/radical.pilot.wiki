@@ -20,7 +20,7 @@ Possible items - in "future release" milestone
 
   * [ ] **SJ** Report back on requirements for GPU support, and required timescales.
   * [ ] **MM + MT** Draft a proposal for an automated integration test suite.
-  * [ ] **IB** Create a new release milestone
+  * [x] **IB** Create a new release milestone
   * [ ] **AM + IB** Post-0.45 release, check through tickets relating to split-module and assign to new release milestone / create tickets for anything not currently covered (e.g. unit test framework setup)
   
 
