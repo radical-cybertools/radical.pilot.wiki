@@ -16,7 +16,7 @@ Already merged: Analytics backporting, ORTElib (for Cray)
 
 **Target Date**: Wed 15-Feb-2017
 
-**Actual Date**: _TBC_
+**Actual Date**: Tue 28-Feb-2017
 
 **Scope**:
 
