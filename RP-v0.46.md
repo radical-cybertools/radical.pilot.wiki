@@ -4,9 +4,9 @@
 
 **Projects included in release**: radical.pilot, radical.utils, saga-python, radical.analytics (version number?)
 
-**Summary**: A performance and reliability release, based on the new split-module branches in RP and threading changes in RU and SP.  A corresponding release of Analytics (which depends on the state model of RP) is included in scope.  Possibily GPU support (to some degree, to be defined), may be in scope
+**Summary**: A performance and reliability release, based on the new split-module branches in RP and threading/termination changes in RU and SP.  A corresponding release of Analytics (which depends on the state model of RP) is included in scope.
 
-**Target Date**: __TBC__
+**Target Date**: 28-Apr-2017
 
 **Actual Date**: __TBC__
 
