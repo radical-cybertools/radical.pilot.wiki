@@ -12,9 +12,9 @@
 
 **Scope**:
 
-Possible items - in "future release" milestone
-  - [Issues](https://github.com/issues?&q=is%3Aissue+user%3Aradical-cybertools+milestone%3A%22future+release%22)
-  - [PRs](https://github.com/pulls?&q=is%3Apr+user%3Aradical-cybertools+milestone%3A%22future+release%22)
+Issues and PRs in "0.46" milestone
+  - [Issues](https://github.com/issues?&q=is%3Aissue+user%3Aradical-cybertools+milestone%3A%220.46%22)
+  - [PRs](https://github.com/pulls?&q=is%3Apr+user%3Aradical-cybertools+milestone%3A%220.46%22)
 
 **Actions**: 
 
