@@ -2,7 +2,7 @@
 
 **Release Version Number**: v0.46
 
-**Projects included in release**: radical.pilot, radical.utils, saga-python, radical.analytics (version number?)
+**Projects included in release**: radical.pilot, radical.utils, saga-python, radical.analytics
 
 **Summary**: A performance and reliability release, based on the new split-module branches in RP and threading/termination changes in RU and SP.  A corresponding release of Analytics (which depends on the state model of RP) is included in scope.
 
