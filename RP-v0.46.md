@@ -13,8 +13,8 @@
 **Scope**:
 
 Issues and PRs in "0.46" milestone
-  - [Issues](https://github.com/issues?&q=is%3Aissue+user%3Aradical-cybertools+milestone%3A%220.46%22)
-  - [PRs](https://github.com/pulls?&q=is%3Apr+user%3Aradical-cybertools+milestone%3A%220.46%22)
+  - [Issues](https://github.com/issues?&q=is%3Aissue+user%3Aradical-cybertools+milestone%3A0.46)
+  - [PRs](https://github.com/pulls?&q=is%3Apr+user%3Aradical-cybertools+milestone%3A0.46)
 
 **Actions**: 
 
