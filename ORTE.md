@@ -274,6 +274,8 @@ Now the right module needs to be added to the resource configuration, e.g. `http
   pip install --upgrade orte-cffi
 ```
 
+**Note:** https://bitbucket.org/cffi/cffi/issues/226/setuptools-installs-cffi-and-pycparser
+
 ## TODO
 - Compare and contrast static vs dynamic linked builds
 - Construct list/table with proper install locations for the various systems
