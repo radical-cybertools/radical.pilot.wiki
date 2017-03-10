@@ -1,5 +1,5 @@
 
-**NOTE:** This page is somewhat convoluted and needs cleanup: some of the steps can probably be combined into fewer commands.
+**NOTE:** This page is somewhat convoluted and needs cleanup: some of the steps can probably be combined into fewer commands.  Specifically, we spend some time setting up the socks-5 tunnel, but don't really use it yet.  That is expected to change, and all individual tunnel setups described below are expected to get automated over the socks-tunnel.
 
 # How to deploy and use RP on LRZ's Supermuc
 
@@ -63,4 +63,114 @@ The next step is to install the radical stack.  This is complicated due to the f
 
   * create an explicit http tunnel: `ssh -NfL 1081:localhost:8888 radical`
   * `easy_install radical.pilot`
+  * confirm the install is complete:
+
+```sh
+$ radical-stack
+python            : 2.7.12
+virtualenv        : /home/hpc/pr92ge/di29suh2/ve_rp
+radical.utils     : 0.45
+saga-python       : 0.45
+radical.pilot     : 0.45.1
+```
+
+We have an installation - but easy_install will not have installed the examples correctly.  Fix this with:
+
+  * `mkdir -p ve_rp/share/radical.pilot`
+  * `cp -R ve_rp/lib/python2.7/site-packages/radical.pilot-0.45.1-py2.7.egg/share/radical.pilot/examples/ ve_rp/share/radical.pilot/`
+  * `chmod 0755 ve_rp/share/radical.pilot/examples/*.py`
+  * `cd ve_rp/share/radical.pilot/examples
+  * also (trust me on this), do: `cd ~/ve_rp; ln -s . rp_install; cd -`
+
+We now need to set up a separate tunnel for MongoDB, but need to make sure that this is also valid for the compute nodes, so we listen to all interfaces, and then use `login08` instead of `localhost` for the DB URL:
+
+  * `ssh -NfL \*:1082:localhost:27017 radical`
+  * `export RADICAL_PILOT_DBURL=mongodb://login08:1082/rp`
+  * `mkdir -p $HOME/.radical/pilot/configs`
+  * create `resource_lrz.json` in that directory, with the folllowing content (please replace your username where appropriate):
+
+```json
+{
+    "test_local": {
+        "description"                 : "local test",
+        "notes"                       : "",
+        "schemas"                     : ["fork"],
+        "fork"                        : {
+            "job_manager_endpoint"    : "fork://localhost/",
+            "filesystem_endpoint"     : "file://localhost/"
+        },
+        "lrms"                        : "FORK",
+        "agent_type"                  : "multicore",
+        "agent_scheduler"             : "CONTINUOUS",
+        "agent_spawner"               : "POPEN",
+        "agent_launch_method"         : "FORK",
+        "task_launch_method"          : "FORK",
+        "mpi_launch_method"           : "MPIEXEC",
+        "forward_tunnel_endpoint"     : "login08",
+        "pre_bootstrap_1"             : ["source /etc/profile",
+                                         "source /etc/profile.d/modules.sh",
+                                         "module load python/2.7_intel",
+                                         "module unload mpi.ibm", "module load mpi.intel"
+                                        ],
+        "valid_roots"                 : ["/home", "/gpfs/work", "/gpfs/scratch"],
+        "rp_version"                  : "installed",
+        "virtenv"                     : "/home/hpc/pr92ge/di29suh2/ve_rp/",
+        "virtenv_mode"                : "use",
+        "python_dist"                 : "default"
+    }
+}
+```
+
+We are now able to run the first example - not yet toward the compute nodes, but locally on the login node, but it will confirm that (i) the installation is viable, and (ii) the DB tunnel setup is correct and usable:
+
+```sh
+(ve_rp)di29suh2@login08:~/ve_rp/share/radical.pilot/examples> ./00_getting_started.py  lrz.test_local
+
+================================================================================
+ Getting Started (RP version 0.45.1)                                            
+================================================================================
+
+new session: [rp.session.login08.di29suh2.017235.0010]                         \
+database   : [mongodb://login08:1082/rp]                                      ok
+read config                                                                   ok
+
+--------------------------------------------------------------------------------
+submit pilots                                                                   
+
+create pilot manager                                                          ok
+create pilot description [lrz.test_local:2]                                   ok
+submit 1 pilot(s) .                                                           ok
+
+--------------------------------------------------------------------------------
+submit units                                                                    
+
+create unit manager                                                           ok
+add 1 pilot(s)                                                                ok
+create 128 unit description(s)
+        ........................................................................
+        ........................................................              ok
+submit 128 unit(s)
+        ........................................................................
+        ........................................................              ok
+
+--------------------------------------------------------------------------------
+gather results                                                                  
+
+wait for 128 unit(s)
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++             ok
+
+--------------------------------------------------------------------------------
+finalize                                                                        
+
+closing session rp.session.login08.di29suh2.017235.0010                        \
+close pilot manager                                                            \
+wait for 1 pilot(s) *                                                         ok
+                                                                              ok
+close unit manager                                                            ok
+session lifetime: 40.6s                                                       ok
+
+--------------------------------------------------------------------------------
+``` 
+
 
