@@ -1,11 +1,16 @@
+
+**NOTE:** This page is somewhat convoluted and needs cleanup: some of the steps can probably be combined into fewer commands.
+
 # How to deploy and use RP on LRZ's Supermuc
 
 We recommend to use the `devel` branches of the radical stack.
 
 Supermuc is neigh impossible to be used from a remote site at this point, and is also difficult to use from its login nodes, due to stringent firewall restrictions and complex system setups:
 
-  * outgoing connections are filtered by *target port numbers* and are generally not allowed.
-  * outgoging ssh connections are only allowed to pre-registered IP addresses, and only from `login07` and `login08` login nodes.  
+  * `gsissh` connections are only allowed to `gridmuc.lrz.de`, and the connection gets placed on a random (?) login node;
+  * outgoing connections are filtered by *target port numbers* and are generally not allowed;
+  * outgoging ssh connections are only allowed to pre-registered IP addresses, and only from the `login08` login node;
+  * `LDL_PRELOAD` is not allowed, which makes it difficult to use `pip` over a socks-5 tunnel;
   * job submission is only allowed from from certain login nodes, as listed below:
 
 | Login Node      | Compute Nodes         |
@@ -15,5 +20,47 @@ Supermuc is neigh impossible to be used from a remote site at this point, and is
 | `login2[123]`   | phase 2 Haswell nodes |
 
 
+This setup makes it (a) difficult to deploy RP, as one currently needs to manually setup a reverse ssh tunnel for `pip install` to properly work, and (b) difficult to run RP, as the submission host is different from the host used to tunnel to the external MongoDB.  We discuss below how to address those two issues.
 
+## Installing RP
+
+the above instructions assume, for simplicity, the following entries in `~/.ssh/config` on supermuc:
+
+```sh
+host 144.76.72.175 radical
+  user      = merzky
+  hostname  = 144.76.72.175
+
+host gh
+    user git
+    hostname github.com
+    port 22
+    proxycommand socat - PROXY:localhost:%h:%p,proxyport=8888
+
+host localhost
+    user git
+```
+
+We also expect public-key authentication to be configured for the connection from supermuc to our tusted host (`radical`).
+
+  * `grid-proxy-info`: make sure you have a valid X509 
+  * get onto supermuc: `gsissh gridmuc.lrz.de`.  You end up on some login node
+  * if not landed on `login08`, hop to a login node which allows outgoing ssh tunnels: `ssh login08` 
+  * use ssh to create a SOCKS-5 tunnel to a trusted (ie. registered, no other vetting needed) remote host: ssh -NfD 1080 radical
+  * from that trusted source, fetch a copy of virtualenv (`curl` could be used - but the source is behind `fastly`, and that does not play well with socks-5 proxies): `scp radical:virtualenv-1.9.tar.gz .`
+  * unpack: `tar zxvf virtualenv-1.9.tar.gz`
+  * load the python module: `module load python/2.7_intel`
+  * make sure the python module actually works: `export LD_LIBRARY_PATH=/lrz/sys/tools/python/intelpython27/lib/`
+  * create a virtualenv: `python virtualenv-1.9/virtualenv.py ve_rp`
+  * activate the VE: `source ve_rp/bin/activate`
+
+At this point we have:
+  * a socks5 tunnel
+  * a working Python 
+  * a basic virtualenv (activated)
+
+The next step is to install the radical stack.  This is complicated due to the fact that `pip` does not really function well over ssh tunnels nor SOCKS-5 proxies.  The usual ways to get pip working in this context (use `LD_PRELOAD` to apply a tcp socks wrapper on `connect` calls) is forbidden on Supermuc.  We thus use `easy_install` to install the stack, but will have to fix the installation manually thereafter: easy_install handels tunnels, but is otherwise somewhat buggy:
+
+  * create an explicit http tunnel: `ssh -NfL 1081:localhost:8888 radical`
+  * `easy_install radical.pilot`
 
