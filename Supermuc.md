@@ -1,7 +1,9 @@
 
+# How to deploy and use RP on LRZ's Supermuc
+
 **NOTE:** This page is somewhat convoluted and needs cleanup: some of the steps can probably be combined into fewer commands.  Specifically, we spend some time setting up the socks-5 tunnel, but don't really use it yet.  That is expected to change, and all individual tunnel setups described below are expected to get automated over the socks-tunnel.
 
-Remaining TODO items:
+### Remaining TODO items:
 
   * hotfix release for `saga-python` to fix loadleveler handling of `CANDIDATE_HOSTS`
   * deploy ORTE
@@ -9,9 +11,8 @@ Remaining TODO items:
   * automate deployment, including tunnel creation
   * use Supermuc as remote resource
 
-# How to deploy and use RP on LRZ's Supermuc
 
-We recommend to use the `devel` branches of the radical stack.
+## Supermuc Challenges
 
 Supermuc is neigh impossible to be used from a remote site at this point, and is also difficult to use from its login nodes, due to stringent firewall restrictions and complex system setups:
 
@@ -28,32 +29,24 @@ Supermuc is neigh impossible to be used from a remote site at this point, and is
 | `login2[123]`   | phase 2 Haswell nodes |
 
 
-This setup makes it (a) difficult to deploy RP, as one currently needs to manually setup a reverse ssh tunnel for `pip install` to properly work, and (b) difficult to run RP, as the submission host is different from the host used to tunnel to the external MongoDB.  We discuss below how to address those two issues.
+This setup makes it (a) difficult to deploy RP, as one currently needs to manually setup several ssh tunnels RP to deploy and function properly, and (b) difficult to run RP, as the submission host is different from the host used to tunnel to the external MongoDB.  We discuss below how to address those two issues.
 
 ## Installing RP
 
-the above instructions assume, for simplicity, the following entries in `~/.ssh/config` on supermuc:
+We recommend to use the release versions of the radical stack.
+The following instructions assume, for simplicity, the following entries in `~/.ssh/config` on supermuc -- please adapt to your own endpoint.
 
 ```sh
 host 144.76.72.175 radical
   user      = merzky
   hostname  = 144.76.72.175
-
-host gh
-    user git
-    hostname github.com
-    port 22
-    proxycommand socat - PROXY:localhost:%h:%p,proxyport=8888
-
-host localhost
-    user git
 ```
 
-We also expect public-key authentication to be configured for the connection from supermuc to our tusted host (`radical`).
+The host `radical` is, in this case, used for both installation tunneling and MongoDB hosting. We expect public-key authentication to be configured for the connection from supermuc to that trusted host.
 
   * `grid-proxy-info`: make sure you have a valid X509 
   * get onto supermuc: `gsissh gridmuc.lrz.de`.  You end up on some login node
-  * if not landed on `login08`, hop to a login node which allows outgoing ssh tunnels: `ssh login08` 
+  * if not landed on `login08`, hop to that login node which allows outgoing ssh tunnels: `ssh login08` 
   * use ssh to create a SOCKS-5 tunnel to a trusted (ie. registered, no other vetting needed) remote host: ssh -NfD 1080 radical
   * from that trusted source, fetch a copy of virtualenv (`curl` could be used - but the source is behind `fastly`, and that does not play well with socks-5 proxies): `scp radical:virtualenv-1.9.tar.gz .`
   * unpack: `tar zxvf virtualenv-1.9.tar.gz`
@@ -63,7 +56,7 @@ We also expect public-key authentication to be configured for the connection fro
   * activate the VE: `source ve_rp/bin/activate`
 
 At this point we have:
-  * a socks5 tunnel
+  * a socks-5 tunnel
   * a working Python 
   * a basic virtualenv (activated)
 
@@ -82,6 +75,18 @@ saga-python       : 0.45
 radical.pilot     : 0.45.1
 ```
 
+### Fix SAGA-Python
+
+The current release of `radical.saga` misses a feature to support `radical.pilot` on loadleveler.  Apply this fix to get `radical.saga` to work correctly on supermuc: in line 134 of `~/ve_rp/lib/python2.7/site-packages/saga_python-0.45-py2.7.egg/saga/adaptors/loadl/loadljob.py` apply:
+
+```py
+                          saga.job.PROCESSES_PER_HOST,
++                         saga.job.CANDIDATE_HOSTS,
+                          saga.job.TOTAL_CPU_COUNT],
+```
+
+### Fix Installation
+
 We have an installation - but easy_install will not have installed the examples correctly.  Fix this with:
 
   * `mkdir -p ve_rp/share/radical.pilot`
@@ -89,6 +94,9 @@ We have an installation - but easy_install will not have installed the examples 
   * `chmod 0755 ve_rp/share/radical.pilot/examples/*.py`
   * `cd ve_rp/share/radical.pilot/examples
   * also (trust me on this), do: `cd ~/ve_rp; ln -s . rp_install; cd -`
+
+
+### Setup database tunnel and environment
 
 We now need to set up a separate tunnel for MongoDB, but need to make sure that this is also valid for the compute nodes, so we listen to all interfaces, and then use `login08` instead of `localhost` for the DB URL:
 
@@ -248,9 +256,6 @@ For `~/.radical/pilot/configs/resource_lrz.json`:
     }
 ```
 
-**TODO:** describe fix for `jd.CANDIDATE_HOSTS`
-
-
 With that setup, we also have working submission to compute nodes:
 
 ```
@@ -302,3 +307,4 @@ session lifetime: 76.3s                                                       ok
 
 --------------------------------------------------------------------------------
 ```
+
