@@ -110,6 +110,7 @@ We now need to set up a separate tunnel for MongoDB, but need to make sure that 
         "pre_bootstrap_1"             : ["source /etc/profile",
                                          "source /etc/profile.d/modules.sh",
                                          "module load python/2.7_intel",
+                                         "export LD_LIBRARY_PATH=/lrz/sys/tools/python/intelpython27/lib/",
                                          "module unload mpi.ibm", "module load mpi.intel"
                                         ],
         "valid_roots"                 : ["/home", "/gpfs/work", "/gpfs/scratch"],
@@ -121,9 +122,20 @@ We now need to set up a separate tunnel for MongoDB, but need to make sure that 
 }
 ```
 
+For the examples to work out of the box, add this section to `./config.json`:
+
+```json
+        "lrz.test_local" : {
+            "project"  : null,
+            "queue"    : null,
+            "schema"   : null,
+            "cores"    : 2
+        },
+```
+
 We are now able to run the first example - not yet toward the compute nodes, but locally on the login node, but it will confirm that (i) the installation is viable, and (ii) the DB tunnel setup is correct and usable:
 
-```sh
+```
 (ve_rp)di29suh2@login08:~/ve_rp/share/radical.pilot/examples> ./00_getting_started.py  lrz.test_local
 
 ================================================================================
@@ -168,9 +180,111 @@ close pilot manager                                                            \
 wait for 1 pilot(s) *                                                         ok
                                                                               ok
 close unit manager                                                            ok
-session lifetime: 40.6s                                                       ok
+session lifetime: 40.6s                                                       #ok
 
 --------------------------------------------------------------------------------
 ``` 
 
+## Using Compute Nodes
 
+We can now go the next step and run toward the SM compute nodes.  For that we add another set of config sections to `./config.json` (for the examples to work), and to `~/.radical/pilot/configs/resource_lrz.json` (for the  supermuc configuration):
+
+For `./config.json`:
+```json
+        "lrz.local" : {
+            "project"  : null,
+            "queue"    : null,
+            "schema"   : null,
+            "cores"    : 32
+        },
+```
+
+For `~/.radical/pilot/configs/resource_lrz.json`:
+
+```json
+    "local": {
+        "description"                 : "use SM compute nodes",
+        "notes"                       : "", 
+        "schemas"                     : ["ssh"],
+        "ssh"                         :
+        {
+            "job_manager_endpoint"    : "loadl+ssh://login01/?energy_policy_tag=radical_pilot&island_count=1&node_usage=not_shared&network_mpi=sn_all,not_shared,us",
+            "filesystem_endpoint"     : "file://localhost/"
+        },
+        "default_queue"               : "test",
+        "lrms"                        : "LOADLEVELER",
+        "agent_type"                  : "multicore",
+        "agent_scheduler"             : "CONTINUOUS",
+        "agent_spawner"               : "POPEN",
+        "agent_launch_method"         : "MPIEXEC",
+        "task_launch_method"          : "MPIEXEC",
+        "mpi_launch_method"           : "MPIEXEC",
+        "forward_tunnel_endpoint"     : "login08",
+        "pre_bootstrap_1"             : ["source /etc/profile",
+                                         "source /etc/profile.d/modules.sh",
+                                         "module load python/2.7_intel",
+                                         "export LD_LIBRARY_PATH=/lrz/sys/tools/python/intelpython27/lib/",
+                                         "module unload mpi.ibm", "module load mpi.intel"
+                                        ],
+        "valid_roots"                 : ["/home", "/gpfs/work", "/gpfs/scratch"],
+        "rp_version"                  : "installed",
+        "virtenv"                     : "/home/hpc/pr92ge/di29suh2/ve_rp/",
+        "virtenv_mode"                : "use",
+        "python_dist"                 : "default"
+    }
+```
+
+**TODO:** describe fix for `jd.CANDIDATE_HOSTS`
+
+
+With that setup, we also have working submission to compute nodes:
+
+```
+(ve_rp)di29suh2@login08:~/ve_rp/share/radical.pilot/examples> ./00_getting_started.py  lrz.local
+
+================================================================================
+ Getting Started (RP version 0.45.1)                                            
+================================================================================
+
+new session: [rp.session.login08.di29suh2.017235.0014]                         \
+database   : [mongodb://login08:1082/rp]                                      ok
+read config                                                                   ok
+
+--------------------------------------------------------------------------------
+submit pilots                                                                   
+
+create pilot manager                                                          ok
+create pilot description [lrz.local:32]                                       ok
+submit 1 pilot(s) .                                                           ok
+
+--------------------------------------------------------------------------------
+submit units                                                                    
+
+create unit manager                                                           ok
+add 1 pilot(s)                                                                ok
+create 128 unit description(s)
+        ........................................................................
+        ........................................................              ok
+submit 128 unit(s)
+        ........................................................................
+        ........................................................              ok
+
+--------------------------------------------------------------------------------
+gather results                                                                  
+
+wait for 128 unit(s)
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++             ok
+
+--------------------------------------------------------------------------------
+finalize                                                                        
+
+closing session rp.session.login08.di29suh2.017235.0014                        \
+close pilot manager                                                            \
+wait for 1 pilot(s) *                                                         ok
+                                                                              ok
+close unit manager                                                            ok
+session lifetime: 76.3s                                                       ok
+
+--------------------------------------------------------------------------------
+```
