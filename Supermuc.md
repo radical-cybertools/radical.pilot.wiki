@@ -1,6 +1,14 @@
 
 **NOTE:** This page is somewhat convoluted and needs cleanup: some of the steps can probably be combined into fewer commands.  Specifically, we spend some time setting up the socks-5 tunnel, but don't really use it yet.  That is expected to change, and all individual tunnel setups described below are expected to get automated over the socks-tunnel.
 
+Remaining TODO items:
+
+  * hotfix release for `saga-python` to fix loadleveler handling of `CANDIDATE_HOSTS`
+  * deploy ORTE
+  * use SSH for non-MPI units (ssh key setup?)
+  * automate deployment, including tunnel creation
+  * use Supermuc as remote resource
+
 # How to deploy and use RP on LRZ's Supermuc
 
 We recommend to use the `devel` branches of the radical stack.
@@ -86,8 +94,14 @@ We now need to set up a separate tunnel for MongoDB, but need to make sure that 
 
   * `ssh -NfL \*:1082:localhost:27017 radical`
   * `export RADICAL_PILOT_DBURL=mongodb://login08:1082/rp`
+
+With this setup, we are ready to run the first example code, at this point only targeting the login node.
+
+
+## Test RP on the login node
+
   * `mkdir -p $HOME/.radical/pilot/configs`
-  * create `resource_lrz.json` in that directory, with the folllowing content (please replace your username where appropriate):
+  * create `resource_lrz.json` in that directory, with the following content (please replace your username where appropriate):
 
 ```json
 {
