@@ -23,6 +23,7 @@ Issues and PRs in "0.46" milestone
   * [x] **IB** Create a new release milestone
   * [x] **AM + IB** Post-0.45 release, check through tickets relating to split-module and assign to new release milestone / create tickets for anything not currently covered (e.g. unit test framework setup)
   * [ ] **IB** Check with MTH if he is working to any urgent timescales that need fixes on devel
+  * [ ] **IB** Check with VB if there is an urgent use-case that would demand including feature/partitions in this release.
   
 **Notes from 22-Feb-2017**:
  - The current split-module branch will become the new devel (and eventual release)
@@ -35,4 +36,4 @@ Issues and PRs in "0.46" milestone
  - Discussed [#1190](https://github.com/radical-cybertools/radical.pilot/issues/1190) (pre/post-exec not working as designed with ORTE).  Will attempt to run the pre-exec, then forward the entire resulting environment to spawned tasks.  Workarounds (wrapping CU executable in a shell script which includes the 'pre-exec') exist, but should be resolved in 0.46
  - AM has been working on feature/managed_process, aim to merge after another week's work.
  - A significant number of other issues exist, but none are currently top priority.
- - Aim for another release review meeting in ~2 weeks.
+ - Aim for another release review meeting in ~2 weeks, to see if anything needs to drop out of scope (e.g. feature/partitions).
