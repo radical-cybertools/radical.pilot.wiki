@@ -14,4 +14,7 @@
 
 **Actions**: 
 
+  * [ ] **AT** Create issues and/or PRs for everything that should go in the release
+  * [ ] **AT** Categorise all open issues and PRs into a milestone 
+
 **Notes**: 
