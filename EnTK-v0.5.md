@@ -2,7 +2,7 @@
 
 **Release Version Number**: v0.5
 
-**Projects included in release**: radical.repex
+**Projects included in release**: radical.ensemblemd
 
 **Summary**: Major refactoring based on new_arch and functionality to support RepEx
 
