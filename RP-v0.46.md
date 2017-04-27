@@ -6,7 +6,7 @@
 
 **Summary**: A performance and reliability release, based on the new split-module branches in RP and threading/termination changes in RU and SP.  A corresponding release of Analytics (which depends on the state model of RP) is included in scope.
 
-**Target Date**: 28-Apr-2017
+**Target Date**: 12-May-2017 for RP,RU,SP then 26-May-2017 for RA (originally 28-Apr-2017)
 
 **Actual Date**: __TBC__
 
@@ -37,3 +37,7 @@ Issues and PRs in "0.46" milestone
  - AM has been working on feature/managed_process, aim to merge after another week's work.
  - A significant number of other issues exist, but none are currently top priority.
  - Aim for another release review meeting in ~2 weeks, to see if anything needs to drop out of scope (e.g. feature/partitions).
+
+**Notes from 27-Apr-2017**:
+ - Delayed release by 2 weeks, dropped radical.analytics from scope - will work on RA tickets and release after main RP/RS/RU release
+ - Some small changes to scope.
