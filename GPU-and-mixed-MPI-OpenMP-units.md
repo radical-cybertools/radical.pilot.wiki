@@ -1,3 +1,5 @@
+## Proposal
+
 Supporting units which require GPUs or a mix of MPI and OpenMP turns out to put similar requirements on the agent scheduler and unit launch methods.  Specifically, the scheduler needs to allocate resources on which no processes are spawned, and the launch method needs to spawn processes on a subset of allocated resources, but at the same time needs to span nodes.
 
 The current compute unit description has insufficient attributes to specify the respective required layout.  This RFC proposes a change to the compute unit description to remedy that.
@@ -14,7 +16,7 @@ The proposal results in the following CU description:
   }
 ```
 
-### Discussion
+## Discussion
 
 #### no Cores, GPUs
 
