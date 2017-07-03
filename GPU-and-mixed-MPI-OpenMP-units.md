@@ -33,12 +33,12 @@ The main objective is to not reason in the notion of node, core and cpu configur
 which can also be used in simply expressions like
 
 ```
-  {
+{
     'cpu_processes'           : '12',
     'threads_pre_cpu_process' : `$CPN / 3,
     'mpi'                     : False,
     'open_mp'                 : True
-  }
+}
 ```
 
 This CU would run 12 processes, and each process would get 1/3rd of a node to fill with threads.  *Independent from the node layout*, this will result in 4 nodes, and `OMP_NUM_THREADS` set to the correct value (4 on a 12-core-node, 8 on a 24-core-node, 10 on a 32-core-node - 2 cores are wasted here).
@@ -48,3 +48,17 @@ This CU would run 12 processes, and each process would get 1/3rd of a node to fi
 *"There are three hard problems in CS: naming things, and off-by-one-errors."*
 
 `cpu_processes` etc are unwieldy - we allow for `processes` and `threads_pre_process` as alias (for `cpu` only).
+
+#### Backward Compatibility
+
+We interpret the current `cores` as `cpu_processes`, and use the  following default:
+
+```
+{
+  'open_mp'                 : False,
+  'gpu_processes'           : 0,
+  'threads_pre_cpu_process' : 1,
+  'threads_pre_gpu_process' : 1
+}
+```
+
