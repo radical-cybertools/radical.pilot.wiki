@@ -62,3 +62,7 @@ We interpret the current `cores` as `cpu_processes`, and use the  following defa
 }
 ```
 
+#### Implementation constrains
+
+We will not be able to support all layout options with all launch method / executor / scheduler configurations -- but that is actually not different from what we have now.
+
