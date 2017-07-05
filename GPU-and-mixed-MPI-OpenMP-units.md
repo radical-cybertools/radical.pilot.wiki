@@ -19,11 +19,12 @@ The proposal results in the following CU description:
 #### Alternative (AM):
 ```
   {
-    'cpu_processes'           : '6:3',   # 6 processes with  3 OpenMP threads each
-    'gpu_processes'           : '2:128', # 2 processes with 28 CUDA   threads each 
-    'mpi'                     : True,
-    'open_mp'                 : True,
-    'cuda'                    : True
+    'cpu_processes'           : '6:3',    # 6 MPI processes with  3 OpenMP threads each
+    'gpu_processes'           : '2:128',  # 2 MPI processes with 28 CUDA   threads each 
+    'cpu_process_type'        : 'MPI',    # MPI    | OS (default)
+    'cpu_thread_type'         : 'OpenMP', # OpenMP | OS (default)
+    'gpu_process_type'        : 'OS'      # CUDA   | OS (default)
+    'gpu_thread_type'         : 'OS'      # OpenCL | OS (default)
   }
 ```
 
