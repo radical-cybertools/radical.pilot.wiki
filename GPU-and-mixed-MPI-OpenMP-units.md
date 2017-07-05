@@ -9,12 +9,24 @@ The proposal results in the following CU description:
 ```
   {
     'cpu_processes'           : 6,
-    'threads_pre_cpu_process' : 3,
+    'threads_per_cpu_process' : 3,
     'gpu_processes'           : 2,
     'mpi'                     : True,
     'open_mp'                 : True
   }
 ```
+
+#### Alternative (AM):
+```
+  {
+    'cpu_processes'           : '6:3',   # 6 processes with  3 OpenMP threads each
+    'gpu_processes'           : '2:128', # 2 processes with 28 CUDA   threads each 
+    'mpi'                     : True,
+    'open_mp'                 : True,
+    'cuda'                    : True
+  }
+```
+
 
 ## Discussion
 
