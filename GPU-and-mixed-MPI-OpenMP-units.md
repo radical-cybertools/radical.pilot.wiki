@@ -27,7 +27,7 @@ The proposal results in the following CU description (Option 1):
     'gpu_processes'           : '2:128',  # 2 MPI processes with 28 CUDA   threads each 
     'cpu_process_type'        : 'MPI',    # MPI    | OS (default)
     'cpu_thread_type'         : 'OpenMP', # OpenMP | OS (default)
-    'gpu_process_type'        : 'OS'      # CUDA   | OS (default)
+    'gpu_process_type'        : 'OS',     # CUDA   | OS (default)
     'gpu_thread_type'         : 'OS'      # OpenCL | OS (default)
   }
 ```
