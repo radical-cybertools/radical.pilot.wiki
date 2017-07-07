@@ -8,7 +8,7 @@ Supporting units which require GPUs or a mix of MPI and OpenMP turns out to put 
 
 The current compute unit description has insufficient attributes to specify the respective required layout.  This RFC proposes a change to the compute unit description to remedy that.
 
-The proposal results in the following CU description:
+The proposal results in the following CU description (Option 1):
 
 ```
   {
@@ -20,7 +20,7 @@ The proposal results in the following CU description:
   }
 ```
 
-#### Alternative (AM):
+#### Alternative (AM)  (Option 2):
 ```
   {
     'cpu_processes'           : '6:3',    # 6 MPI processes with  3 OpenMP threads each
@@ -32,8 +32,21 @@ The proposal results in the following CU description:
   }
 ```
 
+#### Alternative (MT)  (Option 3):
+```
+  {
+    'cpu_processes'           : '6',      # 6  MPI processes
+    'cpu_threads'             : '3',      # 3  OpenMP threads for each process
+    'gpu_processes'           : '2',      # 2  MPI processes
+    'gpu_threads'             : '128',    # 28 CUDA threads for each process 
+    'cpu_process_type'        : 'MPI',    # MPI    | OS (default)
+    'cpu_thread_type'         : 'OpenMP', # OpenMP | OS (default)
+    'gpu_process_type'        : 'OS'      # CUDA   | OS (default)
+    'gpu_thread_type'         : 'OS'      # OpenCL | OS (default)
+  }
+```
 
-## Discussion
+## Discussion (Option 1?)
 
 #### no Cores, GPUs
 
