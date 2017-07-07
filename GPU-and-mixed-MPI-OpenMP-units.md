@@ -1,3 +1,7 @@
+
+ * see also https://github.com/radical-cybertools/radical.pilot/issues/1365
+
+
 ## Proposal
 
 Supporting units which require GPUs or a mix of MPI and OpenMP turns out to put similar requirements on the agent scheduler and unit launch methods.  Specifically, the scheduler needs to allocate resources on which no processes are spawned, and the launch method needs to spawn processes on a subset of allocated resources, but at the same time needs to span nodes.
