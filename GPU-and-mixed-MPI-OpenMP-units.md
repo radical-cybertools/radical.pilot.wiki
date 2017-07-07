@@ -65,7 +65,7 @@ which can also be used in simply expressions like
 ```
 {
     'cpu_processes'           : '12',
-    'threads_pre_cpu_process' : `$CPN / 3,
+    'threads_pre_cpu_process' : '$CPN / 3',
     'mpi'                     : False,
     'open_mp'                 : True
 }
