@@ -77,7 +77,7 @@ This CU would run 12 processes, and each process would get 1/3rd of a node to fi
 
 *"There are three hard problems in CS: naming things, and off-by-one-errors."*
 
-`cpu_processes` etc are unwieldy - we allow for `processes` and `threads_pre_process` as alias (for `cpu` only).
+`cpu_processes` etc are unwieldy - we allow for `processes` and `threads_per_process` as alias (for `cpu` only).
 
 #### Backward Compatibility
 
