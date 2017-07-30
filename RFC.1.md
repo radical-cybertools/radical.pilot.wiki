@@ -1,6 +1,6 @@
+# GPU and mixed MPI OpenMP units
 
  * see also https://github.com/radical-cybertools/radical.pilot/issues/1365
-
 
 ## Proposal
 
