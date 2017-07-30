@@ -1,2 +1,2 @@
 
- * [[GPU and mixed MPI/OpenMP units]]
+ * RFC.1: [[GPU and mixed MPI/OpenMP units]]
