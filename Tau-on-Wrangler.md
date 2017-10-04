@@ -23,4 +23,4 @@ ibrun -np 8 tau_python <MPI_python_script>
 
 It will output a profile file per process
 
-FOr more information about its usage please refer to [Tau's documentation](https://www.cs.uoregon.edu/research/tau/docs.php)
+For more information about its usage please refer to [Tau's documentation](https://www.cs.uoregon.edu/research/tau/docs.php)
