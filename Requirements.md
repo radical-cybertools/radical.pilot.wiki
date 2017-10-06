@@ -1,6 +1,1 @@
-# Runtime Behavior
-* Reliability:
-* Traceability:
-
-## Components
-Functional and non-functional requirements for each component of RP, as specified in the [architecture document]().
+https://docs.google.com/document/d/11b_SQyHUMvDhQgwR-QAktYM6NH8nE814oQ2b4o1eNR0/
