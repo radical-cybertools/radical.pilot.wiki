@@ -2,7 +2,8 @@ We use [PEP.8](https://www.python.org/dev/peps/pep-0008/) as base of our coding 
 
  * allow visual code alignment of code;
  * prefer `'` over `"` ( but use `"` when that avoids escapes);
- * allow short names for loop variables;
+ * prefer `%`-based string expansion over `string.format`;
+ * allow short names for loop variables.
 
 In all other aspects we expect relatively strict PEP.8 compliance.
 
