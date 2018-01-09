@@ -16,7 +16,7 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
 
 ### Development Meeting Minutes
 
- * [Template](Development-Meeting-Template)
+ * [[2018-01-09]]
  * [[2017-12-19]]
  * [[2017-12-12]]
  * [[2017-12-05]]
@@ -54,9 +54,6 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
  * [[2017-02-27]]
  * [[2017-02-20]]
  * [[2017-02-13]]
-
-### Weekly Calls
-
  * [[2016-10-20]]
  * [[2016-10-13]]
  * [[2016-10-06]]
@@ -177,6 +174,7 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
  * [[2013-10-22]]
  * [[2013-10-15]]
  * [[2013-10-08]]
+ * [Template](Development-Meeting-Template)
 
 ### Performance Calls
 
