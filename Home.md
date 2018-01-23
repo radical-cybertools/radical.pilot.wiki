@@ -2,6 +2,7 @@
 RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basic architecture is: a client side python library and a remote pilot agent communicate over a central database instance, which is used as mediator of state information.  All resource interactions of the implementation are based on [RADICAL-SAGA](https://github.com/saga-project/saga-python/wiki).
 
  * [[Mission Statement]]
+ * Meeting Notes: [[RCT calls]] -- [[RCT classes]] -- [[Other meetings]]
  * [[Requirements]]
  * [[Roadmap and Milestones]]
  * [[Architecture]]
