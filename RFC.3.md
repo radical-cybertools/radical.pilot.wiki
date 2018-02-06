@@ -2,7 +2,7 @@
 
 We use configuration options in different places in the stack, in the form of configuration files and env variables.  Alas, different conventions hold on different layers.  Specifically, the RS layer configuration is very different from the RP layer.  As the RS config layer turns out to be insufficient, I propose to use the opportunity to converge to a common configuration handling across the stack.
 
-Proposal (from [here](https://github.com/radical-cybertools/radical.utils/blob/feature/json_config_reader/src/radical/utils/config.py#L7):
+Proposal from [here](https://github.com/radical-cybertools/radical.utils/blob/feature/json_config_reader/src/radical/utils/config.py#L7):
 
 ```
 
