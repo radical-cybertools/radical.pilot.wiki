@@ -1,5 +1,5 @@
 
-RADICAL-Pilot uses **git-flow** as branching model (see [[1](http://nvie.com/posts/a-successful-git-branching-model/)]), with some simplifications.  We follow http://semver.org/ for version numbering.
+RADICAL-Pilot uses **[git-flow](http://nvie.com/posts/a-successful-git-branching-model/)** as branching model, with some simplifications.  We follow **[semantic version numbering](http://semver.org/)**.
 
 * release candidates and releases are tagged in the `master` branch (we do not use dedicated release branches at this point).
 * a release is prepared by 
