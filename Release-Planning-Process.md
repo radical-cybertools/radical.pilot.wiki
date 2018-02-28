@@ -1,4 +1,3 @@
-**Author:** IB
 
 This process can be applied to releases of any of the RADICAL projects, although initially it is envisaged for the core 'products' i.e. radical.pilot, radical.utils and saga-python
 
@@ -23,3 +22,4 @@ This process can be applied to releases of any of the RADICAL projects, although
 * The test matrix (see [example](https://docs.google.com/spreadsheets/d/1lchfwzFsWGmTUmvvfGS0McEECFRdTdIuZ647VBZL4fw)) is circulated to the group, expected to be completed within the week leading up to the target
 * On release date IB, SJ and developers hold a meeting to review the Release Plan and agree to go ahead with the [release](Release-procedure), or modify the scope / release date and iterate
 * Keep the Release Plan document up to date
+
