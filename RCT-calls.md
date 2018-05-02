@@ -1,7 +1,7 @@
 
 ### Development Meeting Minutes
 
- * [Template](Development-Meeting-Template)
+ * [[2018-05-02]]
  * [[2018-04-18]]
  * [[2018-02-21]]
  * [[2018-02-07]]
@@ -164,5 +164,6 @@
  * [[2013-10-22]]
  * [[2013-10-15]]
  * [[2013-10-08]]
+ * [Template](Development-Meeting-Template)
 
 
