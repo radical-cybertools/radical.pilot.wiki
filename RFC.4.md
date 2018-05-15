@@ -1,0 +1,5 @@
+### Abstract
+
+RP currently starts exactly one pilot agent instance per pilot job.  There is no conceptual reason for this (a pilot could in principle host any number of agents concurrently or sequentially), this is just an implementation choice which was made for generality and simplicity.  This implementation choice though is now limiting for some use cases which (a) need to run different types of workload on the same resource with defined concurrency (co-scheduling pilot jobs would also solve this, but is not widely available), or (b) have workload requirements which vary over the lifetime of a pilot.  Additionally (c), this design also impacts scalability due to the impacts on the pilot agent size.
+
+This RFC aims to propose a generalization of this design, by introducing pilot partitions which are dynamic subdivisions of a pilot agent, and which host a pilot agent.  Multiple partitions can be created on the same pilot job, and partitions can further be created and destroyed on demand - their lifetime is thus bound, but otherwise independent from the pilot job lifetime.
