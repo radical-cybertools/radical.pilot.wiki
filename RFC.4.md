@@ -44,7 +44,7 @@ Below is an proposal on how partitions are created and managed on the API level:
 
           pd = rp.ComputePilotDescription()
           pd.resource = "local.localhost"
-          pd.parts    = [d1, pd2]
+          pd.parts    = [pd1, pd2]
           pd.runtime  = 60
 
           pm    = rp.PilotManager()
