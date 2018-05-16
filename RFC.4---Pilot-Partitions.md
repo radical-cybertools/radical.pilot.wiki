@@ -29,4 +29,45 @@ The partition states are as follows:
   * `ACTIVE`: the partition is alive, the agent can execute units
   * `DONE | FAILED | CANCELED`:  final states
 
+Below is an proposal on how partitions are created and managed on the API level:
 
+```
+          pd1 = rp.ComputePartitionDescription()
+          pd1.cores   = 16
+          pd1,gpus    =  4
+          pd1.config  = ['orte', 'cray']
+
+          pd2 = rp.ComputePartitionDescription()
+          pd2.cores   = 8
+          pd2,gpus    = 2
+          pd2.config  = ['aprun']
+
+          pd = rp.ComputePilotDescription()
+          pd.resource = "local.localhost"
+          pd.parts    = [d1, pd2]
+          pd.runtime  = 60
+
+          pm    = rp.PilotManager()
+          pilot = pm.submit_pilots(pd)
+          parts = pilot.partitions
+
+          for p in parts:
+              print '%10s [%3d : %3d]: %s' % (p.uid, p.cores, p.gpus, p.state)
+
+          pilot.reconfig(stop=parts[0].uid)
+          pilot.reconfig(start=[pd2, pd2]) 
+
+        # all = [p.uid for p in parts]
+        # pilot.reconfig(stop=rp.ALL, start=[pd2, pd2])            # WARNING
+        # pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2])       # OK
+        # pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2, pd2])  # ERROR
+```
+
+
+### Implementation
+
+We do have a communication channel in place which can communicate commands from the PMGR to the pilot agent.  That channel can also be used to communication partition management commands.
+
+An additional layer is needed between `bootstrap_1` (first level in Python) and `bootstrap_2` (the process which owns `agent_0`).  That layer will receive and enact the respective partition management commands.
+
+The agent's `RM` layer will need an additional method which can subdivide a pilot job's resource set into partitions, according to some partition description as part of the above requests.  Since the RM proper is owned by the agent which does not exist at that point, that functionality will have to be exposed as static method.  It can borrow large code parts from the `RM`'s `initialize()` method - but that `initialize()` method in turn will have to be adapted to pick up partition configurations instead of pilot job configurations.
