@@ -34,12 +34,12 @@ Below is an proposal on how partitions are created and managed on the API level:
 ```
           pd1 = rp.ComputePartitionDescription()
           pd1.cores   = 16
-          pd1,gpus    =  4
+          pd1.gpus    =  4
           pd1.config  = ['orte', 'cray']
 
           pd2 = rp.ComputePartitionDescription()
           pd2.cores   = 8
-          pd2,gpus    = 2
+          pd2.gpus    = 2
           pd2.config  = ['aprun']
 
           pd = rp.ComputePilotDescription()
