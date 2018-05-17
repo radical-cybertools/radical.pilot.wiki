@@ -29,13 +29,24 @@ The partition states are as follows:
   * `ACTIVE`: the partition is alive, the agent can execute units
   * `DONE | FAILED | CANCELED`:  final states
 
+#### Agent Requirements
+
+RP users struggle to remember to add agent resource requirements to pilot job requests.  Calculating partition sizes will only aggravate that problem.  The addition of partitions will thus presents and opportunity, but also a need, to reconsider that scheme.  The obvious alternative is to automatically add the agent requirements to partition requests.  A corollary of this approach is that the initial pilot job size is determined by RP, based on initial partition specification and their respective pilot configurations.
+
+Consider though the following case: a pilot with two 30-node partitions are submitted to a Cray and becomes `ACTIVE`.  On a Cray, each agent requires at least one individual node, so the pilot job will run with 62 nodes.  After some time, the application requests to terminate both partitions, and instead requests 3 partitions with 20 nodes each -- the pilot would now need to have **63** nodes in order to serve this request.
+
+There does not seem to be any solution to this problem which can completely avoid abstraction leakage of the agent requirements.  One way to alleviate that problem is to additionally allow for more abstract specifications, like `50%`, `all GPUs`, `remaining` (meaning all resources which are not yet used by any other partition), etc, where the RP internal calculation of the actual partition size can again hide the agent requirements.  Note that this problem will likely only pop up in a minority of cases, i.e. those, where (i) the number of partitions changes over the pilot lifetime, and (ii) where the agent indeed has additional resource requirements.  Upper layer libraries like EnTK will also be able reduce the scope of this problem.
+
+
+#### API Proposal
+
 Below is an proposal on how partitions are created and managed on the API level:
 
 ```
           pd1 = rp.ComputePartitionDescription()
           pd1.cores   = 16
           pd1.gpus    =  4
-          pd1.config  = ['orte', 'cray']
+          pd1.config  = ['orte']  # this selects an agent config
 
           pd2 = rp.ComputePartitionDescription()
           pd2.cores   = 8
@@ -57,10 +68,16 @@ Below is an proposal on how partitions are created and managed on the API level:
           pilot.reconfig(stop=parts[0].uid)
           pilot.reconfig(start=[pd2, pd2]) 
 
-        # all = [p.uid for p in parts]
-        # pilot.reconfig(stop=rp.ALL, start=[pd2, pd2])            # WARNING
-        # pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2])       # OK
-        # pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2, pd2])  # ERROR
+          pilot.reconfig(stop=parts[0].uid, 
+                         start=[pd2, pd2]) 
+
+          pilot.reconfig(stop=parts[0].uid, 
+                         start=[rp.ComputePartitionDescription("50%")]) 
+          pilot.reconfig(start=[rp.ComputePartitionDescription(rp.FILL)]) 
+
+          pilot.reconfig(stop=rp.ALL, start=[pd2, pd2])            # WARNING (underutilized)
+          pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2])       # OK
+          pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2, pd2])  # ERROR   (overutilized)
 ```
 
 
@@ -71,3 +88,4 @@ We do have a communication channel in place which can communicate commands from 
 An additional layer is needed between `bootstrap_1` (first level in Python) and `bootstrap_2` (the process which owns `agent_0`).  That layer will receive and enact the respective partition management commands.
 
 The agent's `RM` layer will need an additional method which can subdivide a pilot job's resource set into partitions, according to some partition description as part of the above requests.  Since the RM proper is owned by the agent which does not exist at that point, that functionality will have to be exposed as static method.  It can borrow large code parts from the `RM`'s `initialize()` method - but that `initialize()` method in turn will have to be adapted to pick up partition configurations instead of pilot job configurations.
+
