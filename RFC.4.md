@@ -62,16 +62,19 @@ Note that the changed relationship chain may also have implications for `radical
 
           pd = rp.ComputePilotDescription()
           pd.resource = "local.localhost"
-          pd.parts    = [pd1, pd2]
+          pd.parts    = [pd1, pd2]   # initial configuration, determines pilot job size
           pd.runtime  = 60
 
           pm    = rp.PilotManager()
           pilot = pm.submit_pilots(pd)
-          parts = pilot.partitions
+          parts = pilot.partitions   # inspection of defined partitions
 
           for p in parts:
               print '%10s [%3d : %3d]: %s' % (p.uid, p.cores, p.gpus, p.state)
 
+          parts[0].wait(rp.ACTIVE)   # partition can serve units
+
+          # different ways to reconfigure the pilot into other partition setups
           pilot.reconfig(stop=parts[0].uid)
           pilot.reconfig(start=[pd2, pd2]) 
 
@@ -85,7 +88,9 @@ Note that the changed relationship chain may also have implications for `radical
           pilot.reconfig(stop=rp.ALL, start=[pd2, pd2])            # WARNING (underutilized)
           pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2])       # OK
           pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2, pd2])  # ERROR   (overutilized)
+                                                                   # new partitions go in `FAILED` state
 
+          assert(print len(pilot.parts) == 18)  # most of these partitions are in `CANCELED` state 
           ...
 
           units.wait()
