@@ -40,7 +40,14 @@ There does not seem to be any solution to this problem which can completely avoi
 
 #### API Proposal
 
-Below is an proposal on how partitions are created and managed on the API level:
+Below is an proposal on how partitions are created and managed on the API level.  It covers some exemplary calls to
+
+  - define partitions via a `rp.ComputePartitionDescription()`
+  - request partitions during pilot submission (initial configuration)
+  - manage partition destruction and creation during pilot lifetime
+  - inspect pilot and units about partition relationships
+
+Note that the changed relationship chain may also have implications for `radical.analytics`.
 
 ```
           pd1 = rp.ComputePartitionDescription()
@@ -78,14 +85,23 @@ Below is an proposal on how partitions are created and managed on the API level:
           pilot.reconfig(stop=rp.ALL, start=[pd2, pd2])            # WARNING (underutilized)
           pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2])       # OK
           pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2, pd2])  # ERROR   (overutilized)
+
+          ...
+
+          units.wait()
+          for unit in units:
+              print '%s: %s' % (unit.uid, unit.part)  # print partition IDs
 ```
 
 
 ### Implementation
 
-We do have a communication channel in place which can communicate commands from the PMGR to the pilot agent.  That channel can also be used to communication partition management commands.
-
 An additional layer is needed between `bootstrap_1` (first level in Python) and `bootstrap_2` (the process which owns `agent_0`).  That layer will receive and enact the respective partition management commands.
 
-The agent's `RM` layer will need an additional method which can subdivide a pilot job's resource set into partitions, according to some partition description as part of the above requests.  Since the RM proper is owned by the agent which does not exist at that point, that functionality will have to be exposed as static method.  It can borrow large code parts from the `RM`'s `initialize()` method - but that `initialize()` method in turn will have to be adapted to pick up partition configurations instead of pilot job configurations.
+We do have a communication channel in place which can communicate commands from the PMGR to the pilot agent.  That channel can also be used to communication partition management commands to the partition management layer of the pilot job.
+
+The agent's `RM` layer will need an additional method which can subdivide a pilot job's resource set into partitions, according to some partition description as part of the above requests.  Since the RM proper is owned by the agent (which does not exist at that point), that functionality will have to be exposed as static method.  It can borrow large code parts from the `RM`'s `initialize()` method - but that `initialize()` method in turn will have to be adapted to pick up partition configurations instead of pilot job configurations.
+
+The PMGR needs to be extended to derive pilot job requirements from the initial set of partitions.  It further needs to channel partition management and inspection requests to the respective communication channels.
+
 
