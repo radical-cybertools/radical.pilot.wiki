@@ -50,52 +50,53 @@ Below is an proposal on how partitions are created and managed on the API level.
 Note that the changed relationship chain may also have implications for `radical.analytics`.
 
 ```
-          pd1 = rp.ComputePartitionDescription()
-          pd1.cores   = 16
-          pd1.gpus    =  4
-          pd1.config  = ['orte']  # this selects an agent config
+pd1 = rp.ComputePartitionDescription()
+pd1.cores   = 16
+pd1.gpus    =  4
+pd1.config  = ['orte']  # this selects an agent config
 
-          pd2 = rp.ComputePartitionDescription()
-          pd2.cores   = 8
-          pd2.gpus    = 2
-          pd2.config  = ['aprun']
+pd2 = rp.ComputePartitionDescription()
+pd2.cores   = 8
+pd2.gpus    = 2
+pd2.config  = ['aprun']
 
-          pd = rp.ComputePilotDescription()
-          pd.resource = "local.localhost"
-          pd.parts    = [pd1, pd2]   # initial configuration, determines pilot job size
-          pd.runtime  = 60
+pd = rp.ComputePilotDescription()
+pd.resource = "local.localhost"
+pd.parts    = [pd1, pd2]   # initial configuration, determines pilot job size
+pd.runtime  = 60
 
-          pm    = rp.PilotManager()
-          pilot = pm.submit_pilots(pd)
-          parts = pilot.partitions   # inspection of defined partitions
+pm    = rp.PilotManager()
+pilot = pm.submit_pilots(pd)
+parts = pilot.partitions   # inspection of defined partitions
 
-          for p in parts:
-              print '%10s [%3d : %3d]: %s' % (p.uid, p.cores, p.gpus, p.state)
+for p in parts:
+   print '%10s [%3d : %3d]: %s' % (p.uid, p.cores, p.gpus, p.state)
 
-          parts[0].wait(rp.ACTIVE)   # partition can serve units
+parts[0].wait(rp.ACTIVE)   # partition can serve units
 
-          # different ways to reconfigure the pilot into other partition setups
-          pilot.reconfig(stop=parts[0].uid)
-          pilot.reconfig(start=[pd2, pd2]) 
+# different ways to reconfigure the pilot into other partition setups
+pilot.reconfig(stop=parts[0].uid)
+pilot.reconfig(start=[pd2, pd2]) 
 
-          pilot.reconfig(stop=parts[0].uid, 
-                         start=[pd2, pd2]) 
+pilot.reconfig(stop=parts[0].uid, 
+               start=[pd2, pd2]) 
 
-          pilot.reconfig(stop=parts[0].uid, 
-                         start=[rp.ComputePartitionDescription("50%")]) 
-          pilot.reconfig(start=[rp.ComputePartitionDescription(rp.FILL)]) 
+pilot.reconfig(stop=parts[0].uid, 
+               start=[rp.ComputePartitionDescription("50%")]) 
+pilot.reconfig(start=[rp.ComputePartitionDescription(rp.FILL)]) 
 
-          pilot.reconfig(stop=rp.ALL, start=[pd2, pd2])            # WARNING (underutilized)
-          pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2])       # OK
-          pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2, pd2])  # ERROR   (overutilized)
-                                                                   # new partitions go in `FAILED` state
+pilot.reconfig(stop=rp.ALL, start=[pd2, pd2])            # WARNING (underutilized)
+pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2])       # OK
+pilot.reconfig(stop=rp.ALL, start=[pd2, pd2, pd2, pd2])  # ERROR   (overutilized)
+                                                         # new partitions go in `FAILED` state
 
-          assert(print len(pilot.parts) == 18)  # most of these partitions are in `CANCELED` state 
-          ...
+assert(print len(pilot.parts) == 18)  # most of these partitions are in `CANCELED` state 
 
-          units.wait()
-          for unit in units:
-              print '%s: %s' % (unit.uid, unit.part)  # print partition IDs
+...
+
+units.wait()
+for unit in units:
+    print '%s: %s' % (unit.uid, unit.part)  # print partition IDs
 ```
 
 
