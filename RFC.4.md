@@ -19,7 +19,7 @@ Introducing partitions as intermediate layer between pilot job and pilot agent w
 
 ### API
 
-When partitions are entities with an independent lifetime, which can get created and destroyed dynamically and on demand, and on whose availability other components, such as the unit manager, will make decisions, it seems prudent to equip them with a state model.  An agent on the other hand would currently not benefit from its own state model, as it's always bound to exactly one partition, and its lifetime is also defined and constraint by that partition.
+When partitions are entities with an independent lifetime, which can get created and destroyed dynamically and on demand, and on whose availability other components, such as the unit manager, will make decisions, it seems prudent to equip them with a state model.  An agent on the other hand would not benefit from its own state model, as it's always bound to exactly one partition, and its lifetime is also defined and constraint by that partition.
 
 The partition states are as follows:
 
@@ -28,6 +28,7 @@ The partition states are as follows:
   * `STARTING`: the pilot is creating the partition and starts the agent on it
   * `ACTIVE`: the partition is alive, the agent can execute units
   * `DONE | FAILED | CANCELED`:  final states
+
 
 #### Agent Requirements
 
