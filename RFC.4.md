@@ -12,7 +12,7 @@ A pilot partition is defined by (a) a subset of resources acquired by a pilot jo
 
 ### Configuration
 
-RP's resource configuration file currently serve to distinct purposes: (a) configuration of resource access and system stack, and (b) configuration of the agent.  RP does, however, also have a notion of an agent configuration, which is where the structure of the agent is defined (number of sub-agents, localization of agent components, etc).
+RP's resource configuration file currently serve two distinct purposes: (a) configuration of resource access and system stack, and (b) configuration of the agent.  RP does, however, have a notion of an agent configuration, which is where the structure of the agent is defined (number of sub-agents, localization of agent components, etc).
 
 Introducing partitions as intermediate layer between pilot job and pilot agent will benefit from a clearer separation of resource and agent configuration.  The partition itself should not need static configuration files on its own, but only the dynamic, application specified partition size (and potentially layout).
 
