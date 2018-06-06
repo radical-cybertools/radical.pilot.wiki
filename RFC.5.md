@@ -42,7 +42,7 @@ Toward those points, the configuration is split into two parts: resource configu
         },
         "bootstrap" : {
             "valid_roots"                 : ["/scratch", "$SCRATCH", "/work", "$WORK"],
-            "default_remote_workdir"      : "$WORK",
+            "default_sandbox_base"        : "$WORK",
             "python_dist"                 : "default", 
             "virtenv_mode"                : "create",
             "rp_version"                  : "local",
