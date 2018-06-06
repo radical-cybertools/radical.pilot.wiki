@@ -3,3 +3,4 @@
  * [[RFC.2]]: combining launch methods [open]
  * [[RFC.3]]: configuration system [open]
  * [[RFC.4]]: pilot partitions [open]
+ * [[RFC.5]]: RP configuration [open]
