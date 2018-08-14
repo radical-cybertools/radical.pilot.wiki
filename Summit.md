@@ -2,7 +2,7 @@
 
 ## Activity 
 * [[Meetings|Meetings Summit-dev]]
-* Actions
+* [[Actions|https://github.com/radical-cybertools/radical.pilot/labels/topic%3Aresource%3Asummit]]
 
 ## Documentation
 
