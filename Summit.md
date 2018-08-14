@@ -1,9 +1,13 @@
 # Porting RP to Summit
 
-## Activity 
+## Activities
 * [[Meetings|Meetings Summit-dev]]
 * [[Actions|https://github.com/radical-cybertools/radical.pilot/labels/topic%3Aresource%3Asummit]]
 * [[Roadmap|Roadmap Summit-dev]]
+
+## Use Cases
+* HPC Workflows: [[Seisflow|https://docs.google.com/document/d/1EjUKJxsNNISBwZ9IXERyiCAISKb25mEwjhyi1gePCDk/]]
+* Arvind: [[Hyperspace|https://docs.google.com/document/d/195LgPfo5GsBte3Jd3hthVEJVLAm0EvF-5uKNtFxWjQw/]]
 
 ## Documentation
 
