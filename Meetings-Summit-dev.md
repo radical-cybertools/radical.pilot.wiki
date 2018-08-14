@@ -4,7 +4,6 @@ Participants:
 * Andre Merzky (AM) - Lead Developer
 * Vivek Balasubramanian (VB) - Developer
 * Ioannis Paraskevakos (IP) - Developer
-* Matteo Turilli (MT) - Project Manager
 
 Time and location:
 ## Minutes and agendas
