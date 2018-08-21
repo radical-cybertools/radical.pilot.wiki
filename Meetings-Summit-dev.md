@@ -10,4 +10,5 @@ Time and location:
 * Tuesday 3:30pm--4:30pm E
 
 ## Minutes and agendas
+* [[Call 21-Aug-2018|Call-21-Aug-2018]]
 * [[Call 14-Aug-2018|Call-14-Aug-2018]]
