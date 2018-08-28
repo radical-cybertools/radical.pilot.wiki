@@ -5,7 +5,7 @@ Support for Summit will be incremental both in terms of scale and heterogeneity.
 * Launch method: led by AM
 * SAGA connector: led by IP
 
-## Phase 1
+## Phase 1 -- October 15
 * Iterate on LSF connector enabling job submission to Summit via SAGA
 * Create a static virtual environment to bootstrap RP on Summit
 * Enable the current default scheduler of RP to schedule 1 task on 1 node
