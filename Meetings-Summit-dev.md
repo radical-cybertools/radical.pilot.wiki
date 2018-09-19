@@ -10,7 +10,7 @@ Time and location:
 * Tuesday 3:30pm--4:30pm E
 
 ## Minutes and agendas
-* [[Call-25-Sep-2018|Call-25-Sep-2018]]
+* [[Call 25-Sep-2018|Call-25-Sep-2018]]
 * [[Call 18-Sep-2018|Call-18-Sep-2018]]
 * [[Call 11-Sep-2018|Call-11-Sep-2018]]
 * [[Call 04-Sep-2018|Call-04-Aug-2018]]
