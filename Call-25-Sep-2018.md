@@ -6,7 +6,6 @@
 **Discussion Items**:
 * Review and approve PR LSF connector
 * Review PR scheduler
-* Review PR LSF connector
 * Review PR Jsrun connector
 * Discuss scheduler effort and roadmap
 
