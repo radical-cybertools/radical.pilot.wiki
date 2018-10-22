@@ -1,3 +1,11 @@
+### Scope for RP.v2
+
+  * pilot partitioning
+  * decoupled agent
+  * decoupled components / bridges
+  * MongoDB -> ZMQ
+  * no Python multiprocessing
+
 
 ### Timeline on Past and Planned Milestones
 
