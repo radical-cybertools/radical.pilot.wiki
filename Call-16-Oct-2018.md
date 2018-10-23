@@ -5,6 +5,6 @@
 
 **Discussion Items**:
 * Review Jsrun connector
-* Discuss Jsrun connector effort and roadmap
+* Discuss Deadline 1st milestone
 
 **AOB**:
