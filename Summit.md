@@ -4,6 +4,7 @@
 * [[Meetings|Meetings Summit-dev]]
 * [[Actions|https://github.com/radical-cybertools/radical.pilot/labels/topic%3Aresource%3Asummit]]
 * [[Roadmap|Roadmap Summit-dev]]
+* [[Guide|Guide Summit]]
 
 ## Use Cases
 * HPC Workflows: [[Seisflow|https://docs.google.com/document/d/1EjUKJxsNNISBwZ9IXERyiCAISKb25mEwjhyi1gePCDk/]]
