@@ -1,10 +1,29 @@
 ### Scope for RP.v2
 
+(ER): early results needed for the proposal
+
   * pilot partitioning
+    * scale (ER: constant overhead)
+    * heterogeneous resources
+    * heterogeneous workloads
+  * separation of network overlay / communication overlay
+  * liberate umgr / pmgr, decouple from agent
   * decoupled agent
-  * decoupled components / bridges
+    * decoupled components / bridges (ER)
+      * no Python multiprocessing
+    * provide communication / coordination layer to workload (ER)
+      * data coordination
+  * resilience
+    * component failure, (bridge failures), unit failures, node failures
+    * changing software stack 
+    * fickle application environment (ER)
+  * configuration management
   * MongoDB -> ZMQ
-  * no Python multiprocessing
+  * re-investigate usage modes (ER: batch submission)
+    * client side API - what else do we need?
+  * features
+    * data pipelines
+    * method calls  (ER)
 
 
 ### Timeline on Past and Planned Milestones
