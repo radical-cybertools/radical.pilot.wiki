@@ -84,7 +84,7 @@ This is our `flake8` configuration, which should transfer to other pep8 linters:
 ```
 [flake8]
 exclude         = .git,__pycache__,docs,build,dist
-max-complexity  = 10
+max-complexity  = 20
 max-line-length = 80
 ignore          =
       # module level import location
