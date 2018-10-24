@@ -77,5 +77,36 @@ class MyClass(object):
 
 
 # ------------------------------------------------------------------------------
+```
 
+This is our `flake8` configuration, which should transfer to other pep8 linters:
+
+```
+[flake8]
+exclude         = .git,__pycache__,docs,build,dist
+max-complexity  = 10
+max-line-length = 80
+ignore          =
+      # module level import location
+      E402,
+      # space before/after operator
+      E221, E222,
+      # multiple spaces after/after keyword
+      E271, E272,
+      # whitespace before/after ...
+      E203, E202, E231, E241, E211, E116, E127,
+      # same indent
+      E129,
+      # comment indent not mod(4)
+      E114,
+      # cont line indentation
+      E128, E126, E124, E125, E131,
+      # blank lines
+      W391, E301, E303,
+      # multiple statements on one line
+      E701, E704,
+      # space before bracket
+      C0326,
+      # trailing whitespace
+      W291
 ```
