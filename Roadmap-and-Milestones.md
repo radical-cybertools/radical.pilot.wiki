@@ -1,5 +1,7 @@
 ### Scope for RP.v2
 
+## Radical-Pilot
+
 (ER): early results needed for the proposal
 
   * pilot partitioning
@@ -23,7 +25,28 @@
     * client side API - what else do we need?
   * features
     * data pipelines
-    * method calls  (ER)
+    * method calls (ER)
+
+## Radical-SAGA
+
+  * use the `radical` name space
+  * json based configuration managemnt
+  * json schema based, fast and memory preserving attribute interface (10^7 unit descriptions)
+  * user-space micro-service as shell interface to remote hosts (persistent, reliable, stateful, transparent, secure, ZMQ-connected)
+  * separation of network overlay (ssh tunnels) from communication protocol (ZMQ)
+
+## Radical-Utils
+
+  * support creation of network overlay (but not fully automated, independently usable)
+  * support basic communication patterns over above network overlay
+  * support for json-based configuration management
+  * fast and lean dictionary implementation
+  * performance bottlenecks implemented in C or other languages:
+    * dictionary implementation
+    * profile mangling
+    * timstamps
+    * scheduling (pattern searches)
+    * serialization / deserialization of ZMQ protocol messages and data
 
 
 ### Timeline on Past and Planned Milestones
