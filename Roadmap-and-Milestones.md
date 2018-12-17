@@ -49,6 +49,12 @@
     * serialization / deserialization of ZMQ protocol messages and data
 
 
+
+
+---
+#### Obsolete
+---
+
 ### Timeline on Past and Planned Milestones
 
 
