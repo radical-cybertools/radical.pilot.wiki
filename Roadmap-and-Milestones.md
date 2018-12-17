@@ -20,17 +20,20 @@
     * changing software stack 
     * fickle application environment (ER)
   * configuration management
-  * MongoDB -> ZMQ
-  * re-investigate usage modes (ER: batch submission)
-    * client side API - what else do we need?
-  * features
+  * Communication:
+    * MongoDB -> ZMQ (ER)
+    * application level communication channels (ER: Sebastian)
     * data pipelines
+  * re-investigate usage modes 
+    * ER: batch submission of agent
+    * client side API - what else do we need?
+    * ZMQ 'API' (ER)
     * method calls (ER)
 
 ## Radical-SAGA
 
   * use the `radical` name space
-  * json based configuration managemnt
+  * json based configuration management
   * json schema based, fast and memory preserving attribute interface (10^7 unit descriptions)
   * user-space micro-service as shell interface to remote hosts (persistent, reliable, stateful, transparent, secure, ZMQ-connected)
   * separation of network overlay (ssh tunnels) from communication protocol (ZMQ)
