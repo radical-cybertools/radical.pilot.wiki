@@ -4,12 +4,14 @@
 
 (ER): early results needed for the proposal
 
-  * pilot partitioning
+  * [Pilot Partitioning]
     * scale (ER: constant overhead)
     * heterogeneous resources
     * heterogeneous workloads
-  * separation of network overlay / communication overlay
-  * liberate umgr / pmgr, decouple from agent
+  * [ZMQ Bridges] (ER)
+    * separation of network overlay / communication overlay
+    * liberate umgr / pmgr, decouple from agent
+    * towards disconnect / reconnect (see below)
   * decoupled agent
     * decoupled components / bridges (ER)
       * no Python multiprocessing
@@ -19,30 +21,32 @@
     * component failure, (bridge failures), unit failures, node failures
     * changing software stack 
     * fickle application environment (ER)
-  * configuration management
-  * Communication:
-    * MongoDB -> ZMQ (ER)
+  * [Configuration management]
+  * [Application Communication]
     * application level communication channels (ER: Sebastian)
     * data pipelines
+    * Service CUs
   * re-investigate usage modes 
     * ER: batch submission of agent
     * client side API - what else do we need?
     * ZMQ 'API' (ER)
     * method calls (ER)
 
+
 ## Radical-SAGA
 
-  * use the `radical` name space
-  * json based configuration management
+  * use the `radical` name space (ER)
+  * json based configuration management (ER)
   * json schema based, fast and memory preserving attribute interface (10^7 unit descriptions)
   * user-space micro-service as shell interface to remote hosts (persistent, reliable, stateful, transparent, secure, ZMQ-connected)
   * separation of network overlay (ssh tunnels) from communication protocol (ZMQ)
 
+
 ## Radical-Utils
 
-  * support creation of network overlay (but not fully automated, independently usable)
+  * support creation of network overlay (but not fully automated, independently usable) (ER)
   * support basic communication patterns over above network overlay
-  * support for json-based configuration management
+  * support for json-based configuration management (ER)
   * fast and lean dictionary implementation
   * performance bottlenecks implemented in C or other languages:
     * dictionary implementation
