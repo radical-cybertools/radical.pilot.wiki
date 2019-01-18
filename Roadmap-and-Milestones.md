@@ -31,6 +31,7 @@
     * client side API - what else do we need?
     * ZMQ 'API' (ER)
     * method calls (ER)
+  * rename CU to Task?
 
 
 ## Radical-SAGA
