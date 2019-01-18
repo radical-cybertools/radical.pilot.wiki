@@ -1,4 +1,4 @@
-### Scope for RP.v2
+### Scope for RCT.v2
 
 ## Radical-Pilot
 
@@ -56,7 +56,9 @@
     * scheduling (pattern searches)
     * serialization / deserialization of ZMQ protocol messages and data
 
+## Radical-Analytics
 
+  * Event and Stats Dashboard (ER)
 
 
 ---
