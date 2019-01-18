@@ -12,6 +12,7 @@
     * separation of network overlay / communication overlay
     * liberate umgr / pmgr, decouple from agent
     * towards disconnect / reconnect (see below)
+    * security implications?
   * decoupled agent
     * decoupled components / bridges (ER)
       * no Python multiprocessing
