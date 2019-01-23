@@ -8,58 +8,80 @@
     * scale (ER: constant overhead)
     * heterogeneous resources
     * heterogeneous workloads
-  * [ZMQ Bridges] (ER)
+    * [API draft & partial implementation](https://github.com/radical-cybertools/radical.pilot/blob/feature/partitions/examples/12_partitions.py#L75)
+  * [ZMQ Bridges]
     * separation of network overlay / communication overlay
     * liberate umgr / pmgr, decouple from agent
     * towards disconnect / reconnect (see below)
     * security implications?
+    * [Draft Implementation](https://github.com/radical-cybertools/radical.pilot/tree/feature/zmq_channel)
   * decoupled agent
     * decoupled components / bridges (ER)
       * no Python multiprocessing
     * provide communication / coordination layer to workload (ER)
       * data coordination
+    *  early experiment: NGE
   * resilience
     * component failure, (bridge failures), unit failures, node failures
     * changing software stack 
-    * fickle application environment (ER)
+    * fickle application environment
+    * no preliminary work
   * [Configuration management]
+    * [preliminary usage](https://github.com/radical-cybertools/radical.pilot/blob/version/2/src/radical/pilot/configs/resource_xsede.json)
+    * [RU support completed](https://github.com/radical-cybertools/radical.utils/blob/feature/json_config_reader/src/radical/utils/config.py)
+        * shell expansion in configs
+        * overloading by user configs
+        * query with module like names (`"rp.resource.xsede.stampede2"`)
+        * json-schema based validation is planned
   * [Application Communication]
-    * application level communication channels (ER: Sebastian)
+    * application level communication channels (UC: Sebastian/FU)
     * data pipelines
     * Service CUs
+    * no preliminary work, but ZMQ channels are now independent and live in RU
+  * faster dicts -> RU
   * re-investigate usage modes 
-    * ER: batch submission of agent
+    * UC: batch submission of agent + workload
     * client side API - what else do we need?
-    * ZMQ 'API' (ER)
-    * method calls (ER)
+    * ZMQ 'API'
+    * no early results, but agent decoupling and partitioning are steps
+  * connectivity management -> RU
   * rename CU to Task?
 
 
 ## Radical-SAGA
 
-  * use the `radical` name space (ER)
-  * json based configuration management (ER)
-  * json schema based, fast and memory preserving attribute interface (10^7 unit descriptions)
-  * user-space micro-service as shell interface to remote hosts (persistent, reliable, stateful, transparent, secure, ZMQ-connected)
-  * separation of network overlay (ssh tunnels) from communication protocol (ZMQ)
+  * re-evaluate RS attribute interface -> RU
+  * use the `radical` name space
+    * [implemented](https://github.com/radical-cybertools/saga-python/tree/feature/radical.saga), awaits PR, review and merge
+  * json based configuration management
+    * see RP config management
+  * connectivity management -> RU
 
 
 ## Radical-Utils
 
-  * support creation of network overlay (but not fully automated, independently usable) (ER)
-  * support basic communication patterns over above network overlay
-  * support for json-based configuration management (ER)
+  * separation of network overlay (ssh tunnels) from communication protocol (ZMQ)
+    * support basic communication patterns over above network overlay
+    * network overlay (not fully automated, independently usable)
+      * [prototype](https://github.com/radical-cybertools/radical.utils/blob/feature/pytty/src/radical/utils/proxy.py)
+    * user-space micro-service as shell interface to remote hosts (persistent, reliable, stateful, transparent, secure, ZMQ-connected)
+      * [incomplete prototype](https://github.com/radical-cybertools/radical.utils/blob/feature/pytty/src/radical/utils/sh.py)
+  * support for json-based configuration management
+    * see RP
   * fast and lean dictionary implementation
+    * toward 10^7 unit descriptions
+    * json schema based?
+    * C extension?
+    * Python-3?
   * performance bottlenecks implemented in C or other languages:
-    * dictionary implementation
+    * dictionary implementation (see above)
     * profile mangling
     * timstamps
     * scheduling (pattern searches)
-    * serialization / deserialization of ZMQ protocol messages and data
 
 ## Radical-Analytics
 
-  * Event and Stats Dashboard (ER)
+  * Event and Stats Dashboard (explored)
 
 
 ---
