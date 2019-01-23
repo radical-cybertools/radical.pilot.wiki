@@ -2,6 +2,7 @@
 
 ## Radical-Pilot
 
+  * Python-3
   * Pilot Partitioning
     * scale (constant overhead)
     * heterogeneous resources
@@ -13,17 +14,24 @@
     * towards disconnect / reconnect (see below)
     * security implications?
     * [Draft Implementation](https://github.com/radical-cybertools/radical.pilot/tree/feature/zmq_channel)
+    * -- how about stable communication services?
   * decoupled agent
-    * decoupled components / bridges (ER)
+    * decoupled components / bridges
       * no Python multiprocessing
-    * provide communication / coordination layer to workload (ER)
+    * provide communication / coordination layer to workload
       * data coordination
-    *  early experiment: NGE
-  * resilience
+    * early experiment: NGE
+    * -- opens up to support different client types, also to use the client alone
+  * resilience & fault tolerance
     * component failure, (bridge failures), unit failures, node failures
     * changing software stack 
     * fickle application environment
+    * bootstrapper as single process root -> simplify?
     * no preliminary work
+    * check if job survives node failures
+    * what are the failure modes or RP?  Systematize error types
+    * what means failure recovery in each case?
+    * feasibility studies, prototypes for different failure modes / recoveries -> proposal
   * Configuration management
     * [preliminary usage](https://github.com/radical-cybertools/radical.pilot/blob/version/2/src/radical/pilot/configs/resource_xsede.json)
     * [RU support completed](https://github.com/radical-cybertools/radical.utils/blob/feature/json_config_reader/src/radical/utils/config.py)
@@ -34,8 +42,9 @@
   * Application Communication
     * application level communication channels (UC: Sebastian/FU)
     * data pipelines
-    * Service CUs
+    * service CUs
     * no preliminary work, but ZMQ channels are now independent and live in RU
+    * -- stay focused on RP core capabilities, don't expand too much into userspace
   * faster dicts -> RU
   * re-investigate usage modes 
     * UC: batch submission of agent + workload
@@ -64,6 +73,8 @@
       * [prototype](https://github.com/radical-cybertools/radical.utils/blob/feature/pytty/src/radical/utils/proxy.py)
     * user-space micro-service as shell interface to remote hosts (persistent, reliable, stateful, transparent, secure, ZMQ-connected)
       * [incomplete prototype](https://github.com/radical-cybertools/radical.utils/blob/feature/pytty/src/radical/utils/sh.py)
+      * -- need to cover different login node policies
+      * -- ensure that only one instance is alive per user
   * support for json-based configuration management
     * see RP
   * fast and lean dictionary implementation
@@ -72,10 +83,11 @@
     * C extension?
     * Python-3?
   * performance bottlenecks implemented in C or other languages:
+    * scheduling (pattern searches)
     * dictionary implementation (see above)
     * profile mangling
     * timstamps
-    * scheduling (pattern searches)
+
 
 ## Radical-Analytics
 
