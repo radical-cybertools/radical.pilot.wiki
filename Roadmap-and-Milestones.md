@@ -2,10 +2,8 @@
 
 ## Radical-Pilot
 
-(ER): early results needed for the proposal
-
   * [Pilot Partitioning]
-    * scale (ER: constant overhead)
+    * scale (constant overhead)
     * heterogeneous resources
     * heterogeneous workloads
     * [API draft & partial implementation](https://github.com/radical-cybertools/radical.pilot/blob/feature/partitions/examples/12_partitions.py#L75)
