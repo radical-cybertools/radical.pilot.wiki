@@ -1,13 +1,13 @@
-### Scope for RCT.v2
+# Scope for RCT.v2
 
 ## Radical-Pilot
 
-  * [Pilot Partitioning]
+  * Pilot Partitioning
     * scale (constant overhead)
     * heterogeneous resources
     * heterogeneous workloads
     * [API draft & partial implementation](https://github.com/radical-cybertools/radical.pilot/blob/feature/partitions/examples/12_partitions.py#L75)
-  * [ZMQ Bridges]
+  * ZMQ Bridges
     * separation of network overlay / communication overlay
     * liberate umgr / pmgr, decouple from agent
     * towards disconnect / reconnect (see below)
@@ -24,14 +24,14 @@
     * changing software stack 
     * fickle application environment
     * no preliminary work
-  * [Configuration management]
+  * Configuration management
     * [preliminary usage](https://github.com/radical-cybertools/radical.pilot/blob/version/2/src/radical/pilot/configs/resource_xsede.json)
     * [RU support completed](https://github.com/radical-cybertools/radical.utils/blob/feature/json_config_reader/src/radical/utils/config.py)
         * shell expansion in configs
         * overloading by user configs
         * query with module like names (`"rp.resource.xsede.stampede2"`)
         * json-schema based validation is planned
-  * [Application Communication]
+  * Application Communication
     * application level communication channels (UC: Sebastian/FU)
     * data pipelines
     * Service CUs
