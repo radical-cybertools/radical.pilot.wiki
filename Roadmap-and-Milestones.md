@@ -28,10 +28,10 @@
     * fickle application environment
     * bootstrapper as single process root -> simplify?
     * no preliminary work
-    * check if job survives node failures
-    * what are the failure modes or RP?  Systematize error types
-    * what means failure recovery in each case?
-    * feasibility studies, prototypes for different failure modes / recoveries -> proposal
+    * -- check if batch job survives node failures
+    * -- what are the failure modes or RP?  Systematize error types
+    * -- what means failure recovery in each case?
+    * -- feasibility studies, prototypes for different failure modes / recoveries -> proposal
   * Configuration management
     * [preliminary usage](https://github.com/radical-cybertools/radical.pilot/blob/version/2/src/radical/pilot/configs/resource_xsede.json)
     * [RU support completed](https://github.com/radical-cybertools/radical.utils/blob/feature/json_config_reader/src/radical/utils/config.py)
