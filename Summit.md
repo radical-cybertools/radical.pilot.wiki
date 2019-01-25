@@ -23,6 +23,7 @@
 | Core/CU             |  -/-   |        |        |
 | GPU/CU              |  -/-   |        |        |
 | ram/CU              |  -/-   |        |        |
+| error rate          |  ~1%   | jsrun  |    yes |
 
 ## Use Cases
 * HPC Workflows: [[Seisflow|https://docs.google.com/document/d/1EjUKJxsNNISBwZ9IXERyiCAISKb25mEwjhyi1gePCDk/]]
