@@ -8,17 +8,21 @@
 
 ## Capabilities
 
+Legenda:
+ - #CPU/pilot = Number of CPU per pilot
+ - #GPU/pilot = Number of GPU per pilot
+ - CU = Compute Unit
+ - \- = Not yet tested
 
-
-| # CPU/pilot | # GPU/pilot | # concurrent CU/pilot | # generations/pilot | core/CU | GPU/CU | ram/CU | Errors |
-|-------------|-------------|-----------------------|---------------------|---------|--------|--------|--------|
-|    4 * 1024 |           0 |                  1024 |                   4 |       1 |      0 |      - |     1% |
+| #CPU/pilot | #GPU/pilot | #concurrent CU/pilot | #generations/pilot | core/CU | GPU/CU | ram/CU | Errors |
+|------------|------------|----------------------|--------------------|---------|--------|--------|--------|
+|   4 * 1024 |          - |                 1024 |                  4 |       1 |      - |      - |     1% |
 
 |                     | Limit  | Reason | Ticket |
 |---------------------|--------|--------|--------|
 | CPU/pilot           |  -/-   |        |        |
 | GPU/pilot           |  -/-   |        |        |
-| Concurrent CU/pilot |  ~1k   | #procs |    yes |
+| Concurrent CU/pilot |  ~1k   | # of available processes on the mom node |    yes |
 | Generations/pilot   |  -/-   |        |        |
 | Core/CU             |  -/-   |        |        |
 | GPU/CU              |  -/-   |        |        |
