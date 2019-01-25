@@ -6,6 +6,24 @@
 * [[Roadmap|Roadmap Summit-dev]]
 * [[Guide|Guide Summit]]
 
+## Capabilities
+
+
+
+| # CPU/pilot | # GPU/pilot | # concurrent CU/pilot | # generations/pilot | core/CU | GPU/CU | ram/CU |
+|-------------|-------------|-----------------------|---------------------|---------|--------|--------|
+| Int         | Int         | Int                   | Int                 | Int     | Int    | Int    |
+
+| Limit               | Reason | Ticket |
+|---------------------|--------|--------|
+| CPU/pilot           |        |        |
+| GPU/pilot           |        |        |
+| Concurrent CU/pilot |        |        |
+| Generations/pilot   |        |        |
+| Core/CU             |        |        |
+| GPU/CU              |        |        |
+| ram/CU              |        |        |
+
 ## Use Cases
 * HPC Workflows: [[Seisflow|https://docs.google.com/document/d/1EjUKJxsNNISBwZ9IXERyiCAISKb25mEwjhyi1gePCDk/]]
 * Arvind: [[Hyperspace|https://docs.google.com/document/d/195LgPfo5GsBte3Jd3hthVEJVLAm0EvF-5uKNtFxWjQw/]]
