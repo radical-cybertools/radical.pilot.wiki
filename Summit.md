@@ -9,25 +9,30 @@
 ## Capabilities
 
 Legenda:
- - #CPU/pilot = Number of CPU per pilot
- - #GPU/pilot = Number of GPU per pilot
+ - #CPU/pilot = number of CPU per pilot
+ - #GPU/pilot = number of GPU per pilot
+ - #Conc. CU/pilot = number of concurrent compute units per pilot
+ - #Gen./pilot = number of generations per pilot
+ - #core/CU = number of cores per compute unit
+ - #GPU/CU = number of GPUs per compute unit
+ - ram/CU = amount of ram per compute unit
  - CU = Compute Unit
  - \- = Not yet tested
 
-| #CPU/pilot | #GPU/pilot | #concurrent CU/pilot | #generations/pilot | core/CU | GPU/CU | ram/CU | Errors |
-|------------|------------|----------------------|--------------------|---------|--------|--------|--------|
-|   4 * 1024 |          - |                 1024 |                  4 |       1 |      - |      - |     1% |
+| #CPU/pilot | #GPU/pilot | #Conc. CU/pilot | #Gen./pilot | #core/CU | #GPU/CU | #ram/CU |
+|------------|------------|-----------------|-------------|----------|---------|---------|
+|   4 * 1024 |          - |            1024 |           4 |        1 |       - |       - |
 
-|                     | Limit  | Reason | Ticket |
-|---------------------|--------|--------|--------|
-| CPU/pilot           |  -/-   |        |        |
-| GPU/pilot           |  -/-   |        |        |
-| Concurrent CU/pilot |  ~1k   | # of available processes on the mom node |    yes |
-| Generations/pilot   |  -/-   |        |        |
-| Core/CU             |  -/-   |        |        |
-| GPU/CU              |  -/-   |        |        |
-| ram/CU              |  -/-   |        |        |
-| error rate          |  ~1%   | jsrun  |    yes |
+|                      | Max    | Reason | Ticket |
+|----------------------|--------|--------|--------|
+| #CPU/pilot           |  -     |        |        |
+| #GPU/pilot           |  -     |        |        |
+| #Conc. CU/pilot      |  1024  | # of available processes on the mom node |    yes |
+| #Generations/pilot   |  -     |        |        |
+| #Core/CU             |  -     |        |        |
+| #GPU/CU              |  -     |        |        |
+| #ram/CU              |  -     |        |        |
+| error rate           |  1%    | jsrun  |    yes |
 
 ## Use Cases
 * HPC Workflows: [[Seisflow|https://docs.google.com/document/d/1EjUKJxsNNISBwZ9IXERyiCAISKb25mEwjhyi1gePCDk/]]
