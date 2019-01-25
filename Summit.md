@@ -10,19 +10,19 @@
 
 
 
-| # CPU/pilot | # GPU/pilot | # concurrent CU/pilot | # generations/pilot | core/CU | GPU/CU | ram/CU |
-|-------------|-------------|-----------------------|---------------------|---------|--------|--------|
-| Int         | Int         | Int                   | Int                 | Int     | Int    | Int    |
+| # CPU/pilot | # GPU/pilot | # concurrent CU/pilot | # generations/pilot | core/CU | GPU/CU | ram/CU | Errors |
+|-------------|-------------|-----------------------|---------------------|---------|--------|--------|--------|
+|    4 * 1024 |           0 |                  1024 |                   4 |       1 |      0 |      - |     1% |
 
-| Limit               | Reason | Ticket |
-|---------------------|--------|--------|
-| CPU/pilot           |        |        |
-| GPU/pilot           |        |        |
-| Concurrent CU/pilot |        |        |
-| Generations/pilot   |        |        |
-| Core/CU             |        |        |
-| GPU/CU              |        |        |
-| ram/CU              |        |        |
+|                     | Limit  | Reason | Ticket |
+|---------------------|--------|--------|--------|
+| CPU/pilot           |  -/-   |        |        |
+| GPU/pilot           |  -/-   |        |        |
+| Concurrent CU/pilot |  ~1k   | #procs |    yes |
+| Generations/pilot   |  -/-   |        |        |
+| Core/CU             |  -/-   |        |        |
+| GPU/CU              |  -/-   |        |        |
+| ram/CU              |  -/-   |        |        |
 
 ## Use Cases
 * HPC Workflows: [[Seisflow|https://docs.google.com/document/d/1EjUKJxsNNISBwZ9IXERyiCAISKb25mEwjhyi1gePCDk/]]
