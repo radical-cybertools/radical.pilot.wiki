@@ -30,7 +30,7 @@
   - reply: yes, needs to be uniform : [IBM documentation](https://www.ibm.com/support/knowledgecenter/en/SSWRJV_10.1.0/jsm/10.2/base/erf_format.html)
 
 
-## [CCS #???????] jsrun segfault and failure
-  - contact: 
+## [CCS #399015] jsrun segfault and failure
+  - contact: George Markomanolis
   - jsrun dumped core on a unit, all subsequent jsruns fail, even in new pilot instances, as they fail to contact the PMIx layer.
 
