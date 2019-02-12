@@ -5,6 +5,7 @@
 * [[Actions|https://github.com/radical-cybertools/radical.pilot/labels/topic%3Aresource%3Asummit]]
 * [[Roadmap|Roadmap Summit-dev]]
 * [[Guide|Guide Summit]]
+* [[issues]]
 
 ## Capabilities
 
@@ -18,10 +19,6 @@ Legenda:
  - ram/CU = amount of ram per compute unit
  - CU = Compute Unit
  - \- = Not yet tested
-
-| #core/pilot | #GPU/pilot | #Conc. CU/pilot | #Gen./pilot | #core/CU | #GPU/CU | #ram/CU |
-|-------------|------------|-----------------|-------------|----------|---------|---------|
-|        1024 |          - |            1024 |           4 |        1 |       0 |       - |
 
 |                      | Max    | Reason | Ticket |
 |----------------------|--------|--------|--------|
@@ -44,7 +41,6 @@ A collection of all the documentation relevant to the porting.
 
 ### Summit
 * https://www.olcf.ornl.gov/for-users/system-user-guides/summit/
-* [[issues]]
 
 ### Jsrun
 * BSUB+jsrun: https://www.olcf.ornl.gov/for-users/system-user-guides/summit/running-jobs/
