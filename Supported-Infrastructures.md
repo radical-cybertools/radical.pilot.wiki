@@ -12,5 +12,8 @@ Currently, RADICAL-Pilot supports execution of bag of tasks on High Performance 
 * [[Titan]]
 * [[Rhea]]
 
+# National Center for Supercomputing Applications (NCSA)
+* [[Blue Waters]]
+
 # Leibniz Supercomputing Centre of the Bavarian Academy of Sciences (LRZ)
 * [[SuperMUC]]
