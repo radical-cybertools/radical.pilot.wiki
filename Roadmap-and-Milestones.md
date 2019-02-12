@@ -53,6 +53,7 @@
     * no early results, but agent decoupling and partitioning are steps
   * connectivity management -> RU
   * rename CU to Task?
+  * Tau / Monnitoring
 
 
 ## Radical-SAGA
