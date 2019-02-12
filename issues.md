@@ -22,6 +22,7 @@
 ## [CCS #398323] jsrun stability issues
   -  contact: Jack Morrison
   -  We see about 1% failure rate for jsrun when using it in quick succession over many tasks.  That failure rate seems to increase with shorter tasks, so might be a concurrency issue.  The action on this one is on me to follow up with some experiments.
+  - possibly related to [CCS #398323]
 
 
 ## [CCS #399012] clarification on jsrun resource files (2)
@@ -33,4 +34,5 @@
 ## [CCS #399015] jsrun segfault and failure
   - contact: George Markomanolis
   - jsrun dumped core on a unit, all subsequent jsruns fail, even in new pilot instances, as they fail to contact the PMIx layer.
+  - reproducer provided
 
