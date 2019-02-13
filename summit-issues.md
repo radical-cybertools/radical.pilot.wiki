@@ -30,6 +30,7 @@
   - contact: George Markomanolis
   - resource files require uniform resources (cpu and gpu) over all resource sets, which limits the set of workloads we can execute.
   - reply: yes, needs to be uniform : [IBM documentation](https://www.ibm.com/support/knowledgecenter/en/SSWRJV_10.1.0/jsm/10.2/base/erf_format.html)
+  - we consider this issue closed.
 
 
 ## [CCS #399015] jsrun segfault and failure
