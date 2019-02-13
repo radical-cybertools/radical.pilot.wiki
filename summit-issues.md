@@ -7,6 +7,7 @@
 ## [CCS #398187] non-purged shared filesystem
   -  contact: Brian Smith
   -  We miss a  world-accessible shared filesystem on the compute nodes to use for software deployment - all shared file systems are regularly purged.  Brian installed a software dependency as system module, which helps for now - but this is likely to pop up again
+  - For the time being, we consider this issue closed.
 
 
 ## [CCS #398579] clarification on jsrun resource files
