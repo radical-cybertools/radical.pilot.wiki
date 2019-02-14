@@ -5,7 +5,9 @@
 * [[Actions|https://github.com/radical-cybertools/radical.pilot/labels/topic%3Aresource%3Asummit]]
 * [[Roadmap|Roadmap Summit-dev]]
 * [[Guide|Guide Summit]]
-* [Issues](summit-issues)
+* Launch Method
+  * [`jsrun`](summit-jsrun)
+  * [`prrte`](summit-prrte)
 
 ## Capabilities
 
@@ -45,7 +47,6 @@ A collection of all the documentation relevant to the porting.
 ### Jsrun
 * BSUB+jsrun: https://www.olcf.ornl.gov/for-users/system-user-guides/summit/running-jobs/
 * jsrun Presentation (David Solt – IBM): [[slides|https://www.olcf.ornl.gov/wp-content/uploads/2018/03/Readiness_workshop_JSM.pdf]], [[recording|https://vimeo.com/262452638]]
-* [[jsrun stress tests]]
 
 ### LSF
 * LSF/jsrun examples: https://code.ornl.gov/t4p/Hello_jsrun
