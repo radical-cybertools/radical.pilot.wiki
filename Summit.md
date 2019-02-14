@@ -5,7 +5,7 @@
 * [[Actions|https://github.com/radical-cybertools/radical.pilot/labels/topic%3Aresource%3Asummit]]
 * [[Roadmap|Roadmap Summit-dev]]
 * [[Guide|Guide Summit]]
-* Launch Method
+* Launch Methods
   * [`jsrun`](summit-jsrun)
   * [`prrte`](summit-prrte)
 
