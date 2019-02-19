@@ -16,15 +16,17 @@ The following issues affect the execution of RCT on Summit.
 
 ### Open
 
+#### [CCS #399015] jsrun segfault and failure
+  - contact: George Markomanolis
+  - jsrun dumped core on a unit, all subsequent jsruns fail, even in new pilot instances, as they fail to contact the PMIx layer.
+  - reproducer provided
+  - TODO: test reproducibility with multiple users.
+  - **Priority: very high**. This affects the reliability of workload executions. Workloads cannot recover from the failure.
+
 #### [CCS #398324] jsrun limits (PID limits on batch nodes)
   -  contact: Jack Morrison
   -  We can only run a certain number of jsruns (~1k) until hitting a process limit (~4k - each jsrun instance needs multiple processes). Jack will look into the limit, and also investigate if jsrun can be used from compute nodes which should not have that limit.  We would prefer that second option, as that also makes it easier to load-balance our software framework.
   - **Priority: high**. This affects the scale at which RP can run workflows.
-
-#### [CCS #398579] clarification on jsrun resource files
-  -  contact: Thomas Papatheodore
-  -  this issue with jsrun resource files has been acknowledges as bug: `-a` is not evaluated in their context.  Apparently that issue has been forwarded to IBM.
-  - **Priority: low**. For the time being, we put a workaround in place.
 
 #### [CCS #398578] request for jsrun clarification
   -  contact: Thomas Papatheodore
@@ -38,12 +40,10 @@ The following issues affect the execution of RCT on Summit.
   - TODO: plot failure rate against workload size.
   - **Priority: high**. This affects the reliability of workload executions.
 
-#### [CCS #399015] jsrun segfault and failure
-  - contact: George Markomanolis
-  - jsrun dumped core on a unit, all subsequent jsruns fail, even in new pilot instances, as they fail to contact the PMIx layer.
-  - reproducer provided
-  - TODO: test reproducibility with multiple users.
-  - **Priority: very high**. This affects the reliability of workload executions. Workloads cannot recover from the failure.
+#### [CCS #398579] clarification on jsrun resource files
+  -  contact: Thomas Papatheodore
+  -  this issue with jsrun resource files has been acknowledges as bug: `-a` is not evaluated in their context.  Apparently that issue has been forwarded to IBM.
+  - **Priority: low**. For the time being, we put a workaround in place.
 
 ### Closed
 
