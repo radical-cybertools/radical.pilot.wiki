@@ -33,7 +33,7 @@ The following issues affect the execution of RCT on Summit.
   -  We see about 1% failure rate for jsrun when using it in quick succession over many tasks.  That failure rate seems to increase with shorter tasks, so might be a concurrency issue.  The action on this one is on me to follow up with some experiments.
   - possibly related to [CCS #399015]
   - TODO: plot failure rate against workload size.
-  - **Priority: high**. This affects the reliability of workload executions.
+  - **Priority: high**. This affects the reliability of workload executions. Failures are recoverable.
 
 #### [CCS #398578] request for jsrun clarification
   -  contact: Thomas Papatheodore
