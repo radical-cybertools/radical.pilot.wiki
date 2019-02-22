@@ -23,17 +23,18 @@ The following issues affect the execution of RCT on Summit.
   - TODO: test reproducibility with multiple users.
   - **Priority: very high**. This affects the reliability of workload executions. Workloads cannot recover from the failure.
 
-#### [CCS #398324] jsrun limits (PID limits on batch nodes)
-  -  contact: Jack Morrison
-  -  We can only run a certain number of jsruns (~1k) until hitting a process limit (~4k - each jsrun instance needs multiple processes). Jack will look into the limit, and also investigate if jsrun can be used from compute nodes which should not have that limit.  We would prefer that second option, as that also makes it easier to load-balance our software framework.
-  - **Priority: high**. This affects the scale at which RP can run workflows.
-
 #### [CCS #398323] jsrun stability issues
   -  contact: Jack Morrison
   -  We see about 1% failure rate for jsrun when using it in quick succession over many tasks.  That failure rate seems to increase with shorter tasks, so might be a concurrency issue.  The action on this one is on me to follow up with some experiments.
   - possibly related to [CCS #399015]
   - TODO: plot failure rate against workload size.
   - **Priority: high**. This affects the reliability of workload executions. Failures are recoverable.
+
+#### [CCS #398324] jsrun limits (PID limits on batch nodes)
+  -  contact: Jack Morrison
+  -  We can only run a certain number of jsruns (~1k) until hitting a process limit (~4k - each jsrun instance needs multiple processes). Jack will look into the limit, and also investigate if jsrun can be used from compute nodes which should not have that limit.  We would prefer that second option, as that also makes it easier to load-balance our software framework.
+  - TODO: testing deployment of jsrun on nodes.
+  - **Priority: high**. This affects the scale at which RP can run workflows.
 
 #### [CCS #398578] request for jsrun clarification
   -  contact: Thomas Papatheodore
