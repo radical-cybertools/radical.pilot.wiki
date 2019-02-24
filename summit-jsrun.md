@@ -20,7 +20,7 @@ The following issues affect the execution of RCT on Summit.
   - contact: George Markomanolis
   - jsrun dumped core on a unit, all subsequent jsruns fail, even in new pilot instances, as they fail to contact the PMIx layer.
   - reproducer provided
-  - TODO: test reproducibility with multiple users.
+  - DONE: test reproducibility with multiple users - issue was confirmed, reproducer is viable.
   - **Priority: very high**. This affects the reliability of workload executions. Workloads cannot recover from the failure.
 
 #### [CCS #398323] jsrun stability issues
