@@ -30,12 +30,6 @@ The following issues affect the execution of RCT on Summit.
   - TODO: plot failure rate against workload size.
   - **Priority: high**. This affects the reliability of workload executions. Failures are recoverable.
 
-#### [CCS #398324] jsrun limits (PID limits on batch nodes)
-  -  contact: Jack Morrison
-  -  We can only run a certain number of jsruns (~1k) until hitting a process limit (~4k - each jsrun instance needs multiple processes). Jack will look into the limit, and also investigate if jsrun can be used from compute nodes which should not have that limit.  We would prefer that second option, as that also makes it easier to load-balance our software framework.
-  - TODO: testing deployment of jsrun on nodes.
-  - **Priority: high**. This affects the scale at which RP can run workflows.
-
 #### [CCS #398578] request for jsrun clarification
   -  contact: Thomas Papatheodore
   -  another issue with jsrun resource files where `0 gpus` lead to the allocation of all GPUs on the target node.  This is also accepted as a bug and apparently worked upon by IBM.
@@ -50,11 +44,19 @@ The following issues affect the execution of RCT on Summit.
 
 #### [CCS #398187] non-purged shared filesystem
   -  contact: Brian Smith
-  -  We miss a  world-accessible shared filesystem on the compute nodes to use for software deployment (e.g., ZMQ) - all shared file systems are regularly purged.  Brian installed a software dependency as system module (i.e., ZMQ), which helps for now - but this is likely to pop up again.
-  - For the time being, we consider this issue closed.
+  -  We miss a  world-accessible shared filesystem on the compute nodes to use for software deployment (e.g., ZMQ) - all shared file systems are regularly purged.  
+  - RESOLUTION: Brian installed a software dependency as system module (i.e., ZMQ), which helps for now - but this is likely to pop up again.  For the time being, we consider this issue closed.
 
 #### [CCS #399012] clarification on jsrun resource files (2)
   - contact: George Markomanolis
   - resource files require uniform resources (cpu and gpu) over all resource sets, which limits the set of workloads we can execute.
-  - reply: yes, needs to be uniform : [IBM documentation](https://www.ibm.com/support/knowledgecenter/en/SSWRJV_10.1.0/jsm/10.2/base/erf_format.html)
-  - we consider this issue closed.
+  - reply: yes, needs to be uniform
+  - RESOLUTION: look into [ERF](https://www.ibm.com/support/knowledgecenter/en/SSWRJV_10.1.0/jsm/10.2/base/erf_format.html) as alternative resource specification format. This issue is closed.
+
+#### [CCS #398324] jsrun limits (PID limits on batch nodes)
+  -  contact: Jack Morrison
+  -  We can only run a certain number of jsruns (~1k) until hitting a process limit (~4k - each jsrun instance needs multiple processes). Jack will look into the limit, and also investigate if jsrun can be used from compute nodes which should not have that limit.  We would prefer that second option, as that also makes it easier to load-balance our software framework.
+  - **Priority: high**. This affects the scale at which RP can run workflows.
+  - DONE: testing deployment of jsrun on nodes.
+  - RESOLUTION: jsrun works on the compute nodes, we can scale out!  This is solved.
+
