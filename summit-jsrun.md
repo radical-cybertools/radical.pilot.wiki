@@ -34,6 +34,7 @@ The following issues affect the execution of RCT on Summit.
   -  contact: Thomas Papatheodore
   -  another issue with jsrun resource files where `0 gpus` lead to the allocation of all GPUs on the target node.  This is also accepted as a bug and apparently worked upon by IBM.
   - **Priority: medium**. It might affect running CPU/GPU-only CUs.
+  - this appears to be [resolved](https://www.olcf.ornl.gov/for-users/system-user-guides/summit/summit-user-guide/#resolved-issues)
 
 #### [CCS #398579] clarification on jsrun resource files
   -  contact: Thomas Papatheodore
