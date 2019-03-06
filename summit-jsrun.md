@@ -30,12 +30,6 @@ The following issues affect the execution of RCT on Summit.
   - TODO: plot failure rate against workload size.
   - **Priority: high**. This affects the reliability of workload executions. Failures are recoverable.
 
-#### [CCS #398578] request for jsrun clarification
-  -  contact: Thomas Papatheodore
-  -  another issue with jsrun resource files where `0 gpus` lead to the allocation of all GPUs on the target node.  This is also accepted as a bug and apparently worked upon by IBM.
-  - **Priority: medium**. It might affect running CPU/GPU-only CUs.
-  - this appears to be [resolved](https://www.olcf.ornl.gov/for-users/system-user-guides/summit/summit-user-guide/#resolved-issues)
-
 #### [CCS #398579] clarification on jsrun resource files
   -  contact: Thomas Papatheodore
   -  this issue with jsrun resource files has been acknowledges as bug: `-a` is not evaluated in their context.  Apparently that issue has been forwarded to IBM.
@@ -61,3 +55,8 @@ The following issues affect the execution of RCT on Summit.
   - DONE: testing deployment of jsrun on nodes.
   - RESOLUTION: jsrun works on the compute nodes, we can scale out!  This is solved.
 
+#### [CCS #398578] request for jsrun clarification
+  -  contact: Thomas Papatheodore
+  -  another issue with jsrun resource files where `0 gpus` lead to the allocation of all GPUs on the target node.  This is also accepted as a bug and apparently worked upon by IBM.
+  - **Priority: medium**. It might affect running CPU/GPU-only CUs.
+  - this appears to be [resolved](https://www.olcf.ornl.gov/for-users/system-user-guides/summit/summit-user-guide/#resolved-issues)
