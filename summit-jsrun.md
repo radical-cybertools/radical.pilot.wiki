@@ -54,6 +54,7 @@ The following issues affect the execution of RCT on Summit.
   - **Priority: high**. This affects the scale at which RP can run workflows.
   - DONE: testing deployment of jsrun on nodes.
   - RESOLUTION: jsrun works on the compute nodes, we can scale out!  This is solved.
+  - REOPEN: this still works in general, but breaks for consecutive jsrun invocations.
 
 #### [CCS #398578] request for jsrun clarification
   -  contact: Thomas Papatheodore
