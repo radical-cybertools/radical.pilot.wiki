@@ -23,6 +23,15 @@ The following issues affect the execution of RCT on Summit.
   - DONE: test reproducibility with multiple users - issue was confirmed, reproducer is viable.
   - **Priority: very high**. This affects the reliability of workload executions. Workloads cannot recover from the failure.
 
+
+#### [CCS #398324] jsrun limits (PID limits on batch nodes)
+  -  contact: Jack Morrison
+  -  We can only run a certain number of jsruns (~1k) until hitting a process limit (~4k - each jsrun instance needs multiple processes). Jack will look into the limit, and also investigate if jsrun can be used from compute nodes which should not have that limit.  We would prefer that second option, as that also makes it easier to load-balance our software framework.
+  - **Priority: high**. This affects the scale at which RP can run workflows.
+  - DONE: testing deployment of jsrun on nodes.
+  - RESOLUTION: jsrun works on the compute nodes, we can scale out!  This is solved.
+  - REOPEN: this still works in general, but breaks for consecutive jsrun invocations.
+
 #### [CCS #398323] jsrun stability issues
   -  contact: Jack Morrison
   -  We see about 1% failure rate for jsrun when using it in quick succession over many tasks.  That failure rate seems to increase with shorter tasks, so might be a concurrency issue.  The action on this one is on me to follow up with some experiments.
@@ -34,6 +43,28 @@ The following issues affect the execution of RCT on Summit.
   -  contact: Thomas Papatheodore
   -  this issue with jsrun resource files has been acknowledges as bug: `-a` is not evaluated in their context.  Apparently that issue has been forwarded to IBM.
   - **Priority: low**. For the time being, we put a workaround in place.
+
+### [no ticket] jsrun core index is off
+  - from the [user guide](https://www.olcf.ornl.gov/for-users/system-user-guides/summit/summit-user-guide/#open-issues):
+```
+jsrun explicit resource file (ERF) allocates incorrect resources
+When using an ERF that requests cores on a compute node’s second socket (hardware threads 88-171), the set of cores allocated on the second socket are shifted upwards by (1) physical core.
+
+For example:
+The following ERF requests the first physical core on each socket:
+
+2 : {host: * ; cpu: {0-3},{88-91}}
+jsrun currently shifts the second socket’s allocation by (1) physical core, allocating 92-95 instead of the specified 88-91.
+
+$ jsrun --erf_input ERF_filename js_task_info | sort
+ 
+Task 0 ( 0/2, 0/2 ) is bound to cpu[s] 0-3 on host h36n03 with OMP_NUM_THREADS=1 and with OMP_PLACES={0:4}
+ 
+Task 1 ( 1/2, 1/2 ) is bound to cpu[s] 92-95 on host h36n03 with OMP_NUM_THREADS=1 and with OMP_PLACES={92:4}
+```
+  - we hit an issue similar to this: the specifying the *first* physical core in an ERF spec causes an error (sometimes fatal to the session).  We currently work around this by marking that core as `down`, which limits the set of workloads we can run, but otherwise works as expected.  We don't see the error cited above
+  - **Priority: low**. For the time being, we put a workaround in place.  Should we open a ticket?
+
 
 ### Closed
 
@@ -48,16 +79,8 @@ The following issues affect the execution of RCT on Summit.
   - reply: yes, needs to be uniform
   - RESOLUTION: look into [ERF](https://www.ibm.com/support/knowledgecenter/en/SSWRJV_10.1.0/jsm/10.2/base/erf_format.html) as alternative resource specification format. This issue is closed.
 
-#### [CCS #398324] jsrun limits (PID limits on batch nodes)
-  -  contact: Jack Morrison
-  -  We can only run a certain number of jsruns (~1k) until hitting a process limit (~4k - each jsrun instance needs multiple processes). Jack will look into the limit, and also investigate if jsrun can be used from compute nodes which should not have that limit.  We would prefer that second option, as that also makes it easier to load-balance our software framework.
-  - **Priority: high**. This affects the scale at which RP can run workflows.
-  - DONE: testing deployment of jsrun on nodes.
-  - RESOLUTION: jsrun works on the compute nodes, we can scale out!  This is solved.
-  - REOPEN: this still works in general, but breaks for consecutive jsrun invocations.
-
 #### [CCS #398578] request for jsrun clarification
   -  contact: Thomas Papatheodore
   -  another issue with jsrun resource files where `0 gpus` lead to the allocation of all GPUs on the target node.  This is also accepted as a bug and apparently worked upon by IBM.
   - **Priority: medium**. It might affect running CPU/GPU-only CUs.
-  - this appears to be [resolved](https://www.olcf.ornl.gov/for-users/system-user-guides/summit/summit-user-guide/#resolved-issues)
+  - RESOLUTION: this appears to be [resolved](https://www.olcf.ornl.gov/for-users/system-user-guides/summit/summit-user-guide/#resolved-issues)
