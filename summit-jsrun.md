@@ -16,7 +16,7 @@ The following issues affect the execution of RCT on Summit.
 
 ### Open
 
-#### [CCS #??????] jsrun failes on concurrent execution
+#### [CCS #401235] jsrun failes on concurrent execution
 ```
 Dear Summit support, 
 
