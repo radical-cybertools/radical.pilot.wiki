@@ -17,7 +17,7 @@ The following issues affect the execution of RCT on Summit.
 ### Open
 
 #### [CCS #??????] jsrun failes on concurrent execution
-  - ```
+```
 Dear Summit support, 
 
 unfortunately, we seem to hit  a new jsrun problem.  I am fairly confident that this only popped up very recently, like a week ago, since we did see successful runs in that mode in the past.
