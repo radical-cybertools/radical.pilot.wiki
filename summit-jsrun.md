@@ -91,7 +91,9 @@ Best regards, Andre.
   - from the [user guide](https://www.olcf.ornl.gov/for-users/system-user-guides/summit/summit-user-guide/#open-issues):
 ```
 jsrun explicit resource file (ERF) allocates incorrect resources
-When using an ERF that requests cores on a compute node’s second socket (hardware threads 88-171), the set of cores allocated on the second socket are shifted upwards by (1) physical core.
+When using an ERF that requests cores on a compute node’s second 
+socket (hardware threads 88-171), the set of cores allocated on 
+the second socket are shifted upwards by (1) physical core.
 
 For example:
 The following ERF requests the first physical core on each socket:
@@ -105,7 +107,7 @@ Task 0 ( 0/2, 0/2 ) is bound to cpu[s] 0-3 on host h36n03 with OMP_NUM_THREADS=1
  
 Task 1 ( 1/2, 1/2 ) is bound to cpu[s] 92-95 on host h36n03 with OMP_NUM_THREADS=1 and with OMP_PLACES={92:4}
 ```
-  - we hit an issue similar to this: the specifying the *first* physical core in an ERF spec causes an error (sometimes fatal to the session).  We currently work around this by marking that core as `down`, which limits the set of workloads we can run, but otherwise works as expected.  We don't see the error cited above
+  - we hit an issue similar to this: the specifying the *first* physical core in an ERF spec causes an error (sometimes fatal to the session).  We currently work around this by marking the affected core as `down`, which limits the set of workloads we can run, but otherwise works as expected.
   - PRIORITY: low. For the time being, we put a workaround in place.  Should we open a ticket?
 
 
