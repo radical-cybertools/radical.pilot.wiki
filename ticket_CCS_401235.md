@@ -32,7 +32,9 @@ outputs `test.301459.err` and `test.301460.err`: in both
 cases the job is killed as it times out.
 
 The second error mode results in jsrun raising the error 
-`Error: Remote JSM server is not responding on host batch403-18-2019 08:24:20:151 30425 main: Error initializing RM connection. Exiting.`.  
+```
+Error: Remote JSM server is not responding on host batch403-18-2019 08:24:20:151 30425 main: Error initializing RM connection. Exiting.
+```  
 After that error, no subsequent jsrun will succeed, they 
 all raise the same error message.    An example for this 
 mode is left in `test.301458.err`.
