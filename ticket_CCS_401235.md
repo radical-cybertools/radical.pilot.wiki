@@ -1,4 +1,3 @@
-```
 Dear Summit support, 
 
 unfortunately, we seem to hit  a new jsrun problem.
@@ -51,4 +50,3 @@ let us know if you have additional questions on the workload
 or on our jsrun usage.
 
 Best regards, Andre.
-```
