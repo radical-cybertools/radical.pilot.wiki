@@ -4,6 +4,8 @@
 
 The following issues affect the execution of RCT on Summit. 
 
+--
+
 ### Open
 
 #### [[CCS #401235]](ticket_CCS_401235) jsrun failes on concurrent execution
@@ -48,6 +50,7 @@ Task 1 ( 1/2, 1/2 ) is bound to cpu[s] 92-95 on host h36n03 with OMP_NUM_THREADS
   - we hit an issue similar to this: the specifying the *first* physical core in an ERF spec causes an error (sometimes fatal to the session).  We currently work around this by marking the affected core as `down`, which limits the set of workloads we can run, but otherwise works as expected.
   - PRIORITY: low. For the time being, we put a workaround in place.  Should we open a ticket?
 
+--
 
 ### Closed
 
