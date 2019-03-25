@@ -1,15 +1,5 @@
 ---
 
-## JSRUN Stress testing
-
-  * purpose: determine error rate dependencies
-  * parameters: pilot size, unit size, unit runtime, unit concurrency, spawn rate
-  * [test matrix](https://docs.google.com/spreadsheets/d/1Mmw3Fw9Yt5hUo5FLenqeJRM5F3OBfyM4-hRH-aPxJ4g/)
-  * test script
-  * analysis
-
----
-
 ## JSRUN Issues
 
 The following issues affect the execution of RCT on Summit. 
@@ -97,3 +87,15 @@ Task 1 ( 1/2, 1/2 ) is bound to cpu[s] 92-95 on host h36n03 with OMP_NUM_THREADS
   -  another issue with jsrun resource files where `0 gpus` lead to the allocation of all GPUs on the target node.  This is also accepted as a bug and apparently worked upon by IBM.
   - **Priority: medium**. It might affect running CPU/GPU-only CUs.
   - RESOLUTION: this appears to be [resolved](https://www.olcf.ornl.gov/for-users/system-user-guides/summit/summit-user-guide/#resolved-issues)
+
+---
+
+## JSRUN Stress testing
+
+  * purpose: determine error rate dependencies
+  * parameters: pilot size, unit size, unit runtime, unit concurrency, spawn rate
+  * [test matrix](https://docs.google.com/spreadsheets/d/1Mmw3Fw9Yt5hUo5FLenqeJRM5F3OBfyM4-hRH-aPxJ4g/)
+  * test script
+  * analysis
+
+---
