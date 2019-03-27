@@ -64,6 +64,7 @@
   * json based configuration management
     * see RP config management
   * connectivity management -> RU
+  * implement data staging and state notification fallbacks on API level.  This will significantly simplify the RP pilot launchers.
 
 
 ## Radical-Utils
