@@ -65,6 +65,7 @@
     * see RP config management
   * connectivity management -> RU
   * implement [data staging](https://github.com/radical-cybertools/saga-python/issues/130) and [state notification](https://github.com/radical-cybertools/saga-python/issues/139) fallbacks on API level.  This will significantly simplify the RP pilot launchers.
+  * capture state of completed batch jobs [reliably](https://github.com/radical-cybertools/saga-python/issues/180)
 
 
 ## Radical-Utils
