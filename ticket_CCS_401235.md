@@ -2,14 +2,14 @@ Dear Summit support,
 
 unfortunately, we seem to hit  a new jsrun problem. I am fairly confident that this only popped up very recently, like a week ago, since we did see successful runs in that mode in the past.
 
-A demonstrator for the problem is provided in `/gpfs/alpine/bip178/scratch/merzky1/issue_399015/runme3/`. You will see a `test.bsub` script there, which, when submitted, runs two shell scripts: `test_fg.sh`  runs twice, followed by `test_fg.sh`.  Both scripts run the same set of jsrun commands with a set of ERF resource files.  Those ERF 
+A demonstrator for the problem is provided in `/gpfs/alpine/bip178/scratch/merzky1/issue_399015/runme3/`. You will see a `test.bsub` script there, which, when submitted, runs two shell scripts: `test_fg.sh`  runs twice, followed by `test_bg.sh`.  Both scripts run the same set of jsrun commands with a set of ERF resource files.  Those ERF 
 files result from a trace of our test workloads, and represent a heterogeneous bag of tasks.  In this reproducer 
 we just run `sleep 1` to speed things up, but the failure mode seems independent of the application workload.
 
 The first script (`test_fg.sh`) executes the jsruns sequentially, and that succeeds as expected.  We perform a second run, to show that the script itself leaves the allocation in a viable state.
 
 The second script (`test_bg.sh`) runs some of the jsruns concurrently, then waits for them to finish, then runs a 
-couple more concurrently, and so on.  This mode mails.
+couple more concurrently, and so on.  This mode fails.
 
 We see two different failure modes: (a) one of the jsruns hangs, the `wait` never returns.  This is shown in the 
 outputs `test.301459.err` and `test.301460.err`: in both cases the job is killed as it times out.
