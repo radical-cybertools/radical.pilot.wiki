@@ -9,6 +9,7 @@
  * [[State Management in RADICAL-Pilot]]
  * [[Communication Protocols in RADICAL-Pilot]]
  * [[State Model Evolution]]
+ * [Event Model](docs/source/events.md)
  * [[On Naming]]
  * [[Unit Resubmission on Failure and Cancellation]]
  * [[GPU support]]
