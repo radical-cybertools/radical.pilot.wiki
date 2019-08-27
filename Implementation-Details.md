@@ -6,9 +6,9 @@
  * [[Performance Metrics]]
  * [[Performance Challenges]]
  * [[On Profiling]]
- * [[OUTDATED: State Management in RADICAL-Pilot]]
- * [[OUTDATED: State Model Evolution]]
- * [CURRENT: Event Model](https://github.com/radical-cybertools/radical.pilot/blob/devel/docs/source/events.md)
+ * **OUTDATED**: [[State Management in RADICAL-Pilot]]
+ * **OUTDATED**: [[State Model Evolution]]
+ * **CURRENT**: [Event Model](https://github.com/radical-cybertools/radical.pilot/blob/devel/docs/source/events.md)
  * [[Communication Protocols in RADICAL-Pilot]]
  * [[On Naming]]
  * [[Unit Resubmission on Failure and Cancellation]]
