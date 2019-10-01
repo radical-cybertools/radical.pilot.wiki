@@ -15,6 +15,7 @@
 
 ### Development Meeting Minutes
 
+ * [[2019-10-01.devel]]
  * [[2019-09-17.devel]]
  * [[2019-09-04.devel]]
  * [[2019-08-27.devel]]
