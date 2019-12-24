@@ -1,3 +1,4 @@
+
 * **Release Manager:** AM
 
 # Preconditions for release:
@@ -8,8 +9,8 @@
 
 # Preparing a regular Release
 
-  1. Create branch from latest master: e.g. `git checkout master; git pull; git checkout -b release/X.Y.Z`
-  2. Update version in `VERSION`: `echo "X.Y.Z" > VERSION`
+  1. Create branch from latest master: e.g. `git checkout master; git pull; git checkout -b release/0.1.2`
+  2. Update version: `echo "0.1.2" > VERSION`
   3. Make modifications to branch: usually by merging devel `git merge devel` (make sure to pull devel before)
   4. update version dependencies to radical stack in setup.py
   5. Update release notes: `$EDITOR CHANGES.md`
@@ -21,8 +22,8 @@
 
 # Preparing a hotfix release
 
-  1. Create branch from latest master: e.g. `git checkout master; git pull; git checkout -b hotfix/issueXXX`
-  2. Update version in `VERSION`: `echo "X.Y.Z" > VERSION`
+  1. Create branch from latest master: e.g. `git checkout master; git pull; git checkout -b hotfix/issue_123`
+  2. Update version `echo "0.1.2" > VERSION`
   3. Make modifications to branch: either by `$EDITOR` or `git cherry-pick abcsuperdupercommit890` (The latter is preferred)
   4. Update release notes: `$EDITOR CHANGES.md`
   5. Commit and push: `git commit -a; git push`
@@ -33,26 +34,24 @@
 
 # Perform a Release
   1. If approved, move to master branch and pull in merged content: `git checkout master`, then `git pull`
-  2. Create tag: `git tag -a vX.Y.Z -m "Creative message about release, preferably including animals"`
-  3. Push tag to github: `git push origin vX.Y.Z`
-  4. Release on pypi: `python setup.py sdist upload`
-  5. Verify pypi version on: https://pypi.python.org/pypi/radical.pilot
+  2. Create tag: `git tag -a v0.1.2 -m "release v0.1.2.3"`
+  3. Push tag to github: `git push --tags`
+  4. Release on pypi: `python setup.py sdist; twine upload --skip-existing dist/radical.xyz-0.1.2.tar.gz`
+  5. Verify pypi version on: https://pypi.python.org/pypi/radical.xyz
   6. Announce Release to audience:
     ```
     To: radical-cybertools@googlegroups.com,
-        radical-pilot-users@googlegroups.com,
-        radical-pilot-devel@googlegroups.com
-    Subject: Announcing RADICAL-Pilot vX.Y.Z
+        radical-xyz-users@googlegroups.com,
+        radical-xyz-devel@googlegroups.com
+    Subject: Announcing RADICAL-XYZ v0.1.2
     
     Dear Users,
 
-    We are happy to announce a new release of RADICAL-Pilot.
+    We are happy to announce a new release of RADICAL-XYZ.
 
     This release brings $MAJOR_NEW_FEATURE / $BUGFIX ...
 
-    $CHANGELOG_ENTRY
-
-    Installation instructions are at: http://radicalpilot.readthedocs.org/en/stable/installation.html
+    Installation instructions are at: http://radicalxyz.readthedocs.org/en/stable/installation.html
 
     $CLOSING,
     $NAME
@@ -62,5 +61,5 @@
 
 # Post Release
 
-  1. Merge master into devel branch: `git checkout devel; git merge master; git push`
-  2. Take nap
+  1. merge master into devel branch: `git checkout devel; git merge master; git push`
+  2. merge devel into all open development branches: `for b in $branches; do git checkout $b; git merge master; done`
