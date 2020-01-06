@@ -6,7 +6,7 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
 * [[Requirements]]
 * [[Architecture]]
 * [[RFCs]]
-* [[[v2](https://docs.google.com/document/d/15jKA3Z8qLrPzGsIpH9oSZZ2DYfw5QB_y6rYASueWWcI/edit?ts=5df81eed#heading=h.s8tlvjgnr2w)]]
+* [v2](https://docs.google.com/document/d/15jKA3Z8qLrPzGsIpH9oSZZ2DYfw5QB_y6rYASueWWcI/edit?ts=5df81eed#heading=h.s8tlvjgnr2w)
 
 ## Implementation
 * [[Implementation Details]]
