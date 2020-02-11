@@ -8,3 +8,4 @@
     * GPU 'only' tasks
   * re-discuss configuration system
   * resource hierarchy: resource, (partition), (cabinet, blade), node, socket, core, hw-thread
+  * MTi: logging system
