@@ -7,7 +7,7 @@ RP supports remote and local data staging.  Remote data staging refers to transf
   - `pilot:///`  - refers to the pilot sandbox
   - `unit:///` - refers to the task sandbox
 
-With the increase of use cases with more tightly and dynamically coupled tasks, these schemas turn out to be inefficient: in order for one task to refer to data items of another task, the first task needs to stage data to a global sandbox, and the second task then stage data into its task sandbox.  For large numbers of tasks this is inefficient, and requires *global* coordination of file names to avoid conflicts.  Note that URL normalization makes it impossible to use relative path elements in URLs.
+With the increase of use cases with more tightly and dynamically coupled tasks, these schemas turn out to be inefficient: in order for one task to refer to data items of another task, the first task needs to stage data to a global sandbox, and the second task then stage data into its task sandbox.  For large numbers of tasks this is inefficient, and requires *global* coordination of file names to avoid conflicts.  Note also that URL normalization makes it impossible to use relative path elements in URLs.
 
 ### Proposal
 
