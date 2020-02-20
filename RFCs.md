@@ -4,3 +4,4 @@
  * [[RFC.3]]: configuration system [implemented]
  * [[RFC.4]]: pilot partitions [open]
  * [[RFC.5]]: RP configuration [open]
+ * [[RFC.6]]: Relative Data Staging [open]
