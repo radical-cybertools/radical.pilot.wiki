@@ -11,7 +11,7 @@ With the increase of use cases with more tightly and dynamically coupled tasks, 
 
 ### Proposal
 
-RP should introduce explicit references to task sandboxes.  TO simplify the naming scheme, we propose to use
+RP should introduce explicit references to task sandboxes.  To simplify the naming scheme, we propose to use
 
   - `sandbox://<entity_id>/` 
 
