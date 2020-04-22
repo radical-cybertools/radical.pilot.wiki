@@ -11,7 +11,7 @@ This RFC proposes a change to the compute unit description to remedy that.
 
 The proposal results in the following CU description:
 
-```
+```python
   [
      {
        'processes'           : 6,
@@ -20,12 +20,12 @@ The proposal results in the following CU description:
        'process_type'        : rp.MPI,
        'thread_type'         : rp.OpenMP,
        'gpu_type'            : rp.CUDA
-      },
+     },
      {
        'processes'           : 1,
        'nodes'               : 0.5,
        'process_type'        : rp.MPI
-      }
+     }
   ]
 ```
 
