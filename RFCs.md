@@ -1,5 +1,5 @@
 
- * [[RFC.1]]: expressing heterogeneous tasks [open]
+ * [[RFC.1]]: GPU support [implemented]
  * [[RFC.2]]: combining launch methods [open]
  * [[RFC.3]]: configuration system [implemented]
  * [[RFC.4]]: pilot partitions [open]
