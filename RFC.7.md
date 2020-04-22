@@ -33,7 +33,7 @@ The proposal results in the following CU description:
 
 #### Heterogeneity
 
-The proposal supports tasks in which individual processes have different resource requirements.  In the given example, one process will own a full node (irregardless of cores or gpus per node), and all other processes (6) will own 2 cores and one GPU each.
+The proposal supports tasks in which individual processes have different resource requirements.  In the given example, one process will own half a node (irregardless of cores or GPUs per node), and all other processes (6) will own 2 cores and one GPU each.
 
 
 #### no thread numbers
@@ -57,4 +57,6 @@ The changes are a major shift in the API.  It might be a good opportunity to pai
 #### Implementation constrains
 
 We will not be able to support all layout options with all launch method / executor / scheduler configurations -- but that is actually not different from what we have now.
+
+The schedule already shifted to allocating individual slots per process, and is thus well prepared to allocate heterogeneous tasks.  We may need to relax the notion on core continuity further though, as heterogeneous tasks are less likely to match to continuous sets of resources.
 
