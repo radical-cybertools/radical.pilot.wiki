@@ -1,5 +1,5 @@
 
- * [[RFC.1]]: expressing GPU and mixed MPI/OpenMP units [implemented]
+ * [[RFC.1]]: expressing GPU and mixed MPI/OpenMP units [open]
  * [[RFC.2]]: combining launch methods [open]
  * [[RFC.3]]: configuration system [implemented]
  * [[RFC.4]]: pilot partitions [open]
