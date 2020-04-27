@@ -41,6 +41,6 @@ class SimpleTestClass(TestCase):
 ## Executing tests
 
 We run unit tests using `pytest` from the repo's root folder, for example:
-```python
+```bash
 pytest -vvv tests/
 ```
