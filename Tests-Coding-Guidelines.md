@@ -33,8 +33,12 @@ class SimpleTestClass(TestCase):
     @mock.patch.object(Continuous, '_configure', return_value=None)
     def test_find_resources(mocked_init, mocked_configure):
 ```
-- Each unit test should import the `setUp` function from the `test_common.py` and utilize it to get its test cases.
+- Each unit test should define a `setUp` method and utilize it to get its test cases from the `test_cases` folder. This method can be generalized between tests of the same component.
 - Each unit test is responsible to tear down the test and remove any logs, profiles or any other file created because of the test by defining a `tearDown` method.
+- In some cases, the output of a method should be changed to provide a meaningful unit test. If that is the case the test should set the environment variable `'RP_UNIT_TESTING'` to `'TRUE'` by adding the following line:
+```python
+os.environ['RP_UNIT_TESTING'] = 'TRUE'
+```
 - Unit tests methods should use assertion methods and not `assert` as defined in [`TestCase` documentation](https://docs.python.org/3/library/unittest.html#unittest.TestCase):
 
 
