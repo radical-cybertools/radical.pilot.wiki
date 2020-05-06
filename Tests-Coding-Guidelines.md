@@ -48,3 +48,52 @@ We run unit tests using `pytest` from the repo's root folder, for example:
 ```bash
 pytest -vvv tests/
 ```
+
+
+## Mocking callbacks
+
+RADICAL-Pilot is utilizing callbacks to move information around components. As a result, several methods are not returning specific values or objects. This in turn makes it difficult to create a unit test for such methods.
+
+The following code shows an example of how such methods can be mocked so that a unit test can receive the necessary information
+
+```python
+    # --------------------------------------------------------------------------
+    #
+    @mock.patch.object(Default, '__init__',   return_value=None)
+    @mock.patch('radical.utils.raise_on')
+    def test_work(self, mocked_init, mocked_raise_on):
+
+        global_things = []
+        global_state = []
+
+        # ------------------------------------------------------------------------------
+        #
+        def _advance_side_effect(things, state, publish, push):
+            nonlocal global_things
+            nonlocal global_state
+            global_things.append(things)
+            global_state.append(state)
+
+        # ------------------------------------------------------------------------------
+        #
+        def _handle_unit_side_effect(unit, actionables):
+            _advance_side_effect(unit, actionables, False, False)
+
+
+        tests = self.setUp()
+        component = Default(cfg=None, session=None)
+        component._handle_unit = mock.MagicMock(side_effect=_handle_unit_side_effect)
+        component.advance = mock.MagicMock(side_effect=_advance_side_effect)
+        component._log = ru.Logger('dummy')
+
+        for test in tests:
+            global_things = []
+            global_state = []
+            component._work([test[0]])
+            self.assertEqual(global_things, test[1][0])
+            self.assertEqual(global_state, test[1][1])
+```
+
+The method under test (MUT) checks if a unit has staging input directives and is pushed either to `_handle_units` or `advance`. Finally `_handle_units` call advance. It is important to `mock` both calls. For that reason there are two local functions defined `_advance_side_effect` and `_handle_unit_side_effect`. These functions are used as [`side_effects`](https://docs.python.org/3/library/unittest.mock.html#unittest.mock.Mock.side_effect) of [`MagicMock`](https://docs.python.org/3/library/unittest.mock.html#unittest.mock.MagicMock). When these methods are called by the MUT the code in our code will be executed.
+
+We also want to be able to capture the input of the side effect. This is done by `global_things` and `global_state` variables. It is important that these two variables are changed from the mock functions and keep the new values. This is done by defining them as [`nonlocal`](https://stackoverflow.com/questions/1261875/python-nonlocal-statement).
