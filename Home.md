@@ -21,6 +21,7 @@ RADICAL-Pilot is a modular python implementation of a pilot framework.  Its basi
 * [[Release Planning Process]]
 * [[Issue tracking process]]
 * [[Coding Guidelines]]
+* [[Tests Coding Guidelines]]
 
 ## Meetings
 * [[RCT calls]]
