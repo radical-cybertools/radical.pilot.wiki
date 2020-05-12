@@ -49,8 +49,39 @@ We run unit tests using `pytest` from the repo's root folder, for example:
 pytest -vvv tests/
 ```
 
+## Testing methods with no `return`
 
-## Mocking callbacks
+Each method in RP's components does three things: returns a value, changes the state of an object or executes a callback. Two of these cases do not run a return or return always `True`. When the method changes an object the new values should be checked. When the method calls a callback the callback should be mocked.
+
+### Object change
+Some methods change the state of either an input object or the state of their self. For example:
+```python
+...
+def foo(self, unit, value):
+    unit['new_entry'] = some_value
+```
+In this case the test should assert for the new value, for example:
+```python
+def test_foo(self):
+    component.foo(unit, value)
+    self.assertTrue(unit['new_entry'], value)
+```
+
+Similarly, when a method changes the state of a component that should be asserted. For example:
+```python
+def configure(self):
+    self._attribute = something
+```
+
+The test should look like:
+```python
+def test_configure(self):
+    component.configure()
+
+    self.assertTrue(component._attribute, something)
+```
+
+### Mocking callbacks
 
 RADICAL-Pilot is utilizing callbacks to move information around components. As a result, several methods are not returning specific values or objects. This in turn makes it difficult to create a unit test for such methods.
 
