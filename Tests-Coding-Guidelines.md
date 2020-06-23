@@ -41,6 +41,7 @@ os.environ['RP_UNIT_TESTING'] = 'TRUE'
 ```
 - Unit tests methods should use assertion methods and not `assert` as defined in [`TestCase` documentation](https://docs.python.org/3/library/unittest.html#unittest.TestCase):
 
+\* _Test cases organization is proposed to be as [following](https://github.com/radical-cybertools/radical.pilot/wiki/RP-testing:-proposal-on-structure-reorganization), this proposal will be evolved and the current wiki will be extended accordingly._
 
 ## Executing tests
 
