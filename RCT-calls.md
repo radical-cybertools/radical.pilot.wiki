@@ -24,6 +24,7 @@
 ### Development Meeting Minutes
 
  * [[RCT call topics]]
+ * [[2020-06-30.devel]]
  * [[2020-06-23.devel]]
  * [[2020-06-16.devel]]
  * [[2020-06-09.devel]]
