@@ -24,7 +24,7 @@ The present document aims to be a walkthrough of how to create MPI applications 
 
 If you want to learn more about the Bind vs Hybrid approach, please refer to: [Bind vs Hybrid Model](https://sylabs.io/guides/3.5/user-guide/mpi.html)
 
-If you want to run your experiment using the Hybrid model, or perhaps in a different cluster like Comet or under a different MPI implementation, there is an example for each case on my personal GitHub repo: https://github.com/radical-group/koubbe/tree/master/Containers/First%20experiments
+If you want to run your experiment using the Hybrid model, or perhaps in a different cluster like Comet or under a different MPI implementation, there is an example for each case on my personal GitHub repo: https://github.com/radical-group/koubbe/tree/master/Containers/First%20experiments/src/exp2
 
 # Step-by-step
 
