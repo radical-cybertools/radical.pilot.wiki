@@ -17,3 +17,15 @@ Singularity is a container runtime that favors integration while still preservin
 If you want to take a deeper look into containers and Singularity, please refer to the following document: 
 
 [Case Studies of executing containerized scientific applications on High-Performance Computing Platforms using RADICAL-Cybertools](https://github.com/radical-group/koubbe/blob/master/Misc/Technical%20Report/GeorgeKoubbe_Report.pdf)
+
+# MPI Singularity Containers
+
+The present document aims to be a walkthrough of how to create MPI applications inside Singularity containers and run them on a remote HPC cluster. We will use Bridges as our cluster and the Intel MPI implementation that comes by default installed on it. We will assume the Bind approach as our method of creating the container.
+
+If you want to learn more about the Bind vs Hybrid approach, please refer to: [Bind vs Hybrid Model](https://sylabs.io/guides/3.5/user-guide/mpi.html)
+
+If you want to run your experiment using the Hybrid model, or perhaps in a different cluster like Comet or under a different MPI implementation, there is an example for each case on my personal GitHub repo: https://github.com/radical-group/koubbe/tree/master/Containers/First%20experiments
+
+# Step-by-step
+
+Alright, let's dive right in.
