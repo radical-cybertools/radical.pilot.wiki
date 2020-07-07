@@ -101,6 +101,7 @@
 ### Integration tests
   * Define the set of RP test targets
   * Use cron/at on machines with multi-factor authentication
+  * Test supported launch methods for each resource
 
 ---
 #### Obsolete
