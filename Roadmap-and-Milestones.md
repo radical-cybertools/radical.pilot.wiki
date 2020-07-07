@@ -96,6 +96,11 @@
 
   * Event and Stats Dashboard (explored)
 
+## Testing
+### Unit tests
+### Integration tests
+  * Define the set of RP test targets
+  * Use cron/at on machines with multi-factor authentication
 
 ---
 #### Obsolete
