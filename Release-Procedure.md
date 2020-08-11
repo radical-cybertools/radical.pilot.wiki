@@ -38,7 +38,7 @@
   3. Push tag to github: `git push --tags`
   4. Release on pypi: `python setup.py sdist; twine upload --skip-existing dist/radical.xyz-0.1.2.tar.gz`
   5. Verify pypi version on: https://pypi.python.org/pypi/radical.xyz
-  6. Announce Release to audience:
+<!---6. Announce Release to audience:
     ```
     To: radical-cybertools@googlegroups.com,
         radical-xyz-users@googlegroups.com,
@@ -55,8 +55,8 @@
 
     $CLOSING,
     $NAME
-    ``` 
-  7. `GOTO "Post Release"`
+    ``` -->
+  6. `GOTO "Post Release"`
 
 
 # Post Release
