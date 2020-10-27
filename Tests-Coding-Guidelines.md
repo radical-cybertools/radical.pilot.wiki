@@ -12,6 +12,7 @@ tests/
 │   └── __init__.py
 |   |
 |   └── test_unit/
+|       └── __init__.py 
 |       |
 |       └── test_base.py
 ```
