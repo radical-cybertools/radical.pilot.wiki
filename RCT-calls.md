@@ -2,6 +2,8 @@
 ### RCT Development Meeting Minutes
 
  * [[RCT call topics]]
+ * [[2020-11-10.devel]]
+ * [[2020-11-09.devel]]
  * [[2020-11-03.devel]]
  * [[2020-11-02.devel]]
  * [[2020-10-20.devel]]
