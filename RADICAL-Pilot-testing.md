@@ -4,9 +4,9 @@ We use Github actions to test RADICAL-Pilot and other RCT tools. Guidelines for 
 
 * ```src/radical/pilot/agent/agent_0.py```
 * ```src/radical/pilot/agent/staging_input/default.py```
-* ```src/radical/pilot/agent/base.py```
-* ```src/radical/pilot/agent/popen.py```
-* ```src/radical/pilot/agent/shell.py```
+* ```src/radical/pilot/agent/executing/base.py```
+* ```src/radical/pilot/agent/executing/popen.py```
+* ```src/radical/pilot/agent/executing/shell.py```
 * ```src/radical/pilot/pmgr/launching/default.py```
 * ```src/radical/pilot/agent/launch_method/aprun.py```
 * ```src/radical/pilot/agent/launch_method/base.py```
