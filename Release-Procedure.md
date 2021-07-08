@@ -9,6 +9,7 @@
 
 # Preparing a regular Release
 
+  1. Pull `devel`: `git checkout devel; git pull`
   1. Create branch from latest master: e.g. `git checkout master; git pull; git checkout -b release/0.1.2`
   2. Update version: `echo "0.1.2" > VERSION`
   3. Make modifications to branch: usually by merging devel `git merge devel` (make sure to pull devel before)
