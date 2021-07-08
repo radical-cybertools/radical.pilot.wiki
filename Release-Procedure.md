@@ -4,7 +4,7 @@
 # Preconditions for release:
 
   1. if release is a milestone release: no open tickets for milestone
-  2. all Jenkins tests on `devel` pass (http://ci.radical-project.org/job/radical.pilot.devel/branch/devel/)
+  2. all tests on `devel` pass (https://github.com/radical-cybertools/radical.pilot/actions)
 
 
 # Preparing a regular Release
