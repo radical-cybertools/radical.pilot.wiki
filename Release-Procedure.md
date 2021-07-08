@@ -15,7 +15,7 @@
   3. Make modifications to branch: usually by merging devel `git merge devel` (make sure to pull devel before)
   4. update version dependencies to radical stack in setup.py
   5. Update release notes: `$EDITOR CHANGES.md`
-  6. Commit and push: `git commit -a; git push`
+  6. Commit and push: `git commit -a; git push` (make sure there are no unwanted files in the repo)
   7. Add release branch to Jenkins tests
   8. Create pull-request of release branch to master: https://github.com/radical-cybertools/radical.pilot/pulls
   9. Wait on and/or nudge other developer to review and test
