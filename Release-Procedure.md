@@ -63,3 +63,10 @@
 
   1. merge master into devel branch: `git checkout devel; git merge master; git push`
   2. merge devel into all open development branches: `for b in $branches; do git checkout $b; git merge master; done`
+
+# Testing twine and pypi release
+
+  1. Register at https://test.pypi.org/
+  2. Create the test release: `python setup.py sdist`
+  3. Upload your test release to test.pypi: `twine upload -r testpypi --skip-existing dist/radical.xyz-0.1.2.tar.gz`
+  4. Check/test your release. More information at https://packaging.python.org/guides/using-testpypi/
