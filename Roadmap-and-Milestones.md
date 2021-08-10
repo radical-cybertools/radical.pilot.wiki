@@ -1,17 +1,17 @@
 # Roadmap for RCT.v1
 
- [ ] env isolation
- [ ] closing open branches
-     [ ] scheduler lookup
-     [ ] sandbox
-     [ ] func executor
-     [ ] COVID* / raptor
-     [ ] nodes
- [ ] no-mongodb
- [ ] task descriptions / task types
- [ ] partitions
- [ ] asyncio as base for components
- [ ] stand-alone components
+ * env isolation
+ * closing open branches
+   * scheduler lookup
+   * sandbox
+   * func executor
+   * COVID* / raptor
+   * nodes
+ * no-mongodb
+ * task descriptions / task types
+ * partitions
+ * asyncio as base for components
+ * stand-alone components
 
 
 # Scope for RCT.v2
