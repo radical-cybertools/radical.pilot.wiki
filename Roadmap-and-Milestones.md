@@ -1,7 +1,7 @@
 # Roadmap for RCT.v1
 
  * env isolation
- * closing open branches
+ * close some open branches
    * scheduler lookup
    * sandbox
    * func executor
@@ -9,6 +9,8 @@
    * nodes
  * no-mongodb
  * task descriptions / task types
+ * termination / no-heartbeats / destructors
+ * tracer / logger service
  * partitions
  * asyncio as base for components
  * stand-alone components
