@@ -1,6 +1,6 @@
 # Roadmap for RCT.v1
 
- * env isolation
+ * env isolation [DONE]
  * close some open branches
    * scheduler lookup
    * sandbox
@@ -9,10 +9,10 @@
    * nodes
  * no-mongodb
  * task descriptions / task types
- * termination / no-heartbeats / destructors
+ * termination / no-heartbeats / destructors [RECONSIDER]
  * tracer / logger service
  * partitions
- * asyncio as base for components
+ * asyncio as base for components?
  * stand-alone components
 
 
@@ -20,7 +20,7 @@
 
 ## Radical-Pilot
 
-  * Python-3
+  * Python-3 [DONE]
   * Pilot Partitioning
     * scale (constant overhead)
     * heterogeneous resources
@@ -28,7 +28,7 @@
     * [API draft & partial implementation](https://github.com/radical-cybertools/radical.pilot/blob/feature/partitions/examples/12_partitions.py#L75)
   * ZMQ Bridges
     * separation of network overlay / communication overlay
-    * liberate umgr / pmgr, decouple from agent
+    * liberate tmgr / pmgr, decouple from agent
     * towards disconnect / reconnect (see below)
     * security implications?
     * [Draft Implementation](https://github.com/radical-cybertools/radical.pilot/tree/feature/zmq_channel)
@@ -43,7 +43,7 @@
   * resilience & fault tolerance
     * component failure, (bridge failures), unit failures, node failures
     * changing software stack 
-    * fickle application environment
+    * fickle application environment [DONE]
     * bootstrapper as single process root -> simplify?
     * no preliminary work
     * -- check if batch job survives node failures
@@ -53,25 +53,26 @@
   * Configuration management
     * [preliminary usage](https://github.com/radical-cybertools/radical.pilot/blob/version/2/src/radical/pilot/configs/resource_xsede.json)
     * [RU support completed](https://github.com/radical-cybertools/radical.utils/blob/feature/json_config_reader/src/radical/utils/config.py)
-        * shell expansion in configs
-        * overloading by user configs
+        * shell expansion in configs [DONE (variable expansion)]
+        * overloading by user configs [DONE]
         * query with module like names (`"rp.resource.xsede.stampede2"`)
         * json-schema based validation is planned
   * Application Communication
-    * application level communication channels (UC: Sebastian/FU)
+    * application level communication channels (UC: Sebastian/FU) [DONE]
     * data pipelines
-    * service CUs
+    * service tasks [DONE]
     * no preliminary work, but ZMQ channels are now independent and live in RU
     * -- stay focused on RP core capabilities, don't expand too much into userspace
-  * faster dicts -> RU
+  * faster dicts -> RU [DONE]
   * re-investigate usage modes 
     * UC: batch submission of agent + workload
     * client side API - what else do we need?
     * ZMQ 'API'
     * no early results, but agent decoupling and partitioning are steps
   * connectivity management -> RU
-  * rename CU to Task?
-  * Tau / Monnitoring
+  * rename CU to Task [DONE]
+  * Tau / Monitoring
+  * split scheduler in [[Resolver]] and Scheduler
 
 
 ## Radical-SAGA
